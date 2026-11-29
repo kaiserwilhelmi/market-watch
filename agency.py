@@ -52,7 +52,7 @@ SPOT = {
                 "https://mymarketnews.ams.usda.gov/viewReport/2453"),
     "BEEF_SE": ("Boxed beef cutout, Select", "$/cwt", "daily", "AMS-LMR", ("2453", "Current Cutout Values", "select_600_900_current"), None,
                 "https://mymarketnews.ams.usda.gov/viewReport/2453"),
-    "EGGS": ("Shell eggs, Large white, national FOB", "¢/doz", "daily", "AMS-MMN",
+    "EGGS": ("Shell eggs, large white, graded loose, national 5-day weighted index (FOB)", "¢/doz", "daily", "AMS-MMN",
              ("2843", "Report Detail Weighted", {"egg_type": "Graded Loose", "environment": "Caged", "color": "White",
                                                  "class": "Large", "origin": "National", "freight": "FOB"}), None,
              "https://mymarketnews.ams.usda.gov/viewReport/2843"),
@@ -111,6 +111,14 @@ EXTRAS = {
 }
 
 HUB_SPOT = ["WTI", "BRENT", "HH", "DIESEL_US", "JET", "ULSD_NYH"]
+
+# Notes on prices that disagree with their signal or moved a lot (site review, Nov 2026).
+# Rule A (build.py): a spot price with a monthly twin is flagged when its newest value is outside the twin's
+# published 80% range for that month. Rule B (analyze_agency.py): a spot price with no twin is flagged when it is
+# more than max(LARGE_MOVE_FLOOR %, 2 x its median monthly change) from last month's average.
+LARGE_MOVE_FLOOR = 10.0
+# Spot prices that get no Rule B note until their history is checked against the publisher's own reports.
+NO_MOVE_NOTE = {"EGGS": "USDA AMS report 2843 values for Oct 20, May 7 and Jun 2 2026 not yet checked against the report PDFs"}
 
 # Census: first month pulled, top countries shown, single-country share flagged as concentrated
 CENSUS_START = "2023-01"

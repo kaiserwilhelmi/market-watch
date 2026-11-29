@@ -11,6 +11,7 @@ import json
 from pathlib import Path
 
 from series import INDUSTRIES
+from agency import NO_MOVE_NOTE
 
 HERE = Path(__file__).parent
 from paths import DATA
@@ -33,16 +34,34 @@ def refresh(ids):
     return dict(failed=[A["series"][i]["name"] for i in bad], total=len(ids))
 
 
+def outside_range(sid, value, day):
+    """Rule A (site review, Nov 2026): where the newest daily or weekly price sits against the monthly twin's published
+    80% range for the month that price falls in. Returns None when the forecast has no such month."""
+    f = next((x for x in A["series"][sid]["forecast"] if x["month"] == day[:7]), None)
+    if f is None:
+        return None
+    side = "above" if value > f["hi"] else "below" if value < f["lo"] else None
+    return dict(month=f["month"], lo=f["lo"], hi=f["hi"], side=side)
+
+
 def latest_for(ids):
     """Newest daily/weekly value for monthly rows that have one (EIA spot or Fed daily FX)."""
     out = {}
     for k, s in G["spot"].items():
         if s.get("fred") in ids:
             out[s["fred"]] = {f: s[f] for f in ("latest", "latest_date", "prev_month", "prev_month_avg", "vs_prev_month", "freq", "publisher")}
+            out[s["fred"]]["range"] = outside_range(s["fred"], s["latest"], s["latest_date"])
     for sid, f in G["fx"].items():
         if sid in ids:
             out[sid] = {**f, "freq": "daily", "publisher": G["publishers"]["FRB"][0]}
     return out
+
+
+def large_moves(keys):
+    """Rule B notes: spot prices with no monthly twin whose newest value is far from last month's average."""
+    return [{f: G["spot"][k][f] for f in ("key", "name", "unit", "freq", "latest", "latest_date", "prev_month", "prev_month_avg",
+                                          "vs_prev_month", "move_threshold")}
+            for k in keys if k in G["spot"] and not G["spot"][k].get("fred") and k not in NO_MOVE_NOTE and G["spot"][k].get("large_move")]
 
 
 def long_hist(sid):
@@ -113,7 +132,7 @@ hub = dict(page="hub", built=A["built"], version=VERSION, status_url="data/statu
 OUT = Path(os.environ.get("MW_OUT_DIR") or HERE)     # the scheduled run builds into a folder that is uploaded to Pages
 OUT.mkdir(parents=True, exist_ok=True)
 (OUT / "index.html").write_text(render("Industry Market Watch", hub,
-    f"Input-cost signals for {len(A['industries'])} industries from published price, wage, freight and currency data, pulled from each publisher as it releases."))
+    f"Input-cost signals for {len(A['industries'])} industries from published price, wage, freight and currency data, checked against each publisher several times a day."))
 
 for ind in A["industries"]:
     x = G["industries"].get(ind["slug"], dict(spot=[], hs=[], naics=[]))
@@ -129,7 +148,7 @@ for ind in A["industries"]:
     lt = latest_for(set(ind["series"]))
     used |= {v["publisher"] for v in lt.values()}
     payload = dict(page="industry", built=A["built"], version=VERSION, status_url="../data/status.json", sources=SOURCES_OUT, industry=ind, refresh=refresh(ind["series"]),
-                   series={i: A["series"][i] for i in ind["series"]}, latest=lt, extras=extras,
+                   series={i: A["series"][i] for i in ind["series"]}, latest=lt, extras=extras, moves=large_moves(x["spot"]),
                    agency_pubs=sorted({tuple(v) for v in G["publishers"].values() if v[0] in used}))
     out = OUT / ind["slug"] / "index.html"
     out.parent.mkdir(exist_ok=True)
@@ -147,7 +166,7 @@ if SP.exists():
 if OUT != HERE or DATA != HERE / "data":
     from home_summary import summary
     (OUT / "data").mkdir(exist_ok=True)
-    (OUT / "data" / "home.json").write_text(json.dumps(summary(A), separators=(",", ":")))
+    (OUT / "data" / "home.json").write_text(json.dumps(summary(A, latest_for(set(A["series"]))), separators=(",", ":")))
 
 # the monthly history and spot prices, published beside the pages for the Forecast Method Comparison
 # (dawsonwilhelmi.com/forecast-compare/ fetches data/long/<id>.csv and data/agency/spot.json when a series is picked)

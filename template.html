@@ -91,6 +91,10 @@ input[type=search] { width: 220px; max-width: 100%; }
 .act .ctx { display: block; font-size: 13px; color: var(--text-3); margin-top: 3px; }
 .act ul.why { margin: 6px 0 0; padding-left: 18px; font-size: 13px; color: var(--text-3); }
 .act details summary { cursor: pointer; font-size: 13px; color: var(--text-3); margin-top: 4px; }
+.xnote { color: var(--text-2); font-size: 12px; white-space: nowrap; }
+.act .xn, .advice .xn { display: block; color: var(--text); margin-top: 3px; }
+.moves { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--grid); font-size: 14px; color: var(--text-2); display: grid; gap: 6px; }
+.moves p { margin: 0; }
 @media (max-width: 600px) { .act { grid-template-columns: 1fr; } }
 .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
 .seg button { border: 0; background: var(--surface); color: var(--text-2); font: inherit; font-size: 13px; padding: 6px 11px; cursor: pointer; min-height: 32px; }
@@ -279,6 +283,13 @@ const sparkPts = (pts, W = 96, H = 24) => { const vals = pts.map(p => p[1]); con
   const x = i => i / (vals.length - 1 || 1) * (W - 4) + 2, y = v => H - 3 - (v - lo) / (hi - lo || 1) * (H - 6);
   return `<span class="spark"><svg viewBox="0 0 ${W} ${H}" aria-hidden="true"><path d="${vals.map((v, i) => (i ? "L" : "M") + x(i).toFixed(1) + "," + y(v).toFixed(1)).join("")}" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="${x(vals.length - 1)}" cy="${y(vals[vals.length - 1])}" r="2.4" fill="var(--accent)"/></svg></span>`; };
 const shortLbl = s => s.freq === "monthly" ? "1 mo" : "4 wk";
+const monthName = m => new Date(m + "-15T12:00:00").toLocaleString("en-US", { month: "long" });
+/* Rule A: the newest daily or weekly price is outside this month's 80% range (build.py, outside_range) */
+const rangeNote = (s, L) => { const r = L && L.range; if (!r || !r.side) return "";
+  return `Newest ${L.freq} price ${fmt(s, L.latest)} (${dLabel(L.latest_date)}) is ${r.side} the ${monthName(r.month)} range I forecast (${fmt(s, r.lo)} to ${fmt(s, r.hi)}). The signal is based on ${monthName(s.latest_month)}'s average.`; };
+const rangeTag = L => L && L.range && L.range.side ? `<br><span class="xnote">${L.range.side === "below" ? "▼ newest price below" : "▲ newest price above"} ${monthName(L.range.month)} range</span>` : "";
+/* Rule B: a spot price with no monthly series of its own moved a lot from last month's average (analyze_agency.py) */
+const moveLine = m => `<p><b>${esc(m.name)}: large move since ${monthName(m.prev_month)}.</b> The newest ${m.freq} price, ${fmtU(m.unit, m.latest)} on ${dLabel(m.latest_date)}, is ${Math.abs(m.vs_prev_month).toFixed(1)}% ${m.vs_prev_month < 0 ? "below" : "above"} the ${monthName(m.prev_month)} average of ${fmtU(m.unit, m.prev_month_avg)}. A move counts as large past ${m.move_threshold.toFixed(1)}% for this price, twice its usual monthly change. This price has no signal of its own.</p>`;
 function spotTable(items) {
   if (!items.length) return "";
   return `<div class="scroll"><table class="t"><thead><tr><th class="l">Price</th><th>Latest</th><th>4 wk / 1 mo</th><th>52 wk / 12 mo</th><th>vs last month's avg</th><th class="l">6 mo</th><th class="l">Source</th></tr></thead><tbody>
@@ -319,7 +330,7 @@ const methodHTML = ids => `
     <summary><h2>Method and sources</h2></summary>
     <p><b>Cost impact.</b> Every series is converted to what it means for a US buyer: for prices, a rise is a cost increase; for currencies quoted as foreign units per dollar, a rise is a stronger dollar and cheaper imports, so the sign flips (USD per euro keeps its sign). Industry figures are the <b>median</b> driver, so one volatile input such as jet fuel cannot dominate.</p>
     <p><b>Signals.</b> Each driver's latest 3-month and 12-month cost changes are ranked against all of its own 3- and 12-month changes since January 2004 (or its first month of data). <b>Alert</b> means a rise larger than 90% of past moves of that length, <b>Watch</b> larger than 75%, and <b>Opportunity</b> a 3-month fall larger than 90% of past moves. A move also has to be at least 1% over 3 months or 2% over 12 months to count. Ranking each series against itself is the idea behind control charts (Montgomery, <i>Introduction to Statistical Quality Control</i>): a 5% move is routine for jet fuel but rare for warehousing rates. Ranks use actual past moves rather than a bell curve because commodity price changes have fat tails (Mandelbrot, 1963). The 90/75/10 cut-offs and the materiality floors are judgment calls.</p>
-    <p><b>Context.</b> A rising price is not by itself a reason to lock in. Prices are hard to forecast, and futures and "no change" forecasts are hard to beat (Alquist, Kilian and Vigfusson, 2013; Meese and Rogoff, 1983 for exchange rates). Commodity booms have tended to be shorter than slumps (Cashin, McDermott and Scott, 2002), spikes come when stocks are thin (Deaton and Laroque, 1992), and the cause matters for how long a rise lasts (Kilian, 2009). Each signal is therefore paired with: (1) the <b>price level</b> after inflation (CPI-U), ranked against monthly levels since 2004 (wages are not ranked, and currencies are ranked in nominal terms); and (2) the <b>outlook</b>: for crude oil, natural gas, diesel, jet fuel and industrial power, EIA's Short-Term Energy Outlook average for the next 12 months against its current-quarter value; otherwise the backtested forecast when it beat "no change". EIA stopped publishing free NYMEX futures prices in April 2024, so futures curves are not used.</p>
+    <p><b>Context.</b> A rising price is not by itself a reason to lock in. Prices are hard to forecast, and futures and "no change" forecasts are hard to beat (Alquist, Kilian and Vigfusson, 2013; Meese and Rogoff, 1983 for exchange rates). Commodity booms have tended to be shorter than slumps (Cashin, McDermott and Scott, 2002), spikes come when stocks are thin (Deaton and Laroque, 1992), and the cause matters for how long a rise lasts (Kilian, 2009). Each signal is therefore paired with: (1) the <b>price level</b> after inflation (CPI-U), ranked against monthly levels since 2004 (wages are not ranked, and currencies are ranked in nominal terms); and (2) the <b>outlook</b>: for crude oil, natural gas, diesel, jet fuel and industrial power, EIA's Short-Term Energy Outlook average for the next 12 months against its estimate for this month; otherwise the backtested forecast when it beat "no change". EIA stopped publishing free NYMEX futures prices in April 2024, so futures curves are not used.</p>
     <p><b>Advice.</b> When a price is already high (80th percentile or above) or the outlook expects it to fall 5% or more, the page steers away from long fixed-price commitments and toward risk-sharing terms: index-linked pricing with a cap, shorter terms, and covering needs in stages. Hedging is meant to limit damaging outcomes rather than to beat the market (Stulz, 1996), and firms that time hedges on a market view gain little (Brown, Crabb and Haushalter, 2006). Mixing fixed, capped and market-priced volume is supported by procurement contract research (Martínez-de-Albéniz and Simchi-Levi, 2005), and price-adjustment clauses tied to a published index are the U.S. federal standard when market conditions are unstable (FAR 16.203). Fuel hedging has been linked to higher firm value for airlines (Carter, Rogers and Simkins, 2006). Wages are treated differently because they rarely fall (Dickens et al., 2007), and exchange-rate advice relies on hedging rather than forecasts. These are general rules. A buyer should also weigh the category's strategic importance and supply risk (Kraljic, 1983; Mena, van Hoek and Christopher, <i>Leading Procurement Strategy</i>, 2021) and how much of the cost they can pass on.</p>
     <details><summary><b>References</b></summary><ul>
       <li>Alquist, R., Kilian, L. and Vigfusson, R. J. (2013). Forecasting the price of oil. <i>Handbook of Economic Forecasting</i>, vol. 2A, 427–507.</li>
@@ -339,12 +350,13 @@ const methodHTML = ids => `
       <li>Montgomery, D. C. <i>Introduction to Statistical Quality Control</i>. Wiley.</li>
       <li>Stulz, R. M. (1996). Rethinking risk management. <i>Journal of Applied Corporate Finance</i>, 9(3), 8–25.</li>
       <li>U.S. Energy Information Administration. <i>Short-Term Energy Outlook</i>, November 2026, Table 2.</li>
+      <li>Working, H. (1960). Note on the correlation of first differences of averages in a random chain. <i>Econometrica</i>, 28(4), 916–918. <a href="https://doi.org/10.2307/1907574" target="_blank" rel="noopener">doi:10.2307/1907574</a></li>
     </ul></details>
     <p><b>Forecasts.</b> Each series gets a damped-trend exponential smoothing model on log prices (Gardner and McKenzie, 1985; Hyndman and Athanasopoulos, <i>Forecasting: Principles and Practice</i>, 3rd ed., ch. 8). It is tested against the naive forecast (no change from the latest value) in a rolling-origin backtest (Tashman, 2000): the model is refit every month since December 2020 and scored on what actually happened 1 to 6 months later, using mean absolute percentage error (MAPE) from January 2022. Where the naive forecast was more accurate, the page publishes the naive forecast, which is common for commodity prices and exchange rates (Meese and Rogoff, 1983).</p>
     <p><b>Ranges.</b> The 80% range is the 10th to 90th percentile of the chosen method's past errors at each horizon (Williams and Goodman, 1971). "Hit rate" tests it honestly: for each month since January 2023, the range is rebuilt from errors known at the time and checked against the actual outcome. A well-calibrated range hits about 80%.</p>
     <p><b>Lead/lag and correlation.</b> Lead/lag compares monthly log changes of one driver with another 0 to 6 months later and lists pairs where a lagged correlation beats the same-month one and clears a rough significance screen of |r| &gt; 2/√n. Correlations use 12-month % changes since January 2019. Both describe history, not cause and effect.</p>
     <p><b>Data handling.</b> Daily and weekly series (exchange rates, crude oil, jet fuel, diesel) are averaged to monthly. World Bank commodity prices are published in the first week of the following month. Recent BLS values are preliminary and can be revised for four months; they are tagged "Prelim." until then. October 2025 is missing for two BLS consumer price series because collection stopped during the federal government shutdown (<a href="https://www.bls.gov/cpi/additional-resources/2025-federal-government-shutdown-impact-cpi.htm" target="_blank" rel="noopener">BLS</a>); that month is interpolated for calculations and drawn as a dotted bridge in charts. When I moved the site from FRED copies to the publishers' own feeds in November 2026, I compared every overlapping month: all 15,681 BLS values matched exactly and all 1,918 monthly exchange-rate averages matched to within rounding. EIA's own monthly averages for crude oil and jet fuel differ a little from an average of the daily prices in some months (never more than 1.7% for crude, 6.6% for jet fuel, mostly before 2018), and I now use EIA's figure.</p>
-    <p><b>Daily, weekly and agency data.</b> The "Daily/weekly" column and the spot-price tables show the newest value from the publishing agency (EIA, USDA AMS, Federal Reserve) and compare it with last month's average, which is what the monthly series will show next; forecasts stay monthly. Import sourcing uses Census general imports by 4-digit HS code over the latest 12 months; concentration is the Herfindahl-Hirschman Index of country shares, labeled with the U.S. DOJ/FTC 2023 Merger Guidelines cut-offs (1,000 and 1,800) as a yardstick only. Federal demand is USAspending contract obligations by NAICS code; the latest ${3} months are shown lighter and left out of the comparison because agencies, including the Department of Defense with its 90-day delay, are still reporting them.</p>
+    <p><b>Daily, weekly and agency data.</b> The "Daily/weekly" column and the spot-price tables show the newest value from the publishing agency (EIA, USDA AMS, Federal Reserve) and compare it with last month's average, which is what the monthly series will show next; forecasts stay monthly. When the newest daily or weekly price falls outside the 80% range forecast for its monthly series in that month, the page says so beside the signal and in the advice, because the signal is still based on last month's average. The newest price is a better guide to the coming monthly average than last month's average is: averaging prices over a month makes the averages trail the market (Working, 1960). A single day is noisier than a monthly average, so treat the note as a reason to check the market, not as a new signal. Daily and weekly prices that have no monthly series of their own get a "large move" note on the industry pages when they sit more than twice their usual monthly change (and at least 10%) from last month's average. Import sourcing uses Census general imports by 4-digit HS code over the latest 12 months; concentration is the Herfindahl-Hirschman Index of country shares, labeled with the U.S. DOJ/FTC 2023 Merger Guidelines cut-offs (1,000 and 1,800) as a yardstick only. Federal demand is USAspending contract obligations by NAICS code; the latest ${3} months are shown lighter and left out of the comparison because agencies, including the Department of Defense with its 90-day delay, are still reporting them.</p>
     <h2 style="margin-top:6px">Data publishers</h2>
     <ul>${pubList(ids).map(([n, u]) => `<li><a href="${u}" target="_blank" rel="noopener">${esc(n)}</a></li>`).join("")}</ul>
     <p class="note">Every series is pulled directly from its publisher, with no intermediary. World Bank data is used under the Creative Commons Attribution 4.0 licence; U.S. government data is in the public domain. Series links are in the tables. Signals, forecasts and actions are illustrative analysis for purchasing decisions, not financial advice.</p>
@@ -489,7 +501,7 @@ function detailHTML(s, o) {
     </div>
     ${stamps(s)}
     <div class="tiles">${tiles.map(([k, v, d]) => `<div><div class="k">${k}</div><div class="n">${v}</div><div class="d">${d}</div></div>`).join("")}</div>
-    <div class="advice ${s.signal}"><div class="k">What to do</div><p class="what">${esc(c.action)}</p>
+    <div class="advice ${s.signal}"><div class="k">What to do</div><p class="what">${esc(c.action)}</p>${rangeNote(s, LT) ? `<p class="xn">${rangeNote(s, LT)}</p>` : ""}
       <ul>${c.reasons.map(r => `<li>${esc(r)}</li>`).join("")}</ul>
       <p class="note">Advice follows hedging and contracting research cited in <a href="${o.modal ? "#method" : "#method"}" data-method>Method and sources</a>. General guidance, not financial advice.</p></div>
     <div class="dt-chart">
@@ -644,7 +656,7 @@ function hub() {
     <div class="strip">${D.hub_spot.map(s => `<div class="kpi" style="padding:4px 0"><div class="k">${esc(s.name)}</div><div class="n">${fmtU(s.unit, s.latest)}</div><div class="d"><span class="${cls(s.chg_short)}">${pct(s.chg_short)}</span> · ${dLabel(s.latest_date)}</div></div>`).join("")}</div></div>` : ""}
 
   <div class="card">
-    <div class="head"><h2>Industries</h2><span class="note">Click a column to sort · median of each industry's cost drivers · red = rising costs</span></div>
+    <div class="head"><h2>Industries</h2><span class="note">Each figure is the median of the industry's cost drivers, in cost terms · + means costs rose</span></div>
     <div class="scroll"><table class="t" id="ind"><thead><tr>
       <th class="l" data-sort="name" data-first="asc">Industry</th>
       <th class="l" data-sort="alerts">Signals</th>
@@ -653,12 +665,13 @@ function hub() {
   </div>
 
   <div class="card">
-    <div class="head"><div><h2>All cost drivers</h2><span class="note">Click a driver for its full detail: chart, signal context, forecast accuracy and sources</span></div>
+    <div class="head"><div><h2>All cost drivers</h2><span class="note">Each driver has a full detail view with its chart, signal context, forecast accuracy and sources</span></div>
       <div class="filters" id="gf"></div>
     </div>
     <div class="row" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><input type="search" id="q" placeholder="Search drivers or series IDs" aria-label="Search drivers"><span class="note" id="cnt"></span></div>
     <div class="scroll"><table class="t" id="drv"><thead><tr>
       <th class="l" data-sort="name" data-first="asc">Driver</th><th class="l ph" data-sort="group" data-first="asc">Group</th><th class="ph" data-sort="latest_month">Latest</th>
+      <th class="ph" data-sort="dw" title="Newest daily or weekly value vs last month's average">Daily/weekly</th>
       <th class="ph" data-sort="m1">1 mo</th><th class="ph" data-sort="m3">3 mo</th><th data-sort="m12">12 mo</th><th class="l" data-sort="sigr">Signal</th>
       <th class="ph" data-sort="f6">6-mo fcst</th><th class="ph" data-sort="mape">Backtest error, 3 mo</th><th class="l ph">24 mo</th><th class="l ph">Used in</th></tr></thead><tbody></tbody></table></div>
     <p class="note">Changes are raw % changes; color shows cost impact. Backtest error is MAPE of the published method 3 months ahead, with the naive forecast's error alongside.</p>
@@ -685,7 +698,8 @@ function hub() {
   const groups = ["All", ...new Set(ALL.map(s => s.group))];
   let g = "All", q = "";
   document.getElementById("gf").innerHTML = groups.map(x => `<button class="chip" aria-pressed="${x === "All"}" data-g="${esc(x)}">${esc(x)}</button>`).join("");
-  const mk = s => ({ s, sort: { name: s.name, group: s.group, latest_month: s.latest_month, m1: s.cost_change.m1, m3: s.cost_change.m3, m12: s.cost_change.m12, sigr: 4 - ORDER.indexOf(s.signal), f6: s.forecast_6m_cost, mape: s.backtest[s.backtest.chosen].h3 } });
+  const LT = D.latest || {};
+  const mk = s => ({ s, sort: { name: s.name, group: s.group, latest_month: s.latest_month, dw: LT[s.id] && LT[s.id].vs_prev_month !== null ? LT[s.id].vs_prev_month * s.direction : null, m1: s.cost_change.m1, m3: s.cost_change.m3, m12: s.cost_change.m12, sigr: 4 - ORDER.indexOf(s.signal), f6: s.forecast_6m_cost, mape: s.backtest[s.backtest.chosen].h3 } });
   const dtb = document.querySelector("#drv tbody");
   const filt = () => ALL.filter(s => (g === "All" || s.group === g) && (!q || (s.name + " " + s.id).toLowerCase().includes(q))).map(mk);
   let order = [];
@@ -696,8 +710,9 @@ function hub() {
       const b = s.backtest, f = s.forecast[5], ch = b.chosen;
       return `<tr class="click" tabindex="0" data-id="${s.id}" aria-label="${esc(s.name)}: open details"><td class="l"><span class="nm">${esc(s.name)}</span><br><a class="id" href="${s.source}" target="_blank" rel="noopener">${esc(s.id)}</a></td>
       <td class="l ph">${esc(s.group)}</td><td class="ph">${fmt(s, s.latest)}<br><span class="rng">${mLabel(s.latest_month)}</span>${prelimTag(s.fresh)}${stateTag(s.fresh)}</td>
+      ${LT[s.id] ? `<td class="ph">${fmt(s, LT[s.id].latest)} <span class="rng">${dLabel(LT[s.id].latest_date)}</span><br><span class="${cls(LT[s.id].vs_prev_month === null ? null : LT[s.id].vs_prev_month * s.direction)}">${pct(LT[s.id].vs_prev_month)}</span> <span class="rng">vs ${mLabel(LT[s.id].prev_month)} avg</span></td>` : `<td class="fl ph">—</td>`}
       ${["m1", "m3", "m12"].map(k => `<td class="${k === "m12" ? "" : "ph "}${cls(s.cost_change[k])}">${pct(s.change[k])}</td>`).join("")}
-      <td class="l">${sig(s.signal)}</td>
+      <td class="l">${sig(s.signal)}${rangeTag(LT[s.id])}</td>
       <td class="ph ${ch === "ets" ? cls(s.forecast_6m_cost) : "fl"}">${ch === "ets" ? pct(s.forecast_6m_pct) : "Flat"}<br><span class="rng">${fmt(s, f.lo)}–${fmt(s, f.hi)}</span></td>
       <td class="ph">${b[ch].h3.toFixed(1)}%<br><span class="rng">naive ${b.naive.h3.toFixed(1)}%</span></td>
       <td class="l ph">${spark(s)}</td>
@@ -737,7 +752,8 @@ function hub() {
 function industry() {
   const d = D.industry, S = d.series.map(i => D.series[i]);
   const months = [...new Set(S.map(s => s.latest_month))].sort();
-  const acts = S.filter(s => s.signal === "Alert" || s.signal === "Opportunity")
+  const LTx = D.latest || {}, flagged = s => !!(LTx[s.id] && LTx[s.id].range && LTx[s.id].range.side);
+  const acts = S.filter(s => s.signal === "Alert" || s.signal === "Opportunity" || flagged(s))
     .sort((a, b) => ORDER.indexOf(a.signal) - ORDER.indexOf(b.signal) || Math.abs(b.cost_change.m3) - Math.abs(a.cost_change.m3));
   const ets = S.filter(s => s.backtest.chosen === "ets");
   const LT = D.latest || {}, X = D.extras || { spot: [], hs: [], naics: [] };
@@ -763,13 +779,14 @@ function industry() {
       const c = s.context, why = s.group === "Currency"
         ? `Dollar ${s.cost_change.m3 < 0 ? "up" : "down"} ${Math.abs(s.cost_change.m3).toFixed(1)}% in cost terms over 3 months.`
         : `${s.change.m3 > 0 ? "Up" : "Down"} ${Math.abs(s.change.m3).toFixed(1)}% in 3 months, ${pct(s.change.m12)} over 12.`;
-      return `<div class="act">${sig(s.signal)}<div><b>${esc(s.name)}:</b> <span>${why} ${esc(c.action)}</span>
+      return `<div class="act">${sig(s.signal)}<div><b>${esc(s.name)}:</b> <span>${why} ${esc(c.action)}</span>${rangeNote(s, LTx[s.id]) ? `<span class="xn">${rangeNote(s, LTx[s.id])}</span>` : ""}
         <span class="ctx">${ctxLine(c)}</span>
         <details><summary>Why this advice</summary><ul class="why">${c.reasons.map(r => `<li>${esc(r)}</li>`).join("")}</ul></details></div></div>`;
     }).join("") || `<p class="note">Nothing flagged Alert or Opportunity right now. ${STABLE_TXT}</p>`}</div>
+    ${(D.moves || []).length ? `<div class="moves">${D.moves.map(moveLine).join("")}</div>` : ""}
   </div>
   <div class="card">
-    <div class="head"><h2>Cost drivers</h2><span class="note">Click a driver for its full detail below · sort by any column</span></div>
+    <div class="head"><h2>Cost drivers</h2><span class="note">The selected driver's full detail is below the table</span></div>
     <div class="scroll"><table class="t" id="drv"><thead><tr>
       <th class="l" data-sort="name" data-first="asc">Driver</th><th class="l" data-sort="sigr">Signal</th><th class="ph" data-sort="latest_month">Latest</th>
       ${hasLatest ? `<th class="ph" data-sort="dw" title="Newest daily or weekly value vs last month's average">Daily/weekly</th>` : ""}
@@ -777,7 +794,7 @@ function industry() {
       <th class="ph" data-sort="f6">6-mo forecast</th><th class="ph" data-sort="mape">Error, 3 mo ahead</th><th class="ph" data-sort="hit">80% range hit rate</th><th class="l ph">24 mo</th></tr></thead><tbody></tbody></table></div>
   </div>
   <div class="card" id="detail" aria-live="polite"></div>
-  ${X.spot.length ? `<div class="card"><div class="head"><h2>Latest spot prices</h2><span class="note">Daily, weekly or monthly from the publishing agency · red = rising costs</span></div>${spotTable(X.spot)}</div>` : ""}
+  ${X.spot.length ? `<div class="card"><div class="head"><h2>Latest spot prices</h2><span class="note">Daily, weekly or monthly from the publishing agency · + means the price rose</span></div>${spotTable(X.spot)}${(D.moves || []).length ? `<p class="note">Large move since ${monthName(D.moves[0].prev_month)}: ${D.moves.map(m => `${esc(m.name)} ${pct(m.vs_prev_month)}`).join(", ")}. See What to do now.</p>` : ""}</div>` : ""}
   ${X.hs.length ? `<div class="card"><div class="head"><h2>Import sourcing</h2><span class="note">U.S. Census Bureau general imports by HS code · latest 12 months vs prior 12</span></div>
     ${X.hs.some(h => h.data) ? `<div class="three">${X.hs.filter(h => h.data).map(hsBlock).join("")}</div>` : `<p class="note">Census import data will appear after the next daily refresh.</p>`}</div>` : ""}
   ${X.naics.length ? `<div class="card"><div class="head"><h2>Federal demand</h2><span class="note">USAspending.gov contract obligations by NAICS code · lighter bars are still being reported</span></div>
@@ -812,7 +829,7 @@ function industry() {
       const b = s.backtest, f = s.forecast[5], ch = b.chosen, beat = ch === "ets";
       return `<tr class="click${s.id === selId ? " sel" : ""}" tabindex="0" data-id="${s.id}">
         <td class="l"><span class="nm">${esc(s.name)}</span><br><span class="id">${esc(s.id)} · ${esc(s.group)}</span></td>
-        <td class="l">${sig(s.signal)}</td>
+        <td class="l">${sig(s.signal)}${rangeTag(LT[s.id])}</td>
         <td class="ph">${fmt(s, s.latest)}<br><span class="rng">${mLabel(s.latest_month)}</span>${prelimTag(s.fresh)}${stateTag(s.fresh)}</td>
         ${hasLatest ? (LT[s.id] ? `<td class="ph">${fmt(s, LT[s.id].latest)} <span class="rng">${dLabel(LT[s.id].latest_date)}</span><br><span class="${cls(LT[s.id].vs_prev_month === null ? null : LT[s.id].vs_prev_month * s.direction)}">${pct(LT[s.id].vs_prev_month)}</span> <span class="rng">vs ${mLabel(LT[s.id].prev_month)} avg</span></td>` : `<td class="fl ph">—</td>`) : ""}
         ${["m1", "m3", "m12"].map(k => `<td class="${k === "m12" ? "" : "ph "}${cls(s.cost_change[k])}">${pct(s.change[k])}</td>`).join("")}
@@ -857,11 +874,13 @@ function industry() {
     document.getElementById("e-fixed").textContent = fixed >= 0 ? `Fixed (non-indexed) share: ${fixed}%` : `Weights add up to ${wsum}%; reduce them to 100% or less.`;
     const out = document.getElementById("e-out");
     if (fixed < 0 || a >= z) { out.innerHTML = `<p class="note">${a >= z ? "Choose an adjust-to month after the base month." : "Weights exceed 100%."}</p>`; return; }
-    let factor = fixed / 100, flo = factor, fhi = factor, anyEst = false; const lines = [];
+    let factor = fixed / 100, flo = factor, fhi = factor, anyEst = false; const lines = [], estNotes = [];
     for (const [id, w] of comps) {
       const s = D.series[id], b0 = val(s, a), b1 = val(s, z);
       if (!b0 || !b1) { lines.push(`<tr><td class="l">${esc(s.name)}</td><td colspan="3" class="note">No value for one of these months</td></tr>`); factor = NaN; continue; }
       anyEst = anyEst || b0.est || b1.est;
+      if (b0.est) estNotes.push(`${esc(s.name)}: the base month, ${mLabel(a, true)}, was not published and is interpolated from the months either side`);
+      if (b1.est) estNotes.push(`${esc(s.name)}: ${mLabel(z, true)} is ${z > s.latest_month ? "a forecast" : "interpolated because it was not published"}`);
       const r = b1.v / b0.v, adj = s.direction < 0 ? 1 / r : r;   // currencies: foreign units per USD fall = cost up
       const rl = (b1.lo ?? b1.v) / b0.v, rh = (b1.hi ?? b1.v) / b0.v;
       factor += w / 100 * adj;
@@ -877,7 +896,7 @@ function industry() {
       <div class="scroll"><table class="t"><thead><tr><th class="l">Component</th><th>Weight</th><th>Index change</th><th>$ impact</th></tr></thead><tbody>${lines.join("")}
       <tr><td class="l">Fixed share</td><td>${fixed}%</td><td>0.0%</td><td>$0</td></tr></tbody></table></div>
       <div class="formula">P₁ = P₀ × [ F + Σ wᵢ × Iᵢ(${z}) / Iᵢ(${a}) ]</div>
-      ${anyEst ? `<div class="note">Uses a forecast or interpolated value for at least one month.</div>` : ""}`;
+      ${anyEst ? `<div class="note">Not every value here is published. ${estNotes.join(". ")}.</div>` : ""}`;
   }
   compsEl.addEventListener("change", e => { const i = +e.target.dataset.i; if (e.target.tagName === "SELECT") comps[i][0] = e.target.value; calc(); });
   compsEl.addEventListener("input", e => { if (e.target.type === "number") { comps[+e.target.dataset.i][1] = +e.target.value; calc(); } });
