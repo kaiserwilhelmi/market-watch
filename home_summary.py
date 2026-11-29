@@ -12,8 +12,11 @@ def _r(v, digits=5):
     return None if v is None else float(f"{v:.{digits}g}")
 
 
-def summary(analytics):
+def summary(analytics, latest=None):
+    """latest: build.latest_for() output. A series whose newest daily or weekly price sits outside its own 80% range
+    for that month gets "x": [side, price, date, lo, hi] so the home page can say so beside the signal."""
     series = {}
+    latest = latest or {}
     for sid, s in analytics["series"].items():
         hist = s["series"][-48:]
         p12 = s.get("context", {}).get("p12")
@@ -27,6 +30,9 @@ def summary(analytics):
             "h0": hist[0][0], "h": [_r(v) for _, v in hist],
             "f": [[_r(f["mid"]), _r(f["lo"]), _r(f["hi"])] for f in s["forecast"]],
         }
+        r = (latest.get(sid) or {}).get("range")
+        if r and r.get("side"):
+            series[sid]["x"] = [r["side"], _r(latest[sid]["latest"]), latest[sid]["latest_date"], _r(r["lo"]), _r(r["hi"])]
     industries = [{"slug": i["slug"], "name": i["name"], "s": i["series"], "p12": round(i["pressure_12m"], 1),
                    "a": i["alerts"], "w": i["watches"], "o": i["opportunities"]} for i in analytics["industries"]]
     return {"schema": SCHEMA, "built": analytics["built"], "series": series, "ind": industries}

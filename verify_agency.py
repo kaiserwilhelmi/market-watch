@@ -11,7 +11,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 from paths import DATA
 sys.path.insert(0, str(HERE))
-from agency import SPOT, USA_LAG_MONTHS, TOP_N  # noqa: E402
+from agency import SPOT, USA_LAG_MONTHS, TOP_N, LARGE_MOVE_FLOOR  # noqa: E402
 
 A = json.loads((DATA / "agency_analytics.json").read_text())
 raw = {n: json.loads(p.read_text()) if (p := DATA / "agency" / f"{n}.json").exists() else {}
@@ -65,6 +65,17 @@ for key, s in A["spot"].items():
         pm = ym_add(d[:7], -1)
         vals = [x for dd, x in rows if dd[:7] == pm]
         check(close(s["prev_month_avg"], sum(vals) / len(vals) if vals else None), f"{key} prev-month avg")
+        # Rule B threshold: max(floor, 2 x median absolute change between complete monthly averages)
+        mon = {}
+        for dd, x in rows:
+            mon.setdefault(dd[:7], []).append(x)
+        means = [sum(mon[k]) / len(mon[k]) for k in sorted(mon)][1:-1]
+        ch = sorted(abs(means[i] / means[i - 1] - 1) * 100 for i in range(1, len(means)))
+        med = None if len(ch) < 3 else (ch[len(ch) // 2] if len(ch) % 2 else (ch[len(ch) // 2 - 1] + ch[len(ch) // 2]) / 2)
+        thr = None if med is None else max(LARGE_MOVE_FLOOR, 2 * med)
+        check(close(s["move_threshold"], thr), f"{key} move threshold")
+        vs = chg(v, sum(vals) / len(vals)) if vals else None
+        check(s["large_move"] == bool(vs is not None and thr is not None and abs(vs) > thr), f"{key} large move")
 
 # Census: trailing-12 shares, YoY, HHI
 for hs, c in A["census"].items():
