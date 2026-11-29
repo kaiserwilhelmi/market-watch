@@ -23,7 +23,7 @@
    "ok": true
   }
  },
- "run": "2026-11-28T03:23:06Z",
+ "run": "2026-11-29T07:28:24Z",
  "schema": 1,
  "series": {
   "APU0000708111": {
@@ -1464,5 +1464,5 @@
    "url": "https://www.worldbank.org/en/research/commodity-markets"
   }
  },
- "version": "cd7d2a8518ca"
+ "version": "aa537e6460e8"
 }
