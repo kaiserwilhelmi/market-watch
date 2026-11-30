@@ -1,29 +1,27 @@
 {
  "groups": {
   "census": {
-   "checked": "2026-11-25T19:16:20Z",
-   "failed": [
-    "STEO"
-   ],
+   "checked": "2026-11-30T22:26:29Z",
+   "failed": [],
    "ok": true
   },
   "spot": {
-   "checked": "2026-11-28T03:23:06Z",
+   "checked": "2026-11-30T22:26:29Z",
    "failed": [],
    "ok": true
   },
   "steo": {
-   "checked": "2026-11-27T21:10:13Z",
+   "checked": "2026-11-30T22:26:29Z",
    "failed": [],
    "ok": true
   },
   "usa": {
-   "checked": "2026-11-27T12:04:46Z",
+   "checked": "2026-11-30T22:26:29Z",
    "failed": [],
    "ok": true
   }
  },
- "run": "2026-11-29T18:15:53Z",
+ "run": "2026-11-30T22:26:29Z",
  "schema": 1,
  "series": {
   "APU0000708111": {
@@ -1435,15 +1433,15 @@
   },
   "FRB": {
    "api": "H.10 Data Download Program",
-   "checked": "2026-11-29T18:15:53Z",
-   "error": null,
-   "fails": 0,
+   "checked": "2026-11-30T22:26:29Z",
+   "error": "H.10: not the expected CSV (0 characters):",
+   "fails": 1,
    "keyed": false,
    "last_ok": "2026-11-29T18:15:53Z",
    "missing": [],
    "name": "Board of Governors of the Federal Reserve System",
    "next_check": "2026-12-01T21:30:00Z",
-   "ok": true,
+   "ok": false,
    "rights": "Public domain (U.S. government work)",
    "series": 7,
    "url": "https://www.federalreserve.gov/releases/h10/"
@@ -1464,5 +1462,5 @@
    "url": "https://www.worldbank.org/en/research/commodity-markets"
   }
  },
- "version": "aa537e6460e8"
+ "version": "1737ed617c9b"
 }
