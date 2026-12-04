@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29 07:33 UTC",
+ "built": "2026-12-04 16:28 UTC",
  "series": {
   "PCU336413336413": {
    "id": "PCU336413336413",
@@ -18235,90 +18235,90 @@
    "publisher_url": "https://www.worldbank.org/en/research/commodity-markets",
    "source": "https://www.worldbank.org/en/research/commodity-markets",
    "code": "Nickel",
-   "latest_month": "2026-10",
-   "latest": 15436.0,
+   "latest_month": "2026-11",
+   "latest": 15646.0,
    "change": {
-    "m1": -5.439843175692227,
-    "m3": -7.296859047504656,
-    "m12": 2.279353299761455
+    "m1": 1.3604560767038087,
+    "m3": -6.596621097247923,
+    "m12": 6.6457637516188495
    },
    "cost_change": {
-    "m1": -5.439843175692227,
-    "m3": -7.296859047504656,
-    "m12": 2.279353299761455
+    "m1": 1.3604560767038087,
+    "m3": -6.596621097247923,
+    "m12": 6.6457637516188495
    },
    "signal": "Stable",
    "low": 10835.0,
    "high": 33924.0,
-   "range_pct": 19.927238078738792,
+   "range_pct": 20.83676209450388,
    "forecast": [
     {
-     "month": "2026-11",
-     "mid": 15436.000000000007,
-     "lo": 14346.970194121724,
-     "hi": 16486.853820933295
-    },
-    {
      "month": "2026-12",
-     "mid": 15436.000000000007,
-     "lo": 13609.027814718898,
-     "hi": 17328.54274596511
+     "mid": 15645.99999999999,
+     "lo": 14559.660269788756,
+     "hi": 16700.366874770476
     },
     {
      "month": "2027-01",
-     "mid": 15436.000000000007,
-     "lo": 12911.63513083016,
-     "hi": 18100.065401803953
+     "mid": 15645.99999999999,
+     "lo": 13823.608841481977,
+     "hi": 17563.182487275975
     },
     {
      "month": "2027-02",
-     "mid": 15436.000000000007,
-     "lo": 12602.766653649735,
-     "hi": 18744.94331229999
+     "mid": 15645.99999999999,
+     "lo": 13094.905534144835,
+     "hi": 18335.62534393829
     },
     {
      "month": "2027-03",
-     "mid": 15436.000000000007,
-     "lo": 12171.306065507126,
-     "hi": 19014.693317659585
+     "mid": 15645.99999999999,
+     "lo": 12787.101192429947,
+     "hi": 18994.967466997263
     },
     {
      "month": "2027-04",
-     "mid": 15436.000000000007,
-     "lo": 11870.629489052202,
-     "hi": 19099.606010957217
+     "mid": 15645.99999999999,
+     "lo": 12338.756640143065,
+     "hi": 19249.78862947897
+    },
+    {
+     "month": "2027-05",
+     "mid": 15645.99999999999,
+     "lo": 12047.691060395284,
+     "hi": 19292.18249318471
     }
    ],
-   "forecast_6m_pct": 4.440892098500626e-14,
-   "forecast_6m_cost": 4.440892098500626e-14,
+   "forecast_6m_pct": -5.551115123125783e-14,
+   "forecast_6m_cost": -5.551115123125783e-14,
    "backtest": {
     "ets": {
-     "h1": 6.189399911478997,
-     "h3": 14.11560847582099,
-     "h6": 20.73726469513867,
-     "avg": 14.780015515202953
+     "h1": 6.1047579643039995,
+     "h3": 13.99442435849406,
+     "h6": 20.746149710857363,
+     "avg": 14.676649049063897
     },
     "naive": {
-     "h1": 5.468214571861414,
-     "h3": 11.271424143008012,
-     "h6": 13.902483230137127,
-     "avg": 11.02737433248464
+     "h1": 5.397076322147544,
+     "h3": 11.196264925976841,
+     "h6": 14.021244969687508,
+     "avg": 10.985786799951528
     },
-    "n_origins_h3": 55,
-    "n_origins_h6": 52,
+    "n_origins_h3": 56,
+    "n_origins_h6": 53,
     "coverage80": {
      "h3": 100.0,
-     "n3": 42,
-     "h6": 91.66666666666666,
-     "n6": 36
+     "n3": 43,
+     "h6": 91.8918918918919,
+     "n6": 37
     },
     "chosen": "naive"
    },
    "context": {
     "window_start": "2004-01",
-    "p3": 33.210332103321036,
-    "p12": 53.43511450381679,
-    "level_pct": 11.678832116788321,
+    "p3": 36.76470588235294,
+    "p12": 57.414448669201526,
+    "level_pct": 14.181818181818182,
     "level_basis": "real",
     "outlook": null,
     "outlook_source": null,
@@ -18327,9 +18327,9 @@
     "stance": "stable",
     "action": "No unusual move. Review at the normal contract cycle.",
     "reasons": [
-     "3-month move -7.3% (cost terms) is at the 33rd percentile of 3-month moves since 2004.",
-     "12-month move +2.3% is at the 53rd percentile of 12-month moves.",
-     "Price level after inflation is at the 11th percentile of monthly levels since 2004.",
+     "3-month move -6.6% (cost terms) is at the 36th percentile of 3-month moves since 2004.",
+     "12-month move +6.6% is at the 57th percentile of 12-month moves.",
+     "Price level after inflation is at the 14th percentile of monthly levels since 2004.",
      "No forecast beat \"no change\" in backtests, so no direction is assumed."
     ]
    },
@@ -18758,6 +18758,10 @@
     [
      "2026-10",
      15436.0
+    ],
+    [
+     "2026-11",
+     15646.0
     ]
    ]
   },
@@ -18771,90 +18775,90 @@
    "publisher_url": "https://www.worldbank.org/en/research/commodity-markets",
    "source": "https://www.worldbank.org/en/research/commodity-markets",
    "code": "Aluminum",
-   "latest_month": "2026-10",
-   "latest": 3061.0,
+   "latest_month": "2026-11",
+   "latest": 3093.0,
    "change": {
-    "m1": -6.7621078282059095,
-    "m3": -3.163555836760523,
-    "m12": 9.5954171142141
+    "m1": 1.0454099967331043,
+    "m3": -4.860043063672714,
+    "m12": 9.719758779709121
    },
    "cost_change": {
-    "m1": -6.7621078282059095,
-    "m3": -3.163555836760523,
-    "m12": 9.5954171142141
+    "m1": 1.0454099967331043,
+    "m3": -4.860043063672714,
+    "m12": 9.719758779709121
    },
    "signal": "Stable",
    "low": 1460.0,
    "high": 3666.0,
-   "range_pct": 72.57479601087941,
+   "range_pct": 74.02538531278331,
    "forecast": [
     {
-     "month": "2026-11",
-     "mid": 3060.999999999998,
-     "lo": 2852.4801822517643,
-     "hi": 3270.1524713881677
-    },
-    {
      "month": "2026-12",
-     "mid": 3060.999999999998,
-     "lo": 2811.9530680014013,
-     "hi": 3454.969426168613
+     "mid": 3093.000000000002,
+     "lo": 2883.8480048735887,
+     "hi": 3301.1562407352517
     },
     {
      "month": "2027-01",
-     "mid": 3060.999999999998,
-     "lo": 2772.169932609791,
-     "hi": 3557.513204011865
+     "mid": 3093.000000000002,
+     "lo": 2841.7258530590393,
+     "hi": 3488.6976297889123
     },
     {
      "month": "2027-02",
-     "mid": 3060.999999999998,
-     "lo": 2755.011269391867,
-     "hi": 3611.757554914303
+     "mid": 3093.000000000002,
+     "lo": 2809.5774729949576,
+     "hi": 3590.942177365591
     },
     {
      "month": "2027-03",
-     "mid": 3060.999999999998,
-     "lo": 2704.7293153436153,
-     "hi": 3697.079538669483
+     "mid": 3093.000000000002,
+     "lo": 2786.144101713655,
+     "hi": 3647.2558977746025
     },
     {
      "month": "2027-04",
-     "mid": 3060.999999999998,
-     "lo": 2668.3711344900084,
-     "hi": 3816.50490400405
+     "mid": 3093.000000000002,
+     "lo": 2739.42659137415,
+     "hi": 3735.6430589630713
+    },
+    {
+     "month": "2027-05",
+     "mid": 3093.000000000002,
+     "lo": 2649.9858643575776,
+     "hi": 3856.243524635719
     }
    ],
-   "forecast_6m_pct": -5.551115123125783e-14,
-   "forecast_6m_cost": -5.551115123125783e-14,
+   "forecast_6m_pct": 6.661338147750939e-14,
+   "forecast_6m_cost": 6.661338147750939e-14,
    "backtest": {
     "ets": {
-     "h1": 4.2434226887275734,
-     "h3": 9.29068777927016,
-     "h6": 14.829898980278164,
-     "avg": 10.054814654428863
+     "h1": 4.206953709403318,
+     "h3": 9.200860380129823,
+     "h6": 15.066538078685788,
+     "avg": 10.036984387670707
     },
     "naive": {
-     "h1": 4.008499114995835,
-     "h3": 8.194071660349886,
-     "h6": 10.743865696336693,
-     "avg": 8.119390092140714
+     "h1": 3.957224893100555,
+     "h3": 8.138968757219187,
+     "h6": 10.89069281906196,
+     "avg": 8.107321102540771
     },
-    "n_origins_h3": 55,
-    "n_origins_h6": 52,
+    "n_origins_h3": 56,
+    "n_origins_h6": 53,
     "coverage80": {
-     "h3": 88.09523809523809,
-     "n3": 42,
-     "h6": 88.88888888888889,
-     "n6": 36
+     "h3": 88.37209302325581,
+     "n3": 43,
+     "h6": 86.48648648648648,
+     "n6": 37
     },
     "chosen": "naive"
    },
    "context": {
     "window_start": "2004-01",
-    "p3": 31.365313653136536,
-    "p12": 59.16030534351145,
-    "level_pct": 64.96350364963503,
+    "p3": 25.735294117647058,
+    "p12": 60.07604562737643,
+    "level_pct": 66.54545454545455,
     "level_basis": "real",
     "outlook": null,
     "outlook_source": null,
@@ -18863,9 +18867,9 @@
     "stance": "stable",
     "action": "No unusual move. Review at the normal contract cycle.",
     "reasons": [
-     "3-month move -3.2% (cost terms) is at the 31st percentile of 3-month moves since 2004.",
-     "12-month move +9.6% is at the 59th percentile of 12-month moves.",
-     "Price level after inflation is at the 64th percentile of monthly levels since 2004.",
+     "3-month move -4.9% (cost terms) is at the 25th percentile of 3-month moves since 2004.",
+     "12-month move +9.7% is at the 60th percentile of 12-month moves.",
+     "Price level after inflation is at the 66th percentile of monthly levels since 2004.",
      "No forecast beat \"no change\" in backtests, so no direction is assumed."
     ]
    },
@@ -19294,6 +19298,10 @@
     [
      "2026-10",
      3061.0
+    ],
+    [
+     "2026-11",
+     3093.0
     ]
    ]
   },
@@ -19307,101 +19315,101 @@
    "publisher_url": "https://www.worldbank.org/en/research/commodity-markets",
    "source": "https://www.worldbank.org/en/research/commodity-markets",
    "code": "Copper",
-   "latest_month": "2026-10",
-   "latest": 14508.0,
+   "latest_month": "2026-11",
+   "latest": 13109.0,
    "change": {
-    "m1": 0.23490396573164762,
-    "m3": 7.125452263161791,
-    "m12": 35.08379888268156
+    "m1": -9.642955610697545,
+    "m3": -8.495043975987715,
+    "m12": 21.24491305956344
    },
    "cost_change": {
-    "m1": 0.23490396573164762,
-    "m3": 7.125452263161791,
-    "m12": 35.08379888268156
+    "m1": -9.642955610697545,
+    "m3": -8.495043975987715,
+    "m12": 21.24491305956344
    },
-   "signal": "Watch",
+   "signal": "Stable",
    "low": 5058.0,
    "high": 14508.0,
-   "range_pct": 100.0,
+   "range_pct": 85.19576719576719,
    "forecast": [
     {
-     "month": "2026-11",
-     "mid": 14507.999999999993,
-     "lo": 13863.694190961132,
-     "hi": 15428.732115976447
-    },
-    {
      "month": "2026-12",
-     "mid": 14507.999999999993,
-     "lo": 13492.635836666663,
-     "hi": 15999.058830375929
+     "mid": 13109.000000000005,
+     "lo": 12479.26200964968,
+     "hi": 13929.545785248378
     },
     {
      "month": "2027-01",
-     "mid": 14507.999999999993,
-     "lo": 13521.522806405746,
-     "hi": 16835.390807629054
+     "mid": 13109.000000000005,
+     "lo": 12187.76030647362,
+     "hi": 14443.421555879426
     },
     {
      "month": "2027-02",
-     "mid": 14507.999999999993,
-     "lo": 13274.667905651684,
-     "hi": 16935.338275746908
+     "mid": 13109.000000000005,
+     "lo": 12080.424335355166,
+     "hi": 15194.628665010992
     },
     {
      "month": "2027-03",
-     "mid": 14507.999999999993,
-     "lo": 13555.221781458777,
-     "hi": 17149.92574604035
+     "mid": 13109.000000000005,
+     "lo": 12003.255887666539,
+     "hi": 15300.58448630653
     },
     {
      "month": "2027-04",
-     "mid": 14507.999999999993,
-     "lo": 13205.003331301361,
-     "hi": 17450.5471757953
+     "mid": 13109.000000000005,
+     "lo": 12261.909234871866,
+     "hi": 15455.239759480202
+    },
+    {
+     "month": "2027-05",
+     "mid": 13109.000000000005,
+     "lo": 11961.91828012064,
+     "hi": 15757.839974321227
     }
    ],
-   "forecast_6m_pct": -5.551115123125783e-14,
-   "forecast_6m_cost": -5.551115123125783e-14,
+   "forecast_6m_pct": 4.440892098500626e-14,
+   "forecast_6m_cost": 4.440892098500626e-14,
    "backtest": {
     "ets": {
-     "h1": 3.8228632209648317,
-     "h3": 7.582438813551633,
-     "h6": 12.313213173586128,
-     "avg": 8.299293642817412
+     "h1": 3.953001417568148,
+     "h3": 7.669221036226433,
+     "h6": 12.235473414987448,
+     "avg": 8.313587108689111
     },
     "naive": {
-     "h1": 3.5786557367760348,
-     "h3": 6.938819704308317,
-     "h6": 11.10990602377053,
-     "avg": 7.584106111733731
+     "h1": 3.700955764851773,
+     "h3": 6.98069253499201,
+     "h6": 10.962751241638122,
+     "avg": 7.565548313010887
     },
-    "n_origins_h3": 55,
-    "n_origins_h6": 52,
+    "n_origins_h3": 56,
+    "n_origins_h6": 53,
     "coverage80": {
-     "h3": 88.09523809523809,
-     "n3": 42,
-     "h6": 75.0,
-     "n6": 36
+     "h3": 86.04651162790698,
+     "n3": 43,
+     "h6": 75.67567567567568,
+     "n6": 37
     },
     "chosen": "naive"
    },
    "context": {
     "window_start": "2004-01",
-    "p3": 70.47970479704797,
-    "p12": 82.44274809160305,
-    "level_pct": 98.90510948905109,
+    "p3": 15.808823529411764,
+    "p12": 67.68060836501901,
+    "level_pct": 92.0,
     "level_basis": "real",
     "outlook": null,
     "outlook_source": null,
     "steo": null,
-    "signal": "Watch",
-    "stance": "rise_high",
-    "action": "The price is already high for this series and hard to forecast. Cover upcoming needs in stages, a share now and more later, instead of all at once. Prefer index-linked pricing with a cap over long fixed terms.",
+    "signal": "Stable",
+    "stance": "stable",
+    "action": "No unusual move. Review at the normal contract cycle.",
     "reasons": [
-     "3-month move +7.1% (cost terms) is at the 70th percentile of 3-month moves since 2004.",
-     "12-month move +35.1% is at the 82nd percentile of 12-month moves.",
-     "Price level after inflation is at the 98th percentile of monthly levels since 2004.",
+     "3-month move -8.5% (cost terms) is at the 15th percentile of 3-month moves since 2004.",
+     "12-month move +21.2% is at the 67th percentile of 12-month moves.",
+     "Price level after inflation is at the 92nd percentile of monthly levels since 2004.",
      "No forecast beat \"no change\" in backtests, so no direction is assumed."
     ]
    },
@@ -19830,6 +19838,10 @@
     [
      "2026-10",
      14508.0
+    ],
+    [
+     "2026-11",
+     13109.0
     ]
    ]
   },
@@ -19843,101 +19855,101 @@
    "publisher_url": "https://www.worldbank.org/en/research/commodity-markets",
    "source": "https://www.worldbank.org/en/research/commodity-markets",
    "code": "Wheat, US HRW",
-   "latest_month": "2026-10",
-   "latest": 317.0,
+   "latest_month": "2026-11",
+   "latest": 281.0,
    "change": {
-    "m1": -8.645533141210372,
-    "m3": 2.2580645161290214,
-    "m12": 37.348353552859614
+    "m1": -11.356466876971606,
+    "m3": -14.848484848484844,
+    "m12": 14.274095160634403
    },
    "cost_change": {
-    "m1": -8.645533141210372,
-    "m3": 2.2580645161290214,
-    "m12": 37.348353552859614
+    "m1": -11.356466876971606,
+    "m3": -14.848484848484844,
+    "m12": 14.274095160634403
    },
-   "signal": "Watch",
+   "signal": "Opportunity",
    "low": 181.1,
    "high": 522.3,
-   "range_pct": 39.830011723329434,
+   "range_pct": 29.27901524032826,
    "forecast": [
     {
-     "month": "2026-11",
-     "mid": 316.9999999999999,
-     "lo": 296.7867711743976,
-     "hi": 339.73908694369067
-    },
-    {
      "month": "2026-12",
-     "mid": 316.9999999999999,
-     "lo": 289.4211215992139,
-     "hi": 355.1365369556519
+     "mid": 280.9999999999999,
+     "lo": 261.3330890436055,
+     "hi": 301.07142857142827
     },
     {
      "month": "2027-01",
-     "mid": 316.9999999999999,
-     "lo": 284.4544188235321,
-     "hi": 371.3695133322935
+     "mid": 280.9999999999999,
+     "lo": 255.67666354886842,
+     "hi": 314.67211343289983
     },
     {
      "month": "2027-02",
-     "mid": 316.9999999999999,
-     "lo": 275.8392618950396,
-     "hi": 371.810588784758
+     "mid": 280.9999999999999,
+     "lo": 250.1418770164203,
+     "hi": 329.0056356134446
     },
     {
      "month": "2027-03",
-     "mid": 316.9999999999999,
-     "lo": 267.97176641853696,
-     "hi": 389.70642312897695
+     "mid": 280.9999999999999,
+     "lo": 244.85949848238286,
+     "hi": 329.39681572678853
     },
     {
      "month": "2027-04",
-     "mid": 316.9999999999999,
-     "lo": 268.12710500779144,
-     "hi": 401.89196391332604
+     "mid": 280.9999999999999,
+     "lo": 237.58554163220273,
+     "hi": 345.3855855517609
+    },
+    {
+     "month": "2027-05",
+     "mid": 280.9999999999999,
+     "lo": 237.9083048563438,
+     "hi": 355.99222647062015
     }
    ],
-   "forecast_6m_pct": -3.3306690738754696e-14,
-   "forecast_6m_cost": -3.3306690738754696e-14,
+   "forecast_6m_pct": -4.440892098500626e-14,
+   "forecast_6m_cost": -4.440892098500626e-14,
    "backtest": {
     "ets": {
-     "h1": 4.804524122239627,
-     "h3": 10.203102185450728,
-     "h6": 15.813323692980225,
-     "avg": 10.592124887129042
+     "h1": 4.945030685921525,
+     "h3": 10.342047520477921,
+     "h6": 15.676751035616848,
+     "avg": 10.626767588749956
     },
     "naive": {
-     "h1": 4.69326421515439,
-     "h3": 8.716414188046844,
-     "h6": 11.75434331150497,
-     "avg": 8.658729127046943
+     "h1": 4.833231864899243,
+     "h3": 8.872151835044738,
+     "h6": 11.680283654583402,
+     "avg": 8.720112972972737
     },
-    "n_origins_h3": 55,
-    "n_origins_h6": 52,
+    "n_origins_h3": 56,
+    "n_origins_h6": 53,
     "coverage80": {
-     "h3": 88.09523809523809,
-     "n3": 42,
-     "h6": 88.88888888888889,
-     "n6": 36
+     "h3": 86.04651162790698,
+     "n3": 43,
+     "h6": 89.1891891891892,
+     "n6": 37
     },
     "chosen": "naive"
    },
    "context": {
     "window_start": "2004-01",
-    "p3": 59.40959409594095,
-    "p12": 87.02290076335878,
-    "level_pct": 48.9051094890511,
+    "p3": 6.61764705882353,
+    "p12": 63.49809885931559,
+    "level_pct": 31.636363636363633,
     "level_basis": "real",
     "outlook": null,
     "outlook_source": null,
     "steo": null,
-    "signal": "Watch",
-    "stance": "rise",
-    "action": "Costs are rising from a normal level, with no sign of easing. Securing more of the next 6 to 12 months is reasonable, in stages. Check escalation clauses and expect supplier increase notices.",
+    "signal": "Opportunity",
+    "stance": "fall",
+    "action": "Costs are easing. Ask suppliers to pass decreases through and rebid before renewal. Fixing part of the volume can secure the savings.",
     "reasons": [
-     "3-month move +2.3% (cost terms) is at the 59th percentile of 3-month moves since 2004.",
-     "12-month move +37.3% is at the 87th percentile of 12-month moves.",
-     "Price level after inflation is at the 48th percentile of monthly levels since 2004.",
+     "3-month move -14.8% (cost terms) is at the 6th percentile of 3-month moves since 2004.",
+     "12-month move +14.3% is at the 63rd percentile of 12-month moves.",
+     "Price level after inflation is at the 31st percentile of monthly levels since 2004.",
      "No forecast beat \"no change\" in backtests, so no direction is assumed."
     ]
    },
@@ -20366,6 +20378,10 @@
     [
      "2026-10",
      317.0
+    ],
+    [
+     "2026-11",
+     281.0
     ]
    ]
   },
@@ -20379,90 +20395,90 @@
    "publisher_url": "https://www.worldbank.org/en/research/commodity-markets",
    "source": "https://www.worldbank.org/en/research/commodity-markets",
    "code": "Maize",
-   "latest_month": "2026-10",
-   "latest": 226.5,
+   "latest_month": "2026-11",
+   "latest": 211.8,
    "change": {
-    "m1": -5.467445742904841,
-    "m3": 6.138706654170578,
-    "m12": 14.336193841494204
+    "m1": -3.8583749432591907,
+    "m3": -5.446428571428563,
+    "m12": 4.851485148514856
    },
    "cost_change": {
-    "m1": -5.467445742904841,
-    "m3": 6.138706654170578,
-    "m12": 14.336193841494204
+    "m1": -3.8583749432591907,
+    "m3": -5.446428571428563,
+    "m12": 4.851485148514856
    },
    "signal": "Stable",
    "low": 143.9,
    "high": 348.2,
-   "range_pct": 40.43073910915321,
+   "range_pct": 33.235438081253065,
    "forecast": [
     {
-     "month": "2026-11",
-     "mid": 226.50000000000003,
-     "lo": 208.7200935225533,
-     "hi": 244.48123769176883
-    },
-    {
      "month": "2026-12",
-     "mid": 226.50000000000003,
-     "lo": 203.0600838726876,
-     "hi": 253.34130208204905
+     "mid": 211.79999999999998,
+     "lo": 195.06554448643087,
+     "hi": 228.53643892339542
     },
     {
      "month": "2027-01",
-     "mid": 226.50000000000003,
-     "lo": 194.96903220738858,
-     "hi": 267.15419566507796
+     "mid": 211.79999999999998,
+     "lo": 189.3605744916354,
+     "hi": 236.78649115015435
     },
     {
      "month": "2027-02",
-     "mid": 226.50000000000003,
-     "lo": 194.99215728788468,
-     "hi": 269.78923990166
+     "mid": 211.79999999999998,
+     "lo": 182.32020145116311,
+     "hi": 249.73886259635884
     },
     {
      "month": "2027-03",
-     "mid": 226.50000000000003,
-     "lo": 189.2437653596739,
-     "hi": 278.078432642098
+     "mid": 211.79999999999998,
+     "lo": 182.43746230466743,
+     "hi": 252.20254670218782
     },
     {
      "month": "2027-04",
-     "mid": 226.50000000000003,
-     "lo": 184.9337799031193,
-     "hi": 271.7949975747319
+     "mid": 211.79999999999998,
+     "lo": 177.3596995785501,
+     "hi": 259.4329113515344
+    },
+    {
+     "month": "2027-05",
+     "mid": 211.79999999999998,
+     "lo": 173.03093739965308,
+     "hi": 253.70249046071413
     }
    ],
-   "forecast_6m_pct": 2.220446049250313e-14,
-   "forecast_6m_cost": 2.220446049250313e-14,
+   "forecast_6m_pct": -1.1102230246251565e-14,
+   "forecast_6m_cost": -1.1102230246251565e-14,
    "backtest": {
     "ets": {
-     "h1": 4.942679297289432,
-     "h3": 9.362431502913733,
-     "h6": 13.753119568879086,
-     "avg": 9.798157894481152
+     "h1": 4.979444517659408,
+     "h3": 9.255491647232963,
+     "h6": 13.49160673514721,
+     "avg": 9.699684717514826
     },
     "naive": {
-     "h1": 4.706841524452122,
-     "h3": 8.248086825089981,
-     "h6": 11.45018046914694,
-     "avg": 8.528131305835673
+     "h1": 4.746212124258854,
+     "h3": 8.156309903709223,
+     "h6": 11.223165827557928,
+     "avg": 8.44866528726155
     },
-    "n_origins_h3": 55,
-    "n_origins_h6": 52,
+    "n_origins_h3": 56,
+    "n_origins_h6": 53,
     "coverage80": {
-     "h3": 90.47619047619048,
-     "n3": 42,
-     "h6": 88.88888888888889,
-     "n6": 36
+     "h3": 90.69767441860465,
+     "n3": 43,
+     "h6": 89.1891891891892,
+     "n6": 37
     },
     "chosen": "naive"
    },
    "context": {
     "window_start": "2004-01",
-    "p3": 70.84870848708486,
-    "p12": 72.51908396946564,
-    "level_pct": 39.05109489051095,
+    "p3": 27.941176470588236,
+    "p12": 55.51330798479087,
+    "level_pct": 22.545454545454547,
     "level_basis": "real",
     "outlook": null,
     "outlook_source": null,
@@ -20471,9 +20487,9 @@
     "stance": "stable",
     "action": "No unusual move. Review at the normal contract cycle.",
     "reasons": [
-     "3-month move +6.1% (cost terms) is at the 70th percentile of 3-month moves since 2004.",
-     "12-month move +14.3% is at the 72nd percentile of 12-month moves.",
-     "Price level after inflation is at the 39th percentile of monthly levels since 2004.",
+     "3-month move -5.4% (cost terms) is at the 27th percentile of 3-month moves since 2004.",
+     "12-month move +4.9% is at the 55th percentile of 12-month moves.",
+     "Price level after inflation is at the 22nd percentile of monthly levels since 2004.",
      "No forecast beat \"no change\" in backtests, so no direction is assumed."
     ]
    },
@@ -20901,7 +20917,11 @@
     ],
     [
      "2026-10",
-     226.5
+     220.3
+    ],
+    [
+     "2026-11",
+     211.8
     ]
    ]
   },
@@ -20915,101 +20935,101 @@
    "publisher_url": "https://www.worldbank.org/en/research/commodity-markets",
    "source": "https://www.worldbank.org/en/research/commodity-markets",
    "code": "Soybeans",
-   "latest_month": "2026-10",
-   "latest": 515.0,
+   "latest_month": "2026-11",
+   "latest": 508.0,
    "change": {
-    "m1": -1.717557251908397,
-    "m3": 7.740585774058584,
-    "m12": 27.475247524752476
+    "m1": -1.3592233009708687,
+    "m3": 5.394190871369298,
+    "m12": 13.901345291479817
    },
    "cost_change": {
-    "m1": -1.717557251908397,
-    "m3": 7.740585774058584,
-    "m12": 27.475247524752476
+    "m1": -1.3592233009708687,
+    "m3": 5.394190871369298,
+    "m12": 13.901345291479817
    },
-   "signal": "Watch",
+   "signal": "Stable",
    "low": 340.0,
    "high": 737.0,
-   "range_pct": 44.08060453400503,
+   "range_pct": 42.31738035264483,
    "forecast": [
     {
-     "month": "2026-11",
-     "mid": 515.0000000000001,
-     "lo": 489.12696544054677,
-     "hi": 558.3064028287662
-    },
-    {
      "month": "2026-12",
-     "mid": 515.0000000000001,
-     "lo": 475.7196241049235,
-     "hi": 568.5535254899349
+     "mid": 508.00000000000006,
+     "lo": 482.874806800618,
+     "hi": 550.5460636515915
     },
     {
      "month": "2027-01",
-     "mid": 515.0000000000001,
-     "lo": 465.70697363719097,
-     "hi": 564.6581587070929
+     "mid": 508.00000000000006,
+     "lo": 469.6627866948731,
+     "hi": 560.8187472985201
     },
     {
      "month": "2027-02",
-     "mid": 515.0000000000001,
-     "lo": 454.47161895769597,
-     "hi": 575.394421420292
+     "mid": 508.00000000000006,
+     "lo": 459.61955599260074,
+     "hi": 556.8814879510944
     },
     {
      "month": "2027-03",
-     "mid": 515.0000000000001,
-     "lo": 446.7225108219769,
-     "hi": 593.9676294360746
+     "mid": 508.00000000000006,
+     "lo": 448.44845836550905,
+     "hi": 567.0676864719106
     },
     {
      "month": "2027-04",
-     "mid": 515.0000000000001,
-     "lo": 444.024474251639,
-     "hi": 586.8284408982822
+     "mid": 508.00000000000006,
+     "lo": 440.93369641030273,
+     "hi": 584.1365950137616
+    },
+    {
+     "month": "2027-05",
+     "mid": 508.00000000000006,
+     "lo": 438.03934755441634,
+     "hi": 578.0211263720004
     }
    ],
    "forecast_6m_pct": 2.220446049250313e-14,
    "forecast_6m_cost": 2.220446049250313e-14,
    "backtest": {
     "ets": {
-     "h1": 4.0179179113298185,
-     "h3": 7.013007037859276,
-     "h6": 10.291497583473506,
-     "avg": 7.363976717756107
+     "h1": 3.986287141659201,
+     "h3": 6.963511055061598,
+     "h6": 10.195476892377396,
+     "avg": 7.320040083843675
     },
     "naive": {
-     "h1": 3.7485904705398356,
-     "h3": 6.179283910300079,
-     "h6": 9.34050780407624,
-     "avg": 6.656751974935766
+     "h1": 3.7077174064944174,
+     "h3": 6.160334380405801,
+     "h6": 9.29426735078287,
+     "avg": 6.630366106142371
     },
-    "n_origins_h3": 55,
-    "n_origins_h6": 52,
+    "n_origins_h3": 56,
+    "n_origins_h6": 53,
     "coverage80": {
-     "h3": 83.33333333333334,
-     "n3": 42,
-     "h6": 75.0,
-     "n6": 36
+     "h3": 83.72093023255815,
+     "n3": 43,
+     "h6": 75.67567567567568,
+     "n6": 37
     },
     "chosen": "naive"
    },
    "context": {
     "window_start": "2004-01",
-    "p3": 77.49077490774908,
-    "p12": 86.64122137404581,
-    "level_pct": 30.29197080291971,
+    "p3": 70.95588235294117,
+    "p12": 72.6235741444867,
+    "level_pct": 29.09090909090909,
     "level_basis": "real",
     "outlook": null,
     "outlook_source": null,
     "steo": null,
-    "signal": "Watch",
-    "stance": "rise",
-    "action": "Costs are rising from a normal level, with no sign of easing. Securing more of the next 6 to 12 months is reasonable, in stages. Check escalation clauses and expect supplier increase notices.",
+    "signal": "Stable",
+    "stance": "stable",
+    "action": "No unusual move. Review at the normal contract cycle.",
     "reasons": [
-     "3-month move +7.7% (cost terms) is at the 77th percentile of 3-month moves since 2004.",
-     "12-month move +27.5% is at the 86th percentile of 12-month moves.",
-     "Price level after inflation is at the 30th percentile of monthly levels since 2004.",
+     "3-month move +5.4% (cost terms) is at the 70th percentile of 3-month moves since 2004.",
+     "12-month move +13.9% is at the 72nd percentile of 12-month moves.",
+     "Price level after inflation is at the 29th percentile of monthly levels since 2004.",
      "No forecast beat \"no change\" in backtests, so no direction is assumed."
     ]
    },
@@ -21438,6 +21458,10 @@
     [
      "2026-10",
      515.0
+    ],
+    [
+     "2026-11",
+     508.0
     ]
    ]
   },
@@ -21451,101 +21475,101 @@
    "publisher_url": "https://www.worldbank.org/en/research/commodity-markets",
    "source": "https://www.worldbank.org/en/research/commodity-markets",
    "code": "Sugar, world",
-   "latest_month": "2026-10",
-   "latest": 0.43,
+   "latest_month": "2026-11",
+   "latest": 0.39,
    "change": {
-    "m1": 4.878048780487809,
-    "m3": 26.470588235294112,
-    "m12": 26.470588235294112
+    "m1": -9.302325581395344,
+    "m3": 2.6315789473684292,
+    "m12": 21.875
    },
    "cost_change": {
-    "m1": 4.878048780487809,
-    "m3": 26.470588235294112,
-    "m12": 26.470588235294112
+    "m1": -9.302325581395344,
+    "m3": 2.6315789473684292,
+    "m12": 21.875
    },
-   "signal": "Alert",
+   "signal": "Stable",
    "low": 0.23,
    "high": 0.58,
-   "range_pct": 57.14285714285714,
+   "range_pct": 45.714285714285715,
    "forecast": [
     {
-     "month": "2026-11",
-     "mid": 0.43,
-     "lo": 0.406692146028231,
-     "hi": 0.46316389407097336
-    },
-    {
      "month": "2026-12",
-     "mid": 0.43,
-     "lo": 0.3972256463379532,
-     "hi": 0.4832641814791554
+     "mid": 0.39,
+     "lo": 0.3683333333333334,
+     "hi": 0.42
     },
     {
      "month": "2027-01",
-     "mid": 0.43,
-     "lo": 0.3832774235127166,
-     "hi": 0.48237766281244276
+     "mid": 0.39,
+     "lo": 0.36051213329064696,
+     "hi": 0.4379350148851468
     },
     {
      "month": "2027-02",
-     "mid": 0.43,
-     "lo": 0.3781620775625109,
-     "hi": 0.50383274197918
+     "mid": 0.39,
+     "lo": 0.348206495554112,
+     "hi": 0.43696366203723946
     },
     {
      "month": "2027-03",
-     "mid": 0.43,
-     "lo": 0.37189189189189187,
-     "hi": 0.5203102534609815
+     "mid": 0.39,
+     "lo": 0.34313092039521675,
+     "hi": 0.4559458397495705
     },
     {
      "month": "2027-04",
-     "mid": 0.43,
-     "lo": 0.3607979460053899,
-     "hi": 0.5334970557324431
+     "mid": 0.39,
+     "lo": 0.3372972972972973,
+     "hi": 0.4764114002631064
+    },
+    {
+     "month": "2027-05",
+     "mid": 0.39,
+     "lo": 0.32735510326916184,
+     "hi": 0.4837005620900536
     }
    ],
    "forecast_6m_pct": 0.0,
    "forecast_6m_cost": 0.0,
    "backtest": {
     "ets": {
-     "h1": 4.224090019882157,
-     "h3": 8.924603895428033,
-     "h6": 13.435692057767989,
-     "avg": 9.24470417368327
+     "h1": 4.3323448731166145,
+     "h3": 8.803365899361705,
+     "h6": 13.41666174708401,
+     "avg": 9.261589314649667
     },
     "naive": {
-     "h1": 4.126519107353203,
-     "h3": 8.570820250349168,
-     "h6": 12.57480086494417,
-     "avg": 8.831061315139356
+     "h1": 4.232206885785221,
+     "h3": 8.463557434523338,
+     "h6": 12.57943693957754,
+     "avg": 8.85689886195347
     },
-    "n_origins_h3": 55,
-    "n_origins_h6": 52,
+    "n_origins_h3": 56,
+    "n_origins_h6": 53,
     "coverage80": {
-     "h3": 69.04761904761905,
-     "n3": 42,
-     "h6": 47.22222222222222,
-     "n6": 36
+     "h3": 69.76744186046511,
+     "n3": 43,
+     "h6": 48.64864864864865,
+     "n6": 37
     },
     "chosen": "naive"
    },
    "context": {
     "window_start": "2004-01",
-    "p3": 94.8339483394834,
-    "p12": 73.2824427480916,
-    "level_pct": 38.68613138686132,
+    "p3": 55.88235294117647,
+    "p12": 71.10266159695817,
+    "level_pct": 28.72727272727273,
     "level_basis": "real",
     "outlook": null,
     "outlook_source": null,
     "steo": null,
-    "signal": "Alert",
-    "stance": "rise",
-    "action": "Costs are rising from a normal level, with no sign of easing. Securing more of the next 6 to 12 months is reasonable, in stages. Check escalation clauses and expect supplier increase notices.",
+    "signal": "Stable",
+    "stance": "stable",
+    "action": "No unusual move. Review at the normal contract cycle.",
     "reasons": [
-     "3-month move +26.5% (cost terms) is at the 94th percentile of 3-month moves since 2004.",
-     "12-month move +26.5% is at the 73rd percentile of 12-month moves.",
-     "Price level after inflation is at the 38th percentile of monthly levels since 2004.",
+     "3-month move +2.6% (cost terms) is at the 55th percentile of 3-month moves since 2004.",
+     "12-month move +21.9% is at the 71st percentile of 12-month moves.",
+     "Price level after inflation is at the 28th percentile of monthly levels since 2004.",
      "No forecast beat \"no change\" in backtests, so no direction is assumed."
     ]
    },
@@ -21974,6 +21998,10 @@
     [
      "2026-10",
      0.43
+    ],
+    [
+     "2026-11",
+     0.39
     ]
    ]
   },
@@ -21987,101 +22015,101 @@
    "publisher_url": "https://www.worldbank.org/en/research/commodity-markets",
    "source": "https://www.worldbank.org/en/research/commodity-markets",
    "code": "Soybean oil",
-   "latest_month": "2026-10",
-   "latest": 1546.0,
+   "latest_month": "2026-11",
+   "latest": 1420.0,
    "change": {
-    "m1": -4.272445820433434,
-    "m3": -6.755126658624844,
-    "m12": 36.57243816254416
+    "m1": -8.150064683053039,
+    "m3": -13.361805979255648,
+    "m12": 25.886524822695044
    },
    "cost_change": {
-    "m1": -4.272445820433434,
-    "m3": -6.755126658624844,
-    "m12": 36.57243816254416
+    "m1": -8.150064683053039,
+    "m3": -13.361805979255648,
+    "m12": 25.886524822695044
    },
-   "signal": "Watch",
+   "signal": "Opportunity",
    "low": 680.0,
    "high": 1963.0,
-   "range_pct": 67.49805144193297,
+   "range_pct": 57.67731878409976,
    "forecast": [
     {
-     "month": "2026-11",
-     "mid": 1545.9999999999993,
-     "lo": 1436.0389607248444,
-     "hi": 1712.942164111699
-    },
-    {
      "month": "2026-12",
-     "mid": 1545.9999999999993,
-     "lo": 1369.518159880849,
-     "hi": 1814.9081886216186
+     "mid": 1420.0000000000005,
+     "lo": 1314.1060197663978,
+     "hi": 1573.0959446092977
     },
     {
      "month": "2027-01",
-     "mid": 1545.9999999999993,
-     "lo": 1304.6671357854582,
-     "hi": 1940.296890852252
+     "mid": 1420.0000000000005,
+     "lo": 1252.287507330408,
+     "hi": 1663.656446797024
     },
     {
      "month": "2027-02",
-     "mid": 1545.9999999999993,
-     "lo": 1248.8124168620338,
-     "hi": 2088.1376000873834
+     "mid": 1420.0000000000005,
+     "lo": 1204.1591542765768,
+     "hi": 1780.9267839783527
     },
     {
      "month": "2027-03",
-     "mid": 1545.9999999999993,
-     "lo": 1252.2423717033041,
-     "hi": 2062.896745676198
+     "mid": 1420.0000000000005,
+     "lo": 1147.8726781302796,
+     "hi": 1917.9042761768799
     },
     {
      "month": "2027-04",
-     "mid": 1545.9999999999993,
-     "lo": 1246.299809369181,
-     "hi": 2087.820780776569
+     "mid": 1420.0000000000005,
+     "lo": 1151.3619449361167,
+     "hi": 1890.3639280332377
+    },
+    {
+     "month": "2027-05",
+     "mid": 1420.0000000000005,
+     "lo": 1137.0747155192737,
+     "hi": 1914.1656135630471
     }
    ],
-   "forecast_6m_pct": -4.440892098500626e-14,
-   "forecast_6m_cost": -4.440892098500626e-14,
+   "forecast_6m_pct": 2.220446049250313e-14,
+   "forecast_6m_cost": 2.220446049250313e-14,
    "backtest": {
     "ets": {
-     "h1": 5.531559518082645,
-     "h3": 13.792457781103284,
-     "h6": 21.193245480237845,
-     "avg": 14.808586117537255
+     "h1": 5.553466705014018,
+     "h3": 13.783216736593653,
+     "h6": 21.834308412323225,
+     "avg": 14.94332205789924
     },
     "naive": {
-     "h1": 5.450430732210081,
-     "h3": 11.678607748386634,
-     "h6": 16.046623486879422,
-     "avg": 11.870352564361047
+     "h1": 5.509444675389556,
+     "h3": 11.745463595938078,
+     "h6": 16.2235274816792,
+     "avg": 11.966111832951535
     },
-    "n_origins_h3": 55,
-    "n_origins_h6": 52,
+    "n_origins_h3": 56,
+    "n_origins_h6": 53,
     "coverage80": {
-     "h3": 90.47619047619048,
-     "n3": 42,
-     "h6": 83.33333333333334,
-     "n6": 36
+     "h3": 90.69767441860465,
+     "n3": 43,
+     "h6": 81.08108108108108,
+     "n6": 37
     },
     "chosen": "naive"
    },
    "context": {
     "window_start": "2004-01",
-    "p3": 22.509225092250922,
-    "p12": 83.58778625954199,
-    "level_pct": 72.99270072992701,
+    "p3": 6.985294117647059,
+    "p12": 77.9467680608365,
+    "level_pct": 65.81818181818181,
     "level_basis": "real",
     "outlook": null,
     "outlook_source": null,
     "steo": null,
-    "signal": "Watch",
-    "stance": "rise",
-    "action": "Costs are rising from a normal level, with no sign of easing. Securing more of the next 6 to 12 months is reasonable, in stages. Check escalation clauses and expect supplier increase notices.",
+    "signal": "Opportunity",
+    "stance": "fall",
+    "action": "Costs are easing. Ask suppliers to pass decreases through and rebid before renewal. Fixing part of the volume can secure the savings.",
     "reasons": [
-     "3-month move -6.8% (cost terms) is at the 22nd percentile of 3-month moves since 2004.",
-     "12-month move +36.6% is at the 83rd percentile of 12-month moves.",
-     "Price level after inflation is at the 72nd percentile of monthly levels since 2004.",
+     "3-month move -13.4% (cost terms) is at the 6th percentile of 3-month moves since 2004.",
+     "12-month move +25.9% is at the 77th percentile of 12-month moves.",
+     "Price level after inflation is at the 65th percentile of monthly levels since 2004.",
      "No forecast beat \"no change\" in backtests, so no direction is assumed."
     ]
    },
@@ -22510,6 +22538,10 @@
     [
      "2026-10",
      1546.0
+    ],
+    [
+     "2026-11",
+     1420.0
     ]
    ]
   },
@@ -22523,101 +22555,101 @@
    "publisher_url": "https://www.worldbank.org/en/research/commodity-markets",
    "source": "https://www.worldbank.org/en/research/commodity-markets",
    "code": "Coffee, Arabica",
-   "latest_month": "2026-10",
-   "latest": 7.4,
+   "latest_month": "2026-11",
+   "latest": 7.05,
    "change": {
-    "m1": 1.9283746556473913,
-    "m3": -6.447534766118834,
-    "m12": -16.85393258426966
+    "m1": -4.729729729729737,
+    "m3": -11.543287327478048,
+    "m12": -22.099447513812166
    },
    "cost_change": {
-    "m1": 1.9283746556473913,
-    "m3": -6.447534766118834,
-    "m12": -16.85393258426966
+    "m1": -4.729729729729737,
+    "m3": -11.543287327478048,
+    "m12": -22.099447513812166
    },
-   "signal": "Stable",
+   "signal": "Opportunity",
    "low": 2.66,
    "high": 9.05,
-   "range_pct": 74.17840375586854,
+   "range_pct": 68.70109546165884,
    "forecast": [
     {
-     "month": "2026-11",
-     "mid": 7.400000000000001,
-     "lo": 6.865281113818052,
-     "hi": 8.154495589540474
-    },
-    {
      "month": "2026-12",
-     "mid": 7.400000000000001,
-     "lo": 6.65952610336185,
-     "hi": 8.481516913817588
+     "mid": 7.050000000000001,
+     "lo": 6.543646408839779,
+     "hi": 7.766557377049184
     },
     {
      "month": "2027-01",
-     "mid": 7.400000000000001,
-     "lo": 6.458270217525709,
-     "hi": 8.797449662215431
+     "mid": 7.050000000000001,
+     "lo": 6.350171110845539,
+     "hi": 8.078605765140685
     },
     {
      "month": "2027-02",
-     "mid": 7.400000000000001,
-     "lo": 6.1874937087724575,
-     "hi": 9.29134470265789
+     "mid": 7.050000000000001,
+     "lo": 6.163700283890897,
+     "hi": 8.381061777671533
     },
     {
      "month": "2027-03",
-     "mid": 7.400000000000001,
-     "lo": 6.098674047982285,
-     "hi": 9.655049028313138
+     "mid": 7.050000000000001,
+     "lo": 5.8961310615717855,
+     "hi": 8.846193251654732
     },
     {
      "month": "2027-04",
-     "mid": 7.400000000000001,
-     "lo": 6.075800066632472,
-     "hi": 10.210525689390758
+     "mid": 7.050000000000001,
+     "lo": 5.814778593003659,
+     "hi": 9.18631725693072
+    },
+    {
+     "month": "2027-05",
+     "mid": 7.050000000000001,
+     "lo": 5.789893786784691,
+     "hi": 9.724801938974814
     }
    ],
    "forecast_6m_pct": 2.220446049250313e-14,
    "forecast_6m_cost": 2.220446049250313e-14,
    "backtest": {
     "ets": {
-     "h1": 5.364932602963363,
-     "h3": 11.865617288095418,
-     "h6": 17.645411627339904,
-     "avg": 12.302691760551426
+     "h1": 5.369088546527699,
+     "h3": 11.927119380634432,
+     "h6": 17.353725535680788,
+     "avg": 12.208102682052909
     },
     "naive": {
-     "h1": 5.352758973585827,
-     "h3": 10.893986002865718,
-     "h6": 14.756030023717722,
-     "avg": 11.010849912942987
+     "h1": 5.346065525887661,
+     "h3": 10.932479920494382,
+     "h6": 14.504377376408181,
+     "avg": 10.925096044430868
     },
-    "n_origins_h3": 55,
-    "n_origins_h6": 52,
+    "n_origins_h3": 56,
+    "n_origins_h6": 53,
     "coverage80": {
-     "h3": 71.42857142857143,
-     "n3": 42,
-     "h6": 77.77777777777779,
-     "n6": 36
+     "h3": 72.09302325581395,
+     "n3": 43,
+     "h6": 78.37837837837837,
+     "n6": 37
     },
     "chosen": "naive"
    },
    "context": {
     "window_start": "2004-01",
-    "p3": 25.830258302583026,
-    "p12": 21.374045801526716,
-    "level_pct": 87.59124087591242,
+    "p3": 9.558823529411764,
+    "p12": 13.688212927756654,
+    "level_pct": 83.63636363636363,
     "level_basis": "real",
     "outlook": null,
     "outlook_source": null,
     "steo": null,
-    "signal": "Stable",
-    "stance": "stable",
-    "action": "No unusual move. Review at the normal contract cycle.",
+    "signal": "Opportunity",
+    "stance": "fall_high",
+    "action": "Costs are easing from a high level. Ask suppliers to pass decreases through. Avoid long fixed terms for now, because index-linked pricing captures further declines.",
     "reasons": [
-     "3-month move -6.4% (cost terms) is at the 25th percentile of 3-month moves since 2004.",
-     "12-month move -16.9% is at the 21st percentile of 12-month moves.",
-     "Price level after inflation is at the 87th percentile of monthly levels since 2004.",
+     "3-month move -11.5% (cost terms) is at the 9th percentile of 3-month moves since 2004.",
+     "12-month move -22.1% is at the 13th percentile of 12-month moves.",
+     "Price level after inflation is at the 83rd percentile of monthly levels since 2004.",
      "No forecast beat \"no change\" in backtests, so no direction is assumed."
     ]
    },
@@ -23046,6 +23078,10 @@
     [
      "2026-10",
      7.4
+    ],
+    [
+     "2026-11",
+     7.05
     ]
    ]
   },
@@ -23059,90 +23095,90 @@
    "publisher_url": "https://www.worldbank.org/en/research/commodity-markets",
    "source": "https://www.worldbank.org/en/research/commodity-markets",
    "code": "Beef",
-   "latest_month": "2026-10",
-   "latest": 6.83,
+   "latest_month": "2026-11",
+   "latest": 7.02,
    "change": {
-    "m1": -0.4373177842565634,
-    "m3": -6.566347469220235,
-    "m12": -3.667136812411842
+    "m1": 2.7818448023426035,
+    "m3": -3.571428571428581,
+    "m12": -6.524633821571246
    },
    "cost_change": {
-    "m1": -0.4373177842565634,
-    "m3": -6.566347469220235,
-    "m12": -3.667136812411842
+    "m1": 2.7818448023426035,
+    "m3": -3.571428571428581,
+    "m12": -6.524633821571246
    },
    "signal": "Stable",
    "low": 3.86,
    "high": 8.21,
-   "range_pct": 68.2758620689655,
+   "range_pct": 72.6436781609195,
    "forecast": [
     {
-     "month": "2026-11",
-     "mid": 6.83,
-     "lo": 6.567415637864593,
-     "hi": 7.227720977721977
-    },
-    {
      "month": "2026-12",
-     "mid": 6.83,
-     "lo": 6.409202000227141,
-     "hi": 7.505970811867027
+     "mid": 7.02,
+     "lo": 6.752571428571429,
+     "hi": 7.427999999999999
     },
     {
      "month": "2027-01",
-     "mid": 6.83,
-     "lo": 6.243117494876987,
-     "hi": 7.709674435746022
+     "mid": 7.02,
+     "lo": 6.587674152654465,
+     "hi": 7.713635133337883
     },
     {
      "month": "2027-02",
-     "mid": 6.83,
-     "lo": 6.089779309385824,
-     "hi": 7.941090803738739
+     "mid": 7.02,
+     "lo": 6.420651020380276,
+     "hi": 7.913185826396502
     },
     {
      "month": "2027-03",
-     "mid": 6.83,
-     "lo": 6.092354932229968,
-     "hi": 8.014327835874296
+     "mid": 7.02,
+     "lo": 6.260644846870506,
+     "hi": 8.148619025206393
     },
     {
      "month": "2027-04",
-     "mid": 6.83,
-     "lo": 6.085128196290245,
-     "hi": 8.226706130079094
+     "mid": 7.02,
+     "lo": 6.269268344805919,
+     "hi": 8.232493653430595
+    },
+    {
+     "month": "2027-05",
+     "mid": 7.02,
+     "lo": 6.2222196042531,
+     "hi": 8.454819423491717
     }
    ],
    "forecast_6m_pct": 0.0,
    "forecast_6m_cost": 0.0,
    "backtest": {
     "ets": {
-     "h1": 2.850360709030788,
-     "h3": 6.687698135678984,
-     "h6": 9.805068320961098,
-     "avg": 6.882561242148619
+     "h1": 2.842435612393037,
+     "h3": 6.654763777514209,
+     "h6": 9.925028166225324,
+     "avg": 6.876963525181336
     },
     "naive": {
-     "h1": 2.811351467497353,
-     "h3": 6.521610270867999,
-     "h6": 9.721551296630462,
-     "avg": 6.783329986406297
+     "h1": 2.8095445923086517,
+     "h3": 6.471290510740066,
+     "h6": 9.788085484389573,
+     "avg": 6.758705159281429
     },
-    "n_origins_h3": 55,
-    "n_origins_h6": 52,
+    "n_origins_h3": 56,
+    "n_origins_h6": 53,
     "coverage80": {
-     "h3": 78.57142857142857,
-     "n3": 42,
-     "h6": 86.11111111111111,
-     "n6": 36
+     "h3": 79.06976744186046,
+     "n3": 43,
+     "h6": 83.78378378378379,
+     "n6": 37
     },
     "chosen": "naive"
    },
    "context": {
     "window_start": "2004-01",
-    "p3": 14.760147601476014,
-    "p12": 24.045801526717558,
-    "level_pct": 83.94160583941606,
+    "p3": 25.0,
+    "p12": 18.631178707224336,
+    "level_pct": 89.45454545454545,
     "level_basis": "real",
     "outlook": null,
     "outlook_source": null,
@@ -23151,9 +23187,9 @@
     "stance": "stable",
     "action": "No unusual move. Review at the normal contract cycle.",
     "reasons": [
-     "3-month move -6.6% (cost terms) is at the 14th percentile of 3-month moves since 2004.",
-     "12-month move -3.7% is at the 24th percentile of 12-month moves.",
-     "Price level after inflation is at the 83rd percentile of monthly levels since 2004.",
+     "3-month move -3.6% (cost terms) is at the 25th percentile of 3-month moves since 2004.",
+     "12-month move -6.5% is at the 18th percentile of 12-month moves.",
+     "Price level after inflation is at the 89th percentile of monthly levels since 2004.",
      "No forecast beat \"no change\" in backtests, so no direction is assumed."
     ]
    },
@@ -23582,6 +23618,10 @@
     [
      "2026-10",
      6.83
+    ],
+    [
+     "2026-11",
+     7.02
     ]
    ]
   },
@@ -24133,90 +24173,90 @@
    "publisher_url": "https://www.eia.gov/",
    "source": "https://www.eia.gov/dnav/pet/hist/RWTCM.htm",
    "code": "RWTC",
-   "latest_month": "2026-10",
-   "latest": 102.07,
+   "latest_month": "2026-11",
+   "latest": 89.38,
    "change": {
-    "m1": 4.891583598807925,
-    "m3": 26.8580661198111,
-    "m12": 67.63015273443914
+    "m1": -12.432644263740567,
+    "m3": 6.531585220500591,
+    "m12": 48.817848817848805
    },
    "cost_change": {
-    "m1": 4.891583598807925,
-    "m3": 26.8580661198111,
-    "m12": 67.63015273443914
+    "m1": -12.432644263740567,
+    "m3": 6.531585220500591,
+    "m12": 48.817848817848805
    },
-   "signal": "Alert",
+   "signal": "Watch",
    "low": 16.55,
    "high": 114.84,
-   "range_pct": 87.00783396072845,
+   "range_pct": 74.09705972123308,
    "forecast": [
     {
-     "month": "2026-11",
-     "mid": 102.07000000000002,
-     "lo": 93.40693462266152,
-     "hi": 112.4454323945134
-    },
-    {
      "month": "2026-12",
-     "mid": 102.07000000000002,
-     "lo": 89.02789712402424,
-     "hi": 122.96555801595814
+     "mid": 89.37999999999995,
+     "lo": 81.08281410555814,
+     "hi": 98.42325402547468
     },
     {
      "month": "2027-01",
-     "mid": 102.07000000000002,
-     "lo": 88.24403342290621,
-     "hi": 126.21118817645997
+     "mid": 89.37999999999995,
+     "lo": 77.99856533207576,
+     "hi": 107.62525940723302
     },
     {
      "month": "2027-02",
-     "mid": 102.07000000000002,
-     "lo": 86.51044356906955,
-     "hi": 134.06397708927972
+     "mid": 89.37999999999995,
+     "lo": 77.31136473270723,
+     "hi": 110.11633686344784
     },
     {
      "month": "2027-03",
-     "mid": 102.07000000000002,
-     "lo": 85.9741950228443,
-     "hi": 140.48095500285268
+     "mid": 89.37999999999995,
+     "lo": 75.92359644839077,
+     "hi": 117.3779881700633
     },
     {
      "month": "2027-04",
-     "mid": 102.07000000000002,
-     "lo": 86.67708639041669,
-     "hi": 144.40214232719413
+     "mid": 89.37999999999995,
+     "lo": 75.38040950031667,
+     "hi": 122.95054531036267
+    },
+    {
+     "month": "2027-05",
+     "mid": 89.37999999999995,
+     "lo": 75.91842260925829,
+     "hi": 126.13891112892141
     }
    ],
-   "forecast_6m_pct": 2.220446049250313e-14,
-   "forecast_6m_cost": 2.220446049250313e-14,
+   "forecast_6m_pct": -4.440892098500626e-14,
+   "forecast_6m_cost": -4.440892098500626e-14,
    "backtest": {
     "ets": {
-     "h1": 6.509373978378926,
-     "h3": 12.084310872758815,
-     "h6": 14.613541241424757,
-     "avg": 11.84569442176828
+     "h1": 6.6471484154721105,
+     "h3": 11.969872479167764,
+     "h6": 14.643186199926125,
+     "avg": 11.809536826524896
     },
     "naive": {
-     "h1": 6.474454959199344,
-     "h3": 11.693679480714582,
-     "h6": 13.643988020956673,
-     "avg": 11.34541155269684
+     "h1": 6.607616203276699,
+     "h3": 11.594348160191796,
+     "h6": 13.655704024850776,
+     "avg": 11.31540482350593
     },
-    "n_origins_h3": 55,
-    "n_origins_h6": 52,
+    "n_origins_h3": 56,
+    "n_origins_h6": 53,
     "coverage80": {
-     "h3": 73.80952380952381,
-     "n3": 42,
-     "h6": 86.11111111111111,
-     "n6": 36
+     "h3": 74.4186046511628,
+     "n3": 43,
+     "h6": 86.48648648648648,
+     "n6": 37
     },
     "chosen": "naive"
    },
    "context": {
     "window_start": "2004-01",
-    "p3": 91.88191881918819,
-    "p12": 91.6030534351145,
-    "level_pct": 61.31386861313869,
+    "p3": 58.82352941176471,
+    "p12": 85.55133079847909,
+    "level_pct": 48.72727272727273,
     "level_basis": "real",
     "outlook": -14.862542955326463,
     "outlook_source": "EIA",
@@ -24226,17 +24266,17 @@
      "avg_next12": 82.58333333333333,
      "key": "WTI",
      "name": "WTI spot",
-     "release": "latest, retrieved 2026-11-27",
+     "release": "latest, retrieved 2026-11-30",
      "basis": "this month's estimate"
     },
-    "signal": "Alert",
+    "signal": "Watch",
     "stance": "rise_easing",
     "action": "Costs are rising, but the outlook expects them to ease. Keep terms short or index-linked and cover only a modest share at fixed prices.",
     "reasons": [
-     "3-month move +26.9% (cost terms) is at the 91st percentile of 3-month moves since 2004.",
-     "12-month move +67.6% is at the 91st percentile of 12-month moves.",
-     "Price level after inflation is at the 61st percentile of monthly levels since 2004.",
-     "EIA (latest, retrieved 2026-11-27 outlook, WTI spot): next-12-month average -15% vs this month's estimate."
+     "3-month move +6.5% (cost terms) is at the 58th percentile of 3-month moves since 2004.",
+     "12-month move +48.8% is at the 85th percentile of 12-month moves.",
+     "Price level after inflation is at the 48th percentile of monthly levels since 2004.",
+     "EIA (latest, retrieved 2026-11-30 outlook, WTI spot): next-12-month average -15% vs this month's estimate."
     ]
    },
    "gaps": [],
@@ -24664,6 +24704,10 @@
     [
      "2026-10",
      102.07
+    ],
+    [
+     "2026-11",
+     89.38
     ]
    ]
   },
@@ -24677,90 +24721,90 @@
    "publisher_url": "https://www.eia.gov/",
    "source": "https://www.eia.gov/dnav/ng/hist/rngwhhdM.htm",
    "code": "RNGWHHD",
-   "latest_month": "2026-10",
-   "latest": 2.99,
+   "latest_month": "2026-11",
+   "latest": 3.03,
    "change": {
-    "m1": 1.3559322033898313,
-    "m3": 3.460207612456756,
-    "m12": -6.2695924764890165
+    "m1": 1.3377926421404451,
+    "m3": 8.992805755395693,
+    "m12": -20.052770448548817
    },
    "cost_change": {
-    "m1": 1.3559322033898313,
-    "m3": 3.460207612456756,
-    "m12": -6.2695924764890165
+    "m1": 1.3377926421404451,
+    "m3": 8.992805755395693,
+    "m12": -20.052770448548817
    },
    "signal": "Stable",
    "low": 1.49,
    "high": 8.81,
-   "range_pct": 20.49180327868853,
+   "range_pct": 21.038251366120214,
    "forecast": [
     {
-     "month": "2026-11",
-     "mid": 2.9899999999999998,
-     "lo": 2.4148146445895007,
-     "hi": 3.7748581700532697
-    },
-    {
      "month": "2026-12",
-     "mid": 2.9899999999999998,
-     "lo": 2.040707508644393,
-     "hi": 4.171223194685072
+     "mid": 3.03,
+     "lo": 2.469330708661417,
+     "hi": 3.8235714285714293
     },
     {
      "month": "2027-01",
-     "mid": 2.9899999999999998,
-     "lo": 1.8247413866385733,
-     "hi": 4.562558641585828
+     "mid": 3.03,
+     "lo": 2.068051590358343,
+     "hi": 4.222430524125831
     },
     {
      "month": "2027-02",
-     "mid": 2.9899999999999998,
-     "lo": 1.782848140025858,
-     "hi": 5.13066931137881
+     "mid": 3.03,
+     "lo": 1.8575317645988705,
+     "hi": 4.604234317912212
     },
     {
      "month": "2027-03",
-     "mid": 2.9899999999999998,
-     "lo": 1.6245442165232422,
-     "hi": 5.4350142925960405
+     "mid": 3.03,
+     "lo": 1.816523229666902,
+     "hi": 5.179683875227727
     },
     {
      "month": "2027-04",
-     "mid": 2.9899999999999998,
-     "lo": 1.442389325713116,
-     "hi": 5.53016354951584
+     "mid": 3.03,
+     "lo": 1.6738673773181258,
+     "hi": 5.495689605057462
+    },
+    {
+     "month": "2027-05",
+     "mid": 3.03,
+     "lo": 1.4879991203316705,
+     "hi": 5.582456477501284
     }
    ],
-   "forecast_6m_pct": -1.1102230246251565e-14,
-   "forecast_6m_cost": -1.1102230246251565e-14,
+   "forecast_6m_pct": 0.0,
+   "forecast_6m_cost": 0.0,
    "backtest": {
     "ets": {
-     "h1": 16.707158505891435,
-     "h3": 32.81998463361737,
-     "h6": 52.319353837840744,
-     "avg": 35.88506609805422
+     "h1": 16.44472663377734,
+     "h3": 32.37441463741142,
+     "h6": 51.39637065132128,
+     "avg": 35.30069895166856
     },
     "naive": {
-     "h1": 15.540130079222081,
-     "h3": 31.43910094463676,
-     "h6": 49.959333912194765,
-     "avg": 34.15954665328598
+     "h1": 15.294957698773448,
+     "h3": 31.02502458995589,
+     "h6": 49.07274831063832,
+     "avg": 33.60866458131903
     },
-    "n_origins_h3": 55,
-    "n_origins_h6": 52,
+    "n_origins_h3": 56,
+    "n_origins_h6": 53,
     "coverage80": {
-     "h3": 85.71428571428571,
-     "n3": 42,
-     "h6": 86.11111111111111,
-     "n6": 36
+     "h3": 86.04651162790698,
+     "n3": 43,
+     "h6": 86.48648648648648,
+     "n6": 37
     },
     "chosen": "naive"
    },
    "context": {
     "window_start": "2004-01",
-    "p3": 54.981549815498155,
-    "p12": 40.0763358778626,
-    "level_pct": 15.693430656934307,
+    "p3": 66.17647058823529,
+    "p12": 30.418250950570343,
+    "level_pct": 16.363636363636363,
     "level_basis": "real",
     "outlook": 5.880167202436981,
     "outlook_source": "EIA",
@@ -24770,17 +24814,17 @@
      "avg_next12": 2.8174352499999995,
      "key": "HH",
      "name": "Henry Hub spot",
-     "release": "latest, retrieved 2026-11-27",
+     "release": "latest, retrieved 2026-11-30",
      "basis": "this month's estimate"
     },
     "signal": "Stable",
     "stance": "stable",
     "action": "No unusual move. Review at the normal contract cycle.",
     "reasons": [
-     "3-month move +3.5% (cost terms) is at the 54th percentile of 3-month moves since 2004.",
-     "12-month move -6.3% is at the 40th percentile of 12-month moves.",
-     "Price level after inflation is at the 15th percentile of monthly levels since 2004.",
-     "EIA (latest, retrieved 2026-11-27 outlook, Henry Hub spot): next-12-month average +6% vs this month's estimate."
+     "3-month move +9.0% (cost terms) is at the 66th percentile of 3-month moves since 2004.",
+     "12-month move -20.1% is at the 30th percentile of 12-month moves.",
+     "Price level after inflation is at the 16th percentile of monthly levels since 2004.",
+     "EIA (latest, retrieved 2026-11-30 outlook, Henry Hub spot): next-12-month average +6% vs this month's estimate."
     ]
    },
    "gaps": [],
@@ -25208,6 +25252,10 @@
     [
      "2026-10",
      2.99
+    ],
+    [
+     "2026-11",
+     3.03
     ]
    ]
   },
@@ -25221,90 +25269,90 @@
    "publisher_url": "https://www.eia.gov/",
    "source": "https://www.eia.gov/petroleum/gasdiesel/",
    "code": "EMD_EPD2D_PTE_NUS_DPG",
-   "latest_month": "2026-10",
-   "latest": 6.252,
+   "latest_month": "2026-11",
+   "latest": 5.905,
    "change": {
-    "m1": -0.6199332379590028,
-    "m3": 26.175580221997976,
-    "m12": 69.93748301168796
+    "m1": -5.550223928342923,
+    "m3": 8.110582204320771,
+    "m12": 54.50026164311878
    },
    "cost_change": {
-    "m1": -0.6199332379590028,
-    "m3": 26.175580221997976,
-    "m12": 69.93748301168796
+    "m1": -5.550223928342923,
+    "m3": 8.110582204320771,
+    "m12": 54.50026164311878
    },
    "signal": "Alert",
    "low": 2.389,
    "high": 6.291,
-   "range_pct": 99.00051255766272,
+   "range_pct": 90.10763710917477,
    "forecast": [
     {
-     "month": "2026-11",
-     "mid": 6.252000000000001,
-     "lo": 5.965320011454016,
-     "hi": 6.811561008499756
-    },
-    {
      "month": "2026-12",
-     "mid": 6.252000000000001,
-     "lo": 5.705930933776311,
-     "hi": 7.21827487974812
+     "mid": 5.905,
+     "lo": 5.6299669794925284,
+     "hi": 6.4251474609375
     },
     {
      "month": "2027-01",
-     "mid": 6.252000000000001,
-     "lo": 5.595668784616332,
-     "hi": 7.846583498904757
+     "mid": 5.905,
+     "lo": 5.391103447950353,
+     "hi": 6.80239407386639
     },
     {
      "month": "2027-02",
-     "mid": 6.252000000000001,
-     "lo": 5.607179842247545,
-     "hi": 8.203248797124155
+     "mid": 5.905,
+     "lo": 5.286552586915773,
+     "hi": 7.405442388081474
     },
     {
      "month": "2027-03",
-     "mid": 6.252000000000001,
-     "lo": 5.519761166342576,
-     "hi": 8.547554791174035
+     "mid": 5.905,
+     "lo": 5.296572684122725,
+     "hi": 7.711444870664876
     },
     {
      "month": "2027-04",
-     "mid": 6.252000000000001,
-     "lo": 5.382885818007745,
-     "hi": 9.039954896909485
+     "mid": 5.905,
+     "lo": 5.214533094896187,
+     "hi": 8.065388601560464
+    },
+    {
+     "month": "2027-05",
+     "mid": 5.905,
+     "lo": 5.102967131198959,
+     "hi": 8.510002423426172
     }
    ],
-   "forecast_6m_pct": 2.220446049250313e-14,
-   "forecast_6m_cost": 2.220446049250313e-14,
+   "forecast_6m_pct": 0.0,
+   "forecast_6m_cost": 0.0,
    "backtest": {
     "ets": {
-     "h1": 4.942074724199439,
-     "h3": 12.233277278531132,
-     "h6": 16.155055982757244,
-     "avg": 11.93632071501507
+     "h1": 5.0021921360349655,
+     "h3": 12.12965078477843,
+     "h6": 16.073730376455472,
+     "avg": 11.948722210392424
     },
     "naive": {
-     "h1": 4.637740155138994,
-     "h3": 9.559649730934574,
-     "h6": 11.9913580921074,
-     "avg": 9.241351781602491
+     "h1": 4.6590959447500895,
+     "h3": 9.522908072348724,
+     "h6": 11.862561039613052,
+     "avg": 9.242793261708144
     },
-    "n_origins_h3": 55,
-    "n_origins_h6": 52,
+    "n_origins_h3": 56,
+    "n_origins_h6": 53,
     "coverage80": {
-     "h3": 83.33333333333334,
-     "n3": 42,
-     "h6": 83.33333333333334,
-     "n6": 36
+     "h3": 83.72093023255815,
+     "n3": 43,
+     "h6": 83.78378378378379,
+     "n6": 37
     },
     "chosen": "naive"
    },
    "context": {
     "window_start": "2004-01",
-    "p3": 97.04797047970479,
-    "p12": 99.23664122137404,
-    "level_pct": 96.71532846715328,
+    "p3": 77.20588235294117,
+    "p12": 95.81749049429658,
+    "level_pct": 91.27272727272727,
     "level_basis": "real",
     "outlook": -16.13364223925765,
     "outlook_source": "EIA",
@@ -25314,17 +25362,17 @@
      "avg_next12": 511.71343333333334,
      "key": "DIESEL",
      "name": "On-highway diesel, retail",
-     "release": "latest, retrieved 2026-11-27",
+     "release": "latest, retrieved 2026-11-30",
      "basis": "this month's estimate"
     },
     "signal": "Alert",
     "stance": "rise_high_easing",
     "action": "Don't lock in long fixed prices at this level. Keep terms short or use index-linked pricing with a cap. If you fix part of the volume, keep it small and compare the quote with the outlook, not today's price.",
     "reasons": [
-     "3-month move +26.2% (cost terms) is at the 97th percentile of 3-month moves since 2004.",
-     "12-month move +69.9% is at the 99th percentile of 12-month moves.",
-     "Price level after inflation is at the 96th percentile of monthly levels since 2004.",
-     "EIA (latest, retrieved 2026-11-27 outlook, On-highway diesel, retail): next-12-month average -16% vs this month's estimate."
+     "3-month move +8.1% (cost terms) is at the 77th percentile of 3-month moves since 2004.",
+     "12-month move +54.5% is at the 95th percentile of 12-month moves.",
+     "Price level after inflation is at the 91st percentile of monthly levels since 2004.",
+     "EIA (latest, retrieved 2026-11-30 outlook, On-highway diesel, retail): next-12-month average -16% vs this month's estimate."
     ]
    },
    "gaps": [],
@@ -25752,6 +25800,10 @@
     [
      "2026-10",
      6.252
+    ],
+    [
+     "2026-11",
+     5.905
     ]
    ]
   },
@@ -25765,90 +25817,90 @@
    "publisher_url": "https://www.eia.gov/",
    "source": "https://www.eia.gov/dnav/pet/hist/EER_EPJK_PF4_RGC_DPGM.htm",
    "code": "EER_EPJK_PF4_RGC_DPG",
-   "latest_month": "2026-10",
-   "latest": 4.483,
+   "latest_month": "2026-11",
+   "latest": 3.799,
    "change": {
-    "m1": 2.1649954421148587,
-    "m3": 31.736702909197746,
-    "m12": 108.12441968430826
+    "m1": -15.257639973232207,
+    "m3": 2.0139634801288775,
+    "m12": 68.24623560673162
    },
    "cost_change": {
-    "m1": 2.1649954421148587,
-    "m3": 31.736702909197746,
-    "m12": 108.12441968430826
+    "m1": -15.257639973232207,
+    "m3": 2.0139634801288775,
+    "m12": 68.24623560673162
    },
    "signal": "Alert",
    "low": 0.606,
    "high": 4.483,
-   "range_pct": 100.0,
+   "range_pct": 82.35749290688678,
    "forecast": [
     {
-     "month": "2026-11",
-     "mid": 4.483,
-     "lo": 4.0266164122735155,
-     "hi": 5.108874185148032
-    },
-    {
      "month": "2026-12",
-     "mid": 4.483,
-     "lo": 3.7943009982859683,
-     "hi": 5.679593496787562
+     "mid": 3.799,
+     "lo": 3.3664897349757372,
+     "hi": 4.32657418761496
     },
     {
      "month": "2027-01",
-     "mid": 4.483,
-     "lo": 3.771580448000194,
-     "hi": 6.290445655728113
+     "mid": 3.799,
+     "lo": 3.2239557315770733,
+     "hi": 4.806755467309554
     },
     {
      "month": "2027-02",
-     "mid": 4.483,
-     "lo": 3.725693602693916,
-     "hi": 6.717224036448882
+     "mid": 3.799,
+     "lo": 3.1969094469735406,
+     "hi": 5.309681075848949
     },
     {
      "month": "2027-03",
-     "mid": 4.483,
-     "lo": 3.735164775507201,
-     "hi": 6.7840815727334185
+     "mid": 3.799,
+     "lo": 3.1588555358658406,
+     "hi": 5.668752510180336
     },
     {
      "month": "2027-04",
-     "mid": 4.483,
-     "lo": 3.5873549499439705,
-     "hi": 7.58960042163963
+     "mid": 3.799,
+     "lo": 3.1654447798550285,
+     "hi": 5.742235783378288
+    },
+    {
+     "month": "2027-05",
+     "mid": 3.799,
+     "lo": 3.046075094426326,
+     "hi": 6.420513673335048
     }
    ],
    "forecast_6m_pct": 0.0,
    "forecast_6m_cost": 0.0,
    "backtest": {
     "ets": {
-     "h1": 8.923186133488857,
-     "h3": 16.025900108228207,
-     "h6": 19.65311551585927,
-     "avg": 15.666408859672643
+     "h1": 9.089385888309657,
+     "h3": 15.755034327887804,
+     "h6": 19.403853495129926,
+     "avg": 15.592782304498918
     },
     "naive": {
-     "h1": 8.869276832843779,
-     "h3": 15.423302814959131,
-     "h6": 18.298197449999336,
-     "avg": 14.943122472391442
+     "h1": 9.026784785535622,
+     "h3": 15.18314033143889,
+     "h6": 18.024466765596053,
+     "avg": 14.88000506819059
     },
-    "n_origins_h3": 55,
-    "n_origins_h6": 52,
+    "n_origins_h3": 56,
+    "n_origins_h6": 53,
     "coverage80": {
-     "h3": 73.80952380952381,
-     "n3": 42,
-     "h6": 83.33333333333334,
-     "n6": 36
+     "h3": 74.4186046511628,
+     "n3": 43,
+     "h6": 83.78378378378379,
+     "n6": 37
     },
     "chosen": "naive"
    },
    "context": {
     "window_start": "2004-01",
-    "p3": 92.25092250922509,
-    "p12": 96.94656488549617,
-    "level_pct": 90.51094890510949,
+    "p3": 48.89705882352941,
+    "p12": 90.49429657794677,
+    "level_pct": 74.54545454545455,
     "level_basis": "real",
     "outlook": -11.710950643361462,
     "outlook_source": "EIA",
@@ -25858,17 +25910,17 @@
      "avg_next12": 350.4761833333334,
      "key": "JET",
      "name": "Jet fuel",
-     "release": "latest, retrieved 2026-11-27",
+     "release": "latest, retrieved 2026-11-30",
      "basis": "this month's estimate"
     },
     "signal": "Alert",
-    "stance": "rise_high_easing",
-    "action": "Don't lock in long fixed prices at this level. Keep terms short or use index-linked pricing with a cap. If you fix part of the volume, keep it small and compare the quote with the outlook, not today's price.",
+    "stance": "rise_easing",
+    "action": "Costs are rising, but the outlook expects them to ease. Keep terms short or index-linked and cover only a modest share at fixed prices.",
     "reasons": [
-     "3-month move +31.7% (cost terms) is at the 92nd percentile of 3-month moves since 2004.",
-     "12-month move +108.1% is at the 96th percentile of 12-month moves.",
-     "Price level after inflation is at the 90th percentile of monthly levels since 2004.",
-     "EIA (latest, retrieved 2026-11-27 outlook, Jet fuel): next-12-month average -12% vs this month's estimate."
+     "3-month move +2.0% (cost terms) is at the 48th percentile of 3-month moves since 2004.",
+     "12-month move +68.2% is at the 90th percentile of 12-month moves.",
+     "Price level after inflation is at the 74th percentile of monthly levels since 2004.",
+     "EIA (latest, retrieved 2026-11-30 outlook, Jet fuel): next-12-month average -12% vs this month's estimate."
     ]
    },
    "gaps": [],
@@ -26296,6 +26348,10 @@
     [
      "2026-10",
      4.483
+    ],
+    [
+     "2026-11",
+     3.799
     ]
    ]
   },
@@ -26938,7 +26994,7 @@
      "avg_next12": 9.139614583333334,
      "key": "ELEC_IND",
      "name": "Electricity, industrial",
-     "release": "latest, retrieved 2026-11-27",
+     "release": "latest, retrieved 2026-11-30",
      "basis": "this month's estimate"
     },
     "signal": "Opportunity",
@@ -26948,7 +27004,7 @@
      "3-month move -9.1% (cost terms) is at the 1st percentile of 3-month moves since 2004.",
      "12-month move -2.0% is at the 10th percentile of 12-month moves.",
      "Price level after inflation is at the 59th percentile of monthly levels since 2004.",
-     "EIA (latest, retrieved 2026-11-27 outlook, Electricity, industrial): next-12-month average +8% vs this month's estimate."
+     "EIA (latest, retrieved 2026-11-30 outlook, Electricity, industrial): next-12-month average +8% vs this month's estimate."
     ]
    },
    "gaps": [],
@@ -34355,101 +34411,101 @@
    "publisher_url": "https://www.bls.gov/ces/",
    "source": "https://data.bls.gov/timeseries/CES3000000008",
    "code": "CES3000000008",
-   "latest_month": "2026-10",
-   "latest": 30.43,
+   "latest_month": "2026-11",
+   "latest": 30.62,
    "change": {
-    "m1": 0.1645819618169897,
-    "m3": 0.4621987454605403,
-    "m12": 3.7504261847937315
+    "m1": 0.29479200786111104,
+    "m3": 0.7899934167215239,
+    "m12": 3.796610169491532
    },
    "cost_change": {
-    "m1": 0.1645819618169897,
-    "m3": 0.4621987454605403,
-    "m12": 3.7504261847937315
+    "m1": 0.29479200786111104,
+    "m3": 0.7899934167215239,
+    "m12": 3.796610169491532
    },
    "signal": "Watch",
    "low": 21.28,
-   "high": 30.43,
+   "high": 30.62,
    "range_pct": 100.0,
    "forecast": [
     {
-     "month": "2026-11",
-     "mid": 30.53528002455441,
-     "lo": 30.427339455545695,
-     "hi": 30.656596284339827
-    },
-    {
      "month": "2026-12",
-     "mid": 30.616562202842445,
-     "lo": 30.480256696793848,
-     "hi": 30.781479939300755
+     "mid": 30.70916047512997,
+     "lo": 30.61140612184055,
+     "hi": 30.82984898104456
     },
     {
      "month": "2027-01",
-     "mid": 30.697652715120057,
-     "lo": 30.54443698350879,
-     "hi": 30.889231853863325
+     "mid": 30.79909868473258,
+     "lo": 30.662792289546744,
+     "hi": 30.964811963174387
     },
     {
      "month": "2027-02",
-     "mid": 30.77855094073681,
-     "lo": 30.61056708445162,
-     "hi": 31.020522300376584
+     "mid": 30.88884863267056,
+     "lo": 30.748503848485164,
+     "hi": 31.080424954430306
     },
     {
      "month": "2027-03",
-     "mid": 30.859256270956998,
-     "lo": 30.71176150539293,
-     "hi": 31.121105146883306
+     "mid": 30.978409406716363,
+     "lo": 30.810026117620826,
+     "hi": 31.221870343074002
     },
     {
      "month": "2027-04",
-     "mid": 30.939768108890433,
-     "lo": 30.76170902940975,
-     "hi": 31.169445671439387
+     "mid": 31.067780108595436,
+     "lo": 30.911723265822832,
+     "hi": 31.329537869931418
+    },
+    {
+     "month": "2027-05",
+     "mid": 31.156959853921702,
+     "lo": 30.970248166003373,
+     "hi": 31.387696318473736
     }
    ],
-   "forecast_6m_pct": 1.6752156059494983,
-   "forecast_6m_cost": 1.6752156059494983,
+   "forecast_6m_pct": 1.7536246045777304,
+   "forecast_6m_cost": 1.7536246045777304,
    "backtest": {
     "ets": {
-     "h1": 0.2107307398400402,
-     "h3": 0.36558595954895523,
-     "h6": 0.4192589291036262,
-     "avg": 0.3495139729469874
+     "h1": 0.20237518518102976,
+     "h3": 0.3561228497305902,
+     "h6": 0.4191990183014355,
+     "avg": 0.3434667723247386
     },
     "naive": {
-     "h1": 0.40989712778768533,
-     "h3": 1.1466719627110002,
-     "h6": 2.31687090848687,
-     "avg": 1.3483064260061062
+     "h1": 0.4135405248240972,
+     "h3": 1.1471863749106646,
+     "h6": 2.306371823279524,
+     "avg": 1.3464769594667578
     },
-    "n_origins_h3": 55,
-    "n_origins_h6": 52,
+    "n_origins_h3": 56,
+    "n_origins_h6": 53,
     "coverage80": {
-     "h3": 73.80952380952381,
-     "n3": 42,
-     "h6": 66.66666666666666,
-     "n6": 36
+     "h3": 76.74418604651163,
+     "n3": 43,
+     "h6": 64.86486486486487,
+     "n6": 37
     },
     "chosen": "ets"
    },
    "context": {
     "window_start": "2004-01",
-    "p3": 30.996309963099634,
-    "p12": 75.57251908396947,
+    "p3": 62.13235294117647,
+    "p12": 75.2851711026616,
     "level_pct": null,
     "level_basis": null,
-    "outlook": 1.6752156059494983,
+    "outlook": 1.7536246045777304,
     "outlook_source": "model",
     "steo": null,
     "signal": "Watch",
     "stance": "rise_labor",
     "action": "Wages are rising unusually fast for this sector. Expect supplier labor-rate increases and budget for them. Tie labor escalators to a published BLS index with a cap. Wages rarely fall back, so waiting is unlikely to help.",
     "reasons": [
-     "3-month move +0.5% (cost terms) is at the 30th percentile of 3-month moves since 2004.",
+     "3-month move +0.8% (cost terms) is at the 62nd percentile of 3-month moves since 2004.",
      "12-month move +3.8% is at the 75th percentile of 12-month moves.",
-     "Backtested model expects +1.7% cost change over 6 months."
+     "Backtested model expects +1.8% cost change over 6 months."
     ]
    },
    "gaps": [],
@@ -34872,11 +34928,15 @@
     ],
     [
      "2026-09",
-     30.38
+     30.4
     ],
     [
      "2026-10",
-     30.43
+     30.53
+    ],
+    [
+     "2026-11",
+     30.62
     ]
    ]
   },
@@ -34890,100 +34950,100 @@
    "publisher_url": "https://www.bls.gov/ces/",
    "source": "https://data.bls.gov/timeseries/CES3000000003",
    "code": "CES3000000003",
-   "latest_month": "2026-10",
-   "latest": 37.24,
+   "latest_month": "2026-11",
+   "latest": 37.33,
    "change": {
-    "m1": 0.48569886670264406,
-    "m3": 1.0857763300760048,
-    "m12": 3.8193476442709873
+    "m1": 0.10726736390453961,
+    "m3": 1.083130246412134,
+    "m12": 3.7232564601278106
    },
    "cost_change": {
-    "m1": 0.48569886670264406,
-    "m3": 1.0857763300760048,
-    "m12": 3.8193476442709873
+    "m1": 0.10726736390453961,
+    "m3": 1.083130246412134,
+    "m12": 3.7232564601278106
    },
    "signal": "Watch",
    "low": 26.83,
-   "high": 37.24,
+   "high": 37.33,
    "range_pct": 100.0,
    "forecast": [
     {
-     "month": "2026-11",
-     "mid": 37.33309758770356,
-     "lo": 37.279549515337614,
-     "hi": 37.46979445979344
-    },
-    {
      "month": "2026-12",
-     "mid": 37.44600835307766,
-     "lo": 37.381394767135816,
-     "hi": 37.6685081521791
+     "mid": 37.45533769489755,
+     "lo": 37.40290118052054,
+     "hi": 37.59245991172898
     },
     {
      "month": "2027-01",
-     "mid": 37.55869349498628,
-     "lo": 37.484887054942824,
-     "hi": 37.839204558744854
+     "mid": 37.56840445719637,
+     "lo": 37.50385242361803,
+     "hi": 37.79144821088342
     },
     {
      "month": "2027-02",
-     "mid": 37.67115177048139,
-     "lo": 37.57184550280216,
-     "hi": 38.0207232945568
+     "mid": 37.681244644024545,
+     "lo": 37.60909996232494,
+     "hi": 37.96258544371728
     },
     {
      "month": "2027-03",
-     "mid": 37.78338195439607,
-     "lo": 37.6961762730051,
-     "hi": 38.19409178643174
+     "mid": 37.79385701649351,
+     "lo": 37.69423698695599,
+     "hi": 38.14399577483857
     },
     {
      "month": "2027-04",
-     "mid": 37.895382839270006,
-     "lo": 37.83347281298678,
-     "hi": 38.408015910676035
+     "mid": 37.90624035350575,
+     "lo": 37.82651913685383,
+     "hi": 38.31583418651164
+    },
+    {
+     "month": "2027-05",
+     "mid": 38.01839345167996,
+     "lo": 37.948211192986165,
+     "hi": 38.52966533766537
     }
    ],
-   "forecast_6m_pct": 1.7598894717239633,
-   "forecast_6m_cost": 1.7598894717239633,
+   "forecast_6m_pct": 1.8440756808999925,
+   "forecast_6m_cost": 1.8440756808999925,
    "backtest": {
     "ets": {
-     "h1": 0.1663386174809118,
-     "h3": 0.2929463694031081,
-     "h6": 0.47797191087697694,
-     "avg": 0.32315532226219684
+     "h1": 0.16791158646583038,
+     "h3": 0.2925706142624498,
+     "h6": 0.47145540701343036,
+     "avg": 0.320092070615216
     },
     "naive": {
-     "h1": 0.36545218365985693,
-     "h3": 1.0530475672322668,
-     "h6": 2.118257317747024,
-     "avg": 1.2322157337493314
+     "h1": 0.363300474542866,
+     "h3": 1.056223835198042,
+     "h6": 2.1126180600627524,
+     "avg": 1.2319851861982405
     },
-    "n_origins_h3": 55,
-    "n_origins_h6": 52,
+    "n_origins_h3": 56,
+    "n_origins_h6": 53,
     "coverage80": {
-     "h3": 57.14285714285714,
-     "n3": 42,
-     "h6": 36.11111111111111,
-     "n6": 36
+     "h3": 58.139534883720934,
+     "n3": 43,
+     "h6": 35.13513513513514,
+     "n6": 37
     },
     "chosen": "ets"
    },
    "context": {
     "window_start": "2006-03",
-    "p3": 80.40816326530611,
-    "p12": 70.33898305084746,
+    "p3": 79.67479674796748,
+    "p12": 67.9324894514768,
     "level_pct": null,
     "level_basis": null,
-    "outlook": 1.7598894717239633,
+    "outlook": 1.8440756808999925,
     "outlook_source": "model",
     "steo": null,
     "signal": "Watch",
     "stance": "rise_labor",
     "action": "Wages are rising unusually fast for this sector. Expect supplier labor-rate increases and budget for them. Tie labor escalators to a published BLS index with a cap. Wages rarely fall back, so waiting is unlikely to help.",
     "reasons": [
-     "3-month move +1.1% (cost terms) is at the 80th percentile of 3-month moves since 2006.",
-     "12-month move +3.8% is at the 70th percentile of 12-month moves.",
+     "3-month move +1.1% (cost terms) is at the 79th percentile of 3-month moves since 2006.",
+     "12-month move +3.7% is at the 67th percentile of 12-month moves.",
      "Backtested model expects +1.8% cost change over 6 months."
     ]
    },
@@ -35407,11 +35467,15 @@
     ],
     [
      "2026-09",
-     37.06
+     37.07
     ],
     [
      "2026-10",
-     37.24
+     37.29
+    ],
+    [
+     "2026-11",
+     37.33
     ]
    ]
   },
@@ -35425,101 +35489,101 @@
    "publisher_url": "https://www.bls.gov/ces/",
    "source": "https://data.bls.gov/timeseries/CES2000000003",
    "code": "CES2000000003",
-   "latest_month": "2026-10",
-   "latest": 42.03,
+   "latest_month": "2026-11",
+   "latest": 42.11,
    "change": {
-    "m1": 0.9123649459783945,
-    "m3": 1.3259402121504449,
-    "m12": 4.7085201793722
+    "m1": 0.35748331744518413,
+    "m3": 1.1287223823246872,
+    "m12": 4.569158182269661
    },
    "cost_change": {
-    "m1": 0.9123649459783945,
-    "m3": 1.3259402121504449,
-    "m12": 4.7085201793722
+    "m1": 0.35748331744518413,
+    "m3": 1.1287223823246872,
+    "m12": 4.569158182269661
    },
    "signal": "Watch",
    "low": 29.38,
-   "high": 42.03,
+   "high": 42.11,
    "range_pct": 100.0,
    "forecast": [
     {
-     "month": "2026-11",
-     "mid": 42.09391511038431,
-     "lo": 42.00628447115139,
-     "hi": 42.20781146141474
-    },
-    {
      "month": "2026-12",
-     "mid": 42.24781729304322,
-     "lo": 42.15364670441822,
-     "hi": 42.4006487224711
+     "mid": 42.22487345160094,
+     "lo": 42.137548879818524,
+     "hi": 42.339023605519046
     },
     {
      "month": "2027-01",
-     "mid": 42.401508439585136,
-     "lo": 42.28853295017251,
-     "hi": 42.615227881723435
+     "mid": 42.37632494187572,
+     "lo": 42.28201848269759,
+     "hi": 42.53244969327162
     },
     {
      "month": "2027-02",
-     "mid": 42.554986045796156,
-     "lo": 42.42633330759506,
-     "hi": 42.83254249984559
+     "mid": 42.52755832783659,
+     "lo": 42.415824382697565,
+     "hi": 42.737891387702184
     },
     {
      "month": "2027-03",
-     "mid": 42.708247632658136,
-     "lo": 42.580735392615736,
-     "hi": 43.0811271080678
+     "mid": 42.67857122690895,
+     "lo": 42.54959480360905,
+     "hi": 42.95335713270328
     },
     {
      "month": "2027-04",
-     "mid": 42.86129074631967,
-     "lo": 42.73082141381721,
-     "hi": 43.29986510907989
+     "mid": 42.82936128132373,
+     "lo": 42.70150477663842,
+     "hi": 43.19933080197786
+    },
+    {
+     "month": "2027-05",
+     "mid": 42.97992615808008,
+     "lo": 42.84914184501586,
+     "hi": 43.41956654176434
     }
    ],
-   "forecast_6m_pct": 1.9778509310484527,
-   "forecast_6m_cost": 1.9778509310484527,
+   "forecast_6m_pct": 2.065842218190661,
+   "forecast_6m_cost": 2.065842218190661,
    "backtest": {
     "ets": {
-     "h1": 0.13949054384405343,
-     "h3": 0.1957456455595459,
-     "h6": 0.2541264461628093,
-     "avg": 0.19998209165025171
+     "h1": 0.1400947204713517,
+     "h3": 0.19192519877239114,
+     "h6": 0.249661608655372,
+     "avg": 0.19756255303330342
     },
     "naive": {
-     "h1": 0.3847531327263195,
-     "h3": 1.1201785623096185,
-     "h6": 2.207548029215704,
-     "avg": 1.2995907604716335
+     "h1": 0.38388342369754697,
+     "h3": 1.115461454923208,
+     "h6": 2.2013685709774085,
+     "avg": 1.296383189274201
     },
-    "n_origins_h3": 55,
-    "n_origins_h6": 52,
+    "n_origins_h3": 56,
+    "n_origins_h6": 53,
     "coverage80": {
-     "h3": 90.47619047619048,
-     "n3": 42,
-     "h6": 88.88888888888889,
-     "n6": 36
+     "h3": 90.69767441860465,
+     "n3": 43,
+     "h6": 89.1891891891892,
+     "n6": 37
     },
     "chosen": "ets"
    },
    "context": {
     "window_start": "2006-03",
-    "p3": 88.9795918367347,
-    "p12": 86.01694915254238,
+    "p3": 78.45528455284553,
+    "p12": 83.54430379746836,
     "level_pct": null,
     "level_basis": null,
-    "outlook": 1.9778509310484527,
+    "outlook": 2.065842218190661,
     "outlook_source": "model",
     "steo": null,
     "signal": "Watch",
     "stance": "rise_labor",
     "action": "Wages are rising unusually fast for this sector. Expect supplier labor-rate increases and budget for them. Tie labor escalators to a published BLS index with a cap. Wages rarely fall back, so waiting is unlikely to help.",
     "reasons": [
-     "3-month move +1.3% (cost terms) is at the 88th percentile of 3-month moves since 2006.",
-     "12-month move +4.7% is at the 86th percentile of 12-month moves.",
-     "Backtested model expects +2.0% cost change over 6 months."
+     "3-month move +1.1% (cost terms) is at the 78th percentile of 3-month moves since 2006.",
+     "12-month move +4.6% is at the 83rd percentile of 12-month moves.",
+     "Backtested model expects +2.1% cost change over 6 months."
     ]
    },
    "gaps": [],
@@ -35942,11 +36006,15 @@
     ],
     [
      "2026-09",
-     41.65
+     41.61
     ],
     [
      "2026-10",
-     42.03
+     41.96
+    ],
+    [
+     "2026-11",
+     42.11
     ]
    ]
   },
@@ -35960,101 +36028,101 @@
    "publisher_url": "https://www.bls.gov/ces/",
    "source": "https://data.bls.gov/timeseries/CES4422000003",
    "code": "CES4422000003",
-   "latest_month": "2026-10",
-   "latest": 56.33,
+   "latest_month": "2026-11",
+   "latest": 57.06,
    "change": {
-    "m1": 0.16002844950213646,
-    "m3": 0.14222222222222136,
-    "m12": 5.883458646616524
+    "m1": 1.062699256110533,
+    "m3": 1.4219694276573103,
+    "m12": 6.177893561592862
    },
    "cost_change": {
-    "m1": 0.16002844950213646,
-    "m3": 0.14222222222222136,
-    "m12": 5.883458646616524
+    "m1": 1.062699256110533,
+    "m3": 1.4219694276573103,
+    "m12": 6.177893561592862
    },
-   "signal": "Watch",
+   "signal": "Alert",
    "low": 39.62,
-   "high": 56.33,
+   "high": 57.06,
    "range_pct": 100.0,
    "forecast": [
     {
-     "month": "2026-11",
-     "mid": 56.482974172323686,
-     "lo": 56.24780974887192,
-     "hi": 56.846554753498886
-    },
-    {
      "month": "2026-12",
-     "mid": 56.621851938149476,
-     "lo": 56.252801838942105,
-     "hi": 57.13431545173323
+     "mid": 57.12286724622062,
+     "lo": 56.88569744679074,
+     "hi": 57.51235125954254
     },
     {
      "month": "2027-01",
-     "mid": 56.760374223358,
-     "lo": 56.36126193668148,
-     "hi": 57.42776862697596
+     "mid": 57.265268822200106,
+     "lo": 56.896957294660325,
+     "hi": 57.7826648567505
     },
     {
      "month": "2027-02",
-     "mid": 56.8985402455982,
-     "lo": 56.39176161324435,
-     "hi": 57.74098074162452
+     "mid": 57.407310723667294,
+     "lo": 57.004894840007864,
+     "hi": 58.081581556434166
     },
     {
      "month": "2027-03",
-     "mid": 57.03634924168624,
-     "lo": 56.424863615390635,
-     "hi": 58.081794823403875
+     "mid": 57.54899209969203,
+     "lo": 57.036831329165665,
+     "hi": 58.40031208956279
     },
     {
      "month": "2027-04",
-     "mid": 57.17380046747633,
-     "lo": 56.491534824715146,
-     "hi": 58.368245624010264
+     "mid": 57.69031211922071,
+     "lo": 57.08235253629794,
+     "hi": 58.74590458536465
+    },
+    {
+     "month": "2027-05",
+     "mid": 57.83126997094596,
+     "lo": 57.14709695572362,
+     "hi": 59.03527412601876
     }
    ],
-   "forecast_6m_pct": 1.497959288969164,
-   "forecast_6m_cost": 1.497959288969164,
+   "forecast_6m_pct": 1.3516823886189355,
+   "forecast_6m_cost": 1.3516823886189355,
    "backtest": {
     "ets": {
-     "h1": 0.34934890809823194,
-     "h3": 0.6803357552868452,
-     "h6": 1.0688455041361602,
-     "avg": 0.7393596565523984
+     "h1": 0.3533977628637223,
+     "h3": 0.6750935336928365,
+     "h6": 1.0804396315550353,
+     "avg": 0.7405431820494269
     },
     "naive": {
-     "h1": 0.4253538509381765,
-     "h3": 1.0802188645554223,
-     "h6": 2.0690036853499882,
-     "avg": 1.2525854475975706
+     "h1": 0.4388935958301721,
+     "h3": 1.092278168203327,
+     "h6": 2.087763843315011,
+     "avg": 1.2654567664581775
     },
-    "n_origins_h3": 55,
-    "n_origins_h6": 52,
+    "n_origins_h3": 56,
+    "n_origins_h6": 53,
     "coverage80": {
-     "h3": 52.38095238095239,
-     "n3": 42,
-     "h6": 47.22222222222222,
-     "n6": 36
+     "h3": 53.48837209302325,
+     "n3": 43,
+     "h6": 48.64864864864865,
+     "n6": 37
     },
     "chosen": "ets"
    },
    "context": {
     "window_start": "2006-03",
-    "p3": 24.489795918367346,
-    "p12": 89.40677966101694,
+    "p3": 74.79674796747967,
+    "p12": 91.9831223628692,
     "level_pct": null,
     "level_basis": null,
-    "outlook": 1.497959288969164,
+    "outlook": 1.3516823886189355,
     "outlook_source": "model",
     "steo": null,
-    "signal": "Watch",
+    "signal": "Alert",
     "stance": "rise_labor",
     "action": "Wages are rising unusually fast for this sector. Expect supplier labor-rate increases and budget for them. Tie labor escalators to a published BLS index with a cap. Wages rarely fall back, so waiting is unlikely to help.",
     "reasons": [
-     "3-month move +0.1% (cost terms) is at the 24th percentile of 3-month moves since 2006.",
-     "12-month move +5.9% is at the 89th percentile of 12-month moves.",
-     "Backtested model expects +1.5% cost change over 6 months."
+     "3-month move +1.4% (cost terms) is at the 74th percentile of 3-month moves since 2006.",
+     "12-month move +6.2% is at the 91st percentile of 12-month moves.",
+     "Backtested model expects +1.4% cost change over 6 months."
     ]
    },
    "gaps": [],
@@ -36477,11 +36545,15 @@
     ],
     [
      "2026-09",
-     56.24
+     56.31
     ],
     [
      "2026-10",
-     56.33
+     56.46
+    ],
+    [
+     "2026-11",
+     57.06
     ]
    ]
   },
@@ -36495,100 +36567,100 @@
    "publisher_url": "https://www.bls.gov/ces/",
    "source": "https://data.bls.gov/timeseries/CES7000000003",
    "code": "CES7000000003",
-   "latest_month": "2026-10",
-   "latest": 23.9,
+   "latest_month": "2026-11",
+   "latest": 23.96,
    "change": {
-    "m1": 0.251677852348986,
-    "m3": 1.0570824524312794,
-    "m12": 3.867883528900462
+    "m1": 0.16722408026754731,
+    "m3": 0.9267059814658918,
+    "m12": 3.409581355200686
    },
    "cost_change": {
-    "m1": 0.251677852348986,
-    "m3": 1.0570824524312794,
-    "m12": 3.867883528900462
+    "m1": 0.16722408026754731,
+    "m3": 0.9267059814658918,
+    "m12": 3.409581355200686
    },
    "signal": "Stable",
    "low": 15.74,
-   "high": 23.9,
+   "high": 23.96,
    "range_pct": 100.0,
    "forecast": [
     {
-     "month": "2026-11",
-     "mid": 23.971311103163906,
-     "lo": 23.908389166963435,
-     "hi": 24.152563840644596
-    },
-    {
      "month": "2026-12",
-     "mid": 24.04182094159352,
-     "lo": 23.96942430317542,
-     "hi": 24.434835474870056
+     "mid": 24.03273220130422,
+     "lo": 23.969816848680395,
+     "hi": 24.2103099972966
     },
     {
      "month": "2027-01",
-     "mid": 24.1121840763931,
-     "lo": 24.04599289629968,
-     "hi": 24.658585297952182
+     "mid": 24.103021658056644,
+     "lo": 24.03199162549442,
+     "hi": 24.491594150888123
     },
     {
      "month": "2027-02",
-     "mid": 24.182399784213093,
-     "lo": 24.099170535292483,
-     "hi": 24.925494762150645
+     "mid": 24.17316370554328,
+     "lo": 24.106865465947184,
+     "hi": 24.718932860909863
     },
     {
      "month": "2027-03",
-     "mid": 24.252467352666283,
-     "lo": 24.14357624868398,
-     "hi": 25.056981705026196
+     "mid": 24.243157633381585,
+     "lo": 24.160008188282333,
+     "hi": 24.976485510440614
     },
     {
      "month": "2027-04",
-     "mid": 24.322386080277756,
-     "lo": 24.209354365366064,
-     "hi": 25.147860008880812
+     "mid": 24.31300274208626,
+     "lo": 24.204249446069152,
+     "hi": 25.107518599087488
+    },
+    {
+     "month": "2027-05",
+     "mid": 24.382698343018752,
+     "lo": 24.269569452434542,
+     "hi": 25.18752325643968
     }
    ],
-   "forecast_6m_pct": 1.767305775220751,
-   "forecast_6m_cost": 1.767305775220751,
+   "forecast_6m_pct": 1.7641834015807767,
+   "forecast_6m_cost": 1.7641834015807767,
    "backtest": {
     "ets": {
-     "h1": 0.16117487793024118,
-     "h3": 0.28796865792922893,
-     "h6": 0.3871379747618894,
-     "avg": 0.29541356278349085
+     "h1": 0.160760960663097,
+     "h3": 0.2849086167457039,
+     "h6": 0.38288037570898165,
+     "avg": 0.29225850564639344
     },
     "naive": {
-     "h1": 0.3688738961655238,
-     "h3": 1.0714581718875908,
-     "h6": 2.084328122699062,
-     "avg": 1.2351913696299146
+     "h1": 0.3668303297421669,
+     "h3": 1.070198819393084,
+     "h6": 2.075690291032053,
+     "avg": 1.2314013274145996
     },
-    "n_origins_h3": 55,
-    "n_origins_h6": 52,
+    "n_origins_h3": 56,
+    "n_origins_h6": 53,
     "coverage80": {
-     "h3": 76.19047619047619,
-     "n3": 42,
-     "h6": 50.0,
-     "n6": 36
+     "h3": 76.74418604651163,
+     "n3": 43,
+     "h6": 51.35135135135135,
+     "n6": 37
     },
     "chosen": "ets"
    },
    "context": {
     "window_start": "2006-03",
-    "p3": 67.3469387755102,
-    "p12": 69.0677966101695,
+    "p3": 56.50406504065041,
+    "p12": 49.789029535864984,
     "level_pct": null,
     "level_basis": null,
-    "outlook": 1.767305775220751,
+    "outlook": 1.7641834015807767,
     "outlook_source": "model",
     "steo": null,
     "signal": "Stable",
     "stance": "stable",
     "action": "No unusual move. Review at the normal contract cycle.",
     "reasons": [
-     "3-month move +1.1% (cost terms) is at the 67th percentile of 3-month moves since 2006.",
-     "12-month move +3.9% is at the 69th percentile of 12-month moves.",
+     "3-month move +0.9% (cost terms) is at the 56th percentile of 3-month moves since 2006.",
+     "12-month move +3.4% is at the 49th percentile of 12-month moves.",
      "Backtested model expects +1.8% cost change over 6 months."
     ]
    },
@@ -37016,7 +37088,11 @@
     ],
     [
      "2026-10",
-     23.9
+     23.92
+    ],
+    [
+     "2026-11",
+     23.96
     ]
    ]
   },
@@ -37030,101 +37106,101 @@
    "publisher_url": "https://www.bls.gov/ces/",
    "source": "https://data.bls.gov/timeseries/CES4200000003",
    "code": "CES4200000003",
-   "latest_month": "2026-10",
-   "latest": 26.55,
+   "latest_month": "2026-11",
+   "latest": 26.53,
    "change": {
-    "m1": 0.3022289384208676,
-    "m3": 0.9889691898060216,
-    "m12": 3.227060653188185
+    "m1": -0.07532956685498693,
+    "m3": 0.45437334343052527,
+    "m12": 2.3928984947896526
    },
    "cost_change": {
-    "m1": 0.3022289384208676,
-    "m3": 0.9889691898060216,
-    "m12": 3.227060653188185
+    "m1": -0.07532956685498693,
+    "m3": 0.45437334343052527,
+    "m12": 2.3928984947896526
    },
    "signal": "Stable",
    "low": 18.39,
    "high": 26.55,
-   "range_pct": 100.0,
+   "range_pct": 99.75490196078431,
    "forecast": [
     {
-     "month": "2026-11",
-     "mid": 26.613324110202907,
-     "lo": 26.496879126258623,
-     "hi": 26.73139132385645
-    },
-    {
      "month": "2026-12",
-     "mid": 26.681042236223224,
-     "lo": 26.541348200397962,
-     "hi": 26.81795416566805
+     "mid": 26.635776949681212,
+     "lo": 26.519508210913532,
+     "hi": 26.753779807980923
     },
     {
      "month": "2027-01",
-     "mid": 26.748543145143557,
-     "lo": 26.586000464809533,
-     "hi": 26.888342649875383
+     "mid": 26.702016719419163,
+     "lo": 26.562277136378512,
+     "hi": 26.83880765794002
     },
     {
      "month": "2027-02",
-     "mid": 26.815826556714892,
-     "lo": 26.630901776547326,
-     "hi": 26.971312672967183
+     "mid": 26.768025949796307,
+     "lo": 26.605690604774285,
+     "hi": 26.906167155315632
     },
     {
      "month": "2027-03",
-     "mid": 26.882892203477827,
-     "lo": 26.66316973981044,
-     "hi": 27.06092821643018
+     "mid": 26.8338044747497,
+     "lo": 26.65068531373842,
+     "hi": 26.98906204322941
     },
     {
      "month": "2027-04",
-     "mid": 26.949739830646763,
-     "lo": 26.70078345806758,
-     "hi": 27.143379739631726
+     "mid": 26.89935214131512,
+     "lo": 26.67954814396944,
+     "hi": 27.074766424508372
+    },
+    {
+     "month": "2027-05",
+     "mid": 26.96466880949338,
+     "lo": 26.715917670965734,
+     "hi": 27.15810619210642
     }
    ],
-   "forecast_6m_pct": 1.5056114148654043,
-   "forecast_6m_cost": 1.5056114148654043,
+   "forecast_6m_pct": 1.6384048605102786,
+   "forecast_6m_cost": 1.6384048605102786,
    "backtest": {
     "ets": {
-     "h1": 0.2353322272175027,
-     "h3": 0.3393139326951654,
-     "h6": 0.5381713849855373,
-     "avg": 0.38498828676235886
+     "h1": 0.2383145721663928,
+     "h3": 0.34010233312834737,
+     "h6": 0.5397081072684581,
+     "avg": 0.38555188893137554
     },
     "naive": {
-     "h1": 0.3381132108542856,
-     "h3": 0.8480171176642043,
-     "h6": 1.691284347404682,
-     "avg": 1.000974367970793
+     "h1": 0.33358148224590917,
+     "h3": 0.8396094796121061,
+     "h6": 1.6814310642774888,
+     "avg": 0.9933007568179701
     },
-    "n_origins_h3": 55,
-    "n_origins_h6": 52,
+    "n_origins_h3": 56,
+    "n_origins_h6": 53,
     "coverage80": {
-     "h3": 71.42857142857143,
-     "n3": 42,
-     "h6": 63.888888888888886,
-     "n6": 36
+     "h3": 72.09302325581395,
+     "n3": 43,
+     "h6": 64.86486486486487,
+     "n6": 37
     },
     "chosen": "ets"
    },
    "context": {
     "window_start": "2006-03",
-    "p3": 72.6530612244898,
-    "p12": 63.559322033898304,
+    "p3": 39.02439024390244,
+    "p12": 43.459915611814345,
     "level_pct": null,
     "level_basis": null,
-    "outlook": 1.5056114148654043,
+    "outlook": 1.6384048605102786,
     "outlook_source": "model",
     "steo": null,
     "signal": "Stable",
     "stance": "stable",
     "action": "No unusual move. Review at the normal contract cycle.",
     "reasons": [
-     "3-month move +1.0% (cost terms) is at the 72nd percentile of 3-month moves since 2006.",
-     "12-month move +3.2% is at the 63rd percentile of 12-month moves.",
-     "Backtested model expects +1.5% cost change over 6 months."
+     "3-month move +0.5% (cost terms) is at the 39th percentile of 3-month moves since 2006.",
+     "12-month move +2.4% is at the 43rd percentile of 12-month moves.",
+     "Backtested model expects +1.6% cost change over 6 months."
     ]
    },
    "gaps": [],
@@ -37547,11 +37623,15 @@
     ],
     [
      "2026-09",
-     26.47
+     26.45
     ],
     [
      "2026-10",
      26.55
+    ],
+    [
+     "2026-11",
+     26.53
     ]
    ]
   },
@@ -37565,101 +37645,101 @@
    "publisher_url": "https://www.bls.gov/ces/",
    "source": "https://data.bls.gov/timeseries/CES4300000003",
    "code": "CES4300000003",
-   "latest_month": "2026-10",
-   "latest": 32.74,
+   "latest_month": "2026-11",
+   "latest": 32.77,
    "change": {
-    "m1": 0.1835985312117483,
-    "m3": 0.4294478527607337,
-    "m12": 2.536799248355792
+    "m1": 0.12221203788576052,
+    "m3": 0.3675344563552896,
+    "m12": 2.1190401994390706
    },
    "cost_change": {
-    "m1": 0.1835985312117483,
-    "m3": 0.4294478527607337,
-    "m12": 2.536799248355792
+    "m1": 0.12221203788576052,
+    "m3": 0.3675344563552896,
+    "m12": 2.1190401994390706
    },
    "signal": "Stable",
    "low": 24.14,
-   "high": 32.74,
+   "high": 32.77,
    "range_pct": 100.0,
    "forecast": [
     {
-     "month": "2026-11",
-     "mid": 32.81916339977536,
-     "lo": 32.736116598969424,
-     "hi": 32.98614640419695
-    },
-    {
      "month": "2026-12",
-     "mid": 32.89367038806455,
-     "lo": 32.763169031404686,
-     "hi": 33.101104404943634
+     "mid": 32.84815888313872,
+     "lo": 32.765730836389196,
+     "hi": 33.01011380804154
     },
     {
      "month": "2027-01",
-     "mid": 32.96797272214429,
-     "lo": 32.788504731750585,
-     "hi": 33.2740825270594
+     "mid": 32.919523455108305,
+     "lo": 32.79041377154673,
+     "hi": 33.12533186754038
     },
     {
      "month": "2027-02",
-     "mid": 33.042070126114815,
-     "lo": 32.818597333378996,
-     "hi": 33.49693964232934
+     "mid": 32.990685086533105,
+     "lo": 32.811925089822914,
+     "hi": 33.295395309440856
     },
     {
      "month": "2027-03",
-     "mid": 33.11596233364495,
-     "lo": 32.86818189089106,
-     "hi": 33.76385401900011
+     "mid": 33.061643586468826,
+     "lo": 32.83833054089399,
+     "hi": 33.50565651636267
     },
     {
      "month": "2027-04",
-     "mid": 33.18964908789903,
-     "lo": 32.900949481061794,
-     "hi": 33.85059305513043
+     "mid": 33.132398772736515,
+     "lo": 32.888858873657185,
+     "hi": 33.777695306520855
+    },
+    {
+     "month": "2027-05",
+     "mid": 33.202950471851246,
+     "lo": 32.91446859629247,
+     "hi": 33.86368865670801
     }
    ],
-   "forecast_6m_pct": 1.3733936710416117,
-   "forecast_6m_cost": 1.3733936710416117,
+   "forecast_6m_pct": 1.3211793465097488,
+   "forecast_6m_cost": 1.3211793465097488,
    "backtest": {
     "ets": {
-     "h1": 0.1987854495127383,
-     "h3": 0.37818467528430866,
-     "h6": 0.6121295934430895,
-     "avg": 0.4120120828880914
+     "h1": 0.19798194034814587,
+     "h3": 0.37935720351666247,
+     "h6": 0.6117172309245665,
+     "avg": 0.41246497249234654
     },
     "naive": {
-     "h1": 0.3350585527302927,
-     "h3": 0.9625149624317635,
-     "h6": 1.934192009065079,
-     "avg": 1.1277701934267377
+     "h1": 0.3308599196121954,
+     "h3": 0.9507787708300821,
+     "h6": 1.9155563395447803,
+     "avg": 1.1153554252988604
     },
-    "n_origins_h3": 55,
-    "n_origins_h6": 52,
+    "n_origins_h3": 56,
+    "n_origins_h6": 53,
     "coverage80": {
-     "h3": 85.71428571428571,
-     "n3": 42,
-     "h6": 69.44444444444444,
-     "n6": 36
+     "h3": 86.04651162790698,
+     "n3": 43,
+     "h6": 70.27027027027027,
+     "n6": 37
     },
     "chosen": "ets"
    },
    "context": {
     "window_start": "2006-03",
-    "p3": 33.06122448979592,
-    "p12": 50.0,
+    "p3": 28.455284552845526,
+    "p12": 33.755274261603375,
     "level_pct": null,
     "level_basis": null,
-    "outlook": 1.3733936710416117,
+    "outlook": 1.3211793465097488,
     "outlook_source": "model",
     "steo": null,
     "signal": "Stable",
     "stance": "stable",
     "action": "No unusual move. Review at the normal contract cycle.",
     "reasons": [
-     "3-month move +0.4% (cost terms) is at the 33rd percentile of 3-month moves since 2006.",
-     "12-month move +2.5% is at the 50th percentile of 12-month moves.",
-     "Backtested model expects +1.4% cost change over 6 months."
+     "3-month move +0.4% (cost terms) is at the 28th percentile of 3-month moves since 2006.",
+     "12-month move +2.1% is at the 33rd percentile of 12-month moves.",
+     "Backtested model expects +1.3% cost change over 6 months."
     ]
    },
    "gaps": [],
@@ -38082,11 +38162,15 @@
     ],
     [
      "2026-09",
-     32.68
+     32.67
     ],
     [
      "2026-10",
-     32.74
+     32.73
+    ],
+    [
+     "2026-11",
+     32.77
     ]
    ]
   },
@@ -38100,101 +38184,101 @@
    "publisher_url": "https://www.bls.gov/ces/",
    "source": "https://data.bls.gov/timeseries/CES6500000003",
    "code": "CES6500000003",
-   "latest_month": "2026-10",
-   "latest": 36.67,
+   "latest_month": "2026-11",
+   "latest": 36.94,
    "change": {
-    "m1": 0.32831737346101786,
-    "m3": 1.0192837465564875,
-    "m12": 2.002781641168294
+    "m1": 0.32590983161324694,
+    "m3": 1.3721185510428002,
+    "m12": 2.270210409745288
    },
    "cost_change": {
-    "m1": 0.32831737346101786,
-    "m3": 1.0192837465564875,
-    "m12": 2.002781641168294
+    "m1": 0.32590983161324694,
+    "m3": 1.3721185510428002,
+    "m12": 2.270210409745288
    },
-   "signal": "Watch",
+   "signal": "Alert",
    "low": 26.66,
-   "high": 36.67,
+   "high": 36.94,
    "range_pct": 100.0,
    "forecast": [
     {
-     "month": "2026-11",
-     "mid": 36.73851041267426,
-     "lo": 36.623037616258614,
-     "hi": 36.81747999521625
-    },
-    {
      "month": "2026-12",
-     "mid": 36.81372808433106,
-     "lo": 36.64514435740304,
-     "hi": 36.95280737830187
+     "mid": 37.02900369559868,
+     "lo": 36.91313544982587,
+     "hi": 37.11855327660121
     },
     {
      "month": "2027-01",
-     "mid": 36.888722513156,
-     "lo": 36.698806041173704,
-     "hi": 37.04020627277503
+     "mid": 37.12065346612712,
+     "lo": 36.95246432440591,
+     "hi": 37.27798401144442
     },
     {
      "month": "2027-02",
-     "mid": 36.96349359899181,
-     "lo": 36.75264253913539,
-     "hi": 37.15286115615025
+     "mid": 37.212070128979555,
+     "lo": 37.02142230196138,
+     "hi": 37.44464576968651
     },
     {
      "month": "2027-03",
-     "mid": 37.038041250331524,
-     "lo": 36.783879473151636,
-     "hi": 37.276351810633294
+     "mid": 37.30325315283687,
+     "lo": 37.0914225316716,
+     "hi": 37.59424285003842
     },
     {
      "month": "2027-04",
-     "mid": 37.11236538424235,
-     "lo": 36.81543907057497,
-     "hi": 37.43772170069776
+     "mid": 37.39420201909823,
+     "lo": 37.137944231615585,
+     "hi": 37.73142474254048
+    },
+    {
+     "month": "2027-05",
+     "mid": 37.48491622179642,
+     "lo": 37.186043540675016,
+     "hi": 37.832865033048854
     }
    ],
-   "forecast_6m_pct": 1.2063413805354584,
-   "forecast_6m_cost": 1.2063413805354584,
+   "forecast_6m_pct": 1.4751386621451479,
+   "forecast_6m_cost": 1.4751386621451479,
    "backtest": {
     "ets": {
-     "h1": 0.17193805699902495,
-     "h3": 0.2666655042284855,
-     "h6": 0.424153891350168,
-     "avg": 0.30310702417993984
+     "h1": 0.17796874820425163,
+     "h3": 0.289606029187481,
+     "h6": 0.43444889387181646,
+     "avg": 0.32007042317458284
     },
     "naive": {
-     "h1": 0.3062435987499528,
-     "h3": 0.8358878927005282,
-     "h6": 1.6535260425744578,
-     "avg": 0.9741473957451333
+     "h1": 0.3135722624362642,
+     "h3": 0.8576473012892186,
+     "h6": 1.6717906811569254,
+     "avg": 0.9923497262973812
     },
-    "n_origins_h3": 55,
-    "n_origins_h6": 52,
+    "n_origins_h3": 56,
+    "n_origins_h6": 53,
     "coverage80": {
-     "h3": 88.09523809523809,
-     "n3": 42,
-     "h6": 86.11111111111111,
-     "n6": 36
+     "h3": 83.72093023255815,
+     "n3": 43,
+     "h6": 86.48648648648648,
+     "n6": 37
     },
     "chosen": "ets"
    },
    "context": {
     "window_start": "2006-03",
-    "p3": 81.22448979591836,
-    "p12": 18.64406779661017,
+    "p3": 93.08943089430895,
+    "p12": 28.270042194092827,
     "level_pct": null,
     "level_basis": null,
-    "outlook": 1.2063413805354584,
+    "outlook": 1.4751386621451479,
     "outlook_source": "model",
     "steo": null,
-    "signal": "Watch",
+    "signal": "Alert",
     "stance": "rise_labor",
     "action": "Wages are rising unusually fast for this sector. Expect supplier labor-rate increases and budget for them. Tie labor escalators to a published BLS index with a cap. Wages rarely fall back, so waiting is unlikely to help.",
     "reasons": [
-     "3-month move +1.0% (cost terms) is at the 81st percentile of 3-month moves since 2006.",
-     "12-month move +2.0% is at the 18th percentile of 12-month moves.",
-     "Backtested model expects +1.2% cost change over 6 months."
+     "3-month move +1.4% (cost terms) is at the 93rd percentile of 3-month moves since 2006.",
+     "12-month move +2.3% is at the 28th percentile of 12-month moves.",
+     "Backtested model expects +1.5% cost change over 6 months."
     ]
    },
    "gaps": [],
@@ -38617,11 +38701,15 @@
     ],
     [
      "2026-09",
-     36.55
+     36.66
     ],
     [
      "2026-10",
-     36.67
+     36.82
+    ],
+    [
+     "2026-11",
+     36.94
     ]
    ]
   },
@@ -38635,100 +38723,100 @@
    "publisher_url": "https://www.bls.gov/ces/",
    "source": "https://data.bls.gov/timeseries/CES1000000003",
    "code": "CES1000000003",
-   "latest_month": "2026-10",
-   "latest": 42.35,
+   "latest_month": "2026-11",
+   "latest": 42.52,
    "change": {
-    "m1": 0.28415818138765037,
-    "m3": 0.7373929590865913,
-    "m12": 4.207677165354329
+    "m1": 0.35402407363702704,
+    "m3": 1.4312977099236734,
+    "m12": 4.4717444717444765
    },
    "cost_change": {
-    "m1": 0.28415818138765037,
-    "m3": 0.7373929590865913,
-    "m12": 4.207677165354329
+    "m1": 0.35402407363702704,
+    "m3": 1.4312977099236734,
+    "m12": 4.4717444717444765
    },
-   "signal": "Stable",
+   "signal": "Watch",
    "low": 32.23,
-   "high": 42.35,
+   "high": 42.52,
    "range_pct": 100.0,
    "forecast": [
     {
-     "month": "2026-11",
-     "mid": 42.40989762626071,
-     "lo": 42.20059574613831,
-     "hi": 42.734566326036074
-    },
-    {
      "month": "2026-12",
-     "mid": 42.48932916888234,
-     "lo": 42.24055709210193,
-     "hi": 43.00511514933889
+     "mid": 42.578550427611304,
+     "lo": 42.372564846390055,
+     "hi": 42.90399749152382
     },
     {
      "month": "2027-01",
-     "mid": 42.56851121057307,
-     "lo": 42.293375781870985,
-     "hi": 43.191566731623
+     "mid": 42.65836893769619,
+     "lo": 42.410341265350205,
+     "hi": 43.17593644313115
     },
     {
      "month": "2027-02",
-     "mid": 42.64744379838767,
-     "lo": 42.38399532614975,
-     "hi": 43.386965969034875
+     "mid": 42.737936863620895,
+     "lo": 42.47165144891305,
+     "hi": 43.36290788060907
     },
     {
      "month": "2027-03",
-     "mid": 42.72612698755291,
-     "lo": 42.23856059583591,
-     "hi": 43.62781075526319
+     "mid": 42.817254251177005,
+     "lo": 42.554021320407074,
+     "hi": 43.55482709698646
     },
     {
      "month": "2027-04",
-     "mid": 42.80456084138728,
-     "lo": 42.35394943644842,
-     "hi": 43.78648397268902
+     "mid": 42.896321154377794,
+     "lo": 42.40752448837001,
+     "hi": 43.79524235741217
+    },
+    {
+     "month": "2027-05",
+     "mid": 42.975137635377315,
+     "lo": 42.52630345808455,
+     "hi": 43.96053243583263
     }
    ],
-   "forecast_6m_pct": 1.0733431909971225,
-   "forecast_6m_cost": 1.0733431909971225,
+   "forecast_6m_pct": 1.07040836165877,
+   "forecast_6m_cost": 1.07040836165877,
    "backtest": {
     "ets": {
-     "h1": 0.44814402066574827,
-     "h3": 0.7298331934969488,
-     "h6": 1.2950094738553692,
-     "avg": 0.8386091356630465
+     "h1": 0.4450879509104834,
+     "h3": 0.7290298785263549,
+     "h6": 1.2823365701810527,
+     "avg": 0.8307144441865367
     },
     "naive": {
-     "h1": 0.49611805624749383,
-     "h3": 0.9961774711563648,
-     "h6": 1.9293468464625034,
-     "avg": 1.180148508964282
+     "h1": 0.4944564255101079,
+     "h3": 1.004843709686547,
+     "h6": 1.9306352771554556,
+     "avg": 1.1804038806493444
     },
-    "n_origins_h3": 55,
-    "n_origins_h6": 52,
+    "n_origins_h3": 56,
+    "n_origins_h6": 53,
     "coverage80": {
-     "h3": 71.42857142857143,
-     "n3": 42,
-     "h6": 61.111111111111114,
-     "n6": 36
+     "h3": 72.09302325581395,
+     "n3": 43,
+     "h6": 62.16216216216216,
+     "n6": 37
     },
     "chosen": "ets"
    },
    "context": {
     "window_start": "2006-03",
-    "p3": 54.285714285714285,
-    "p12": 74.57627118644068,
+    "p3": 78.04878048780488,
+    "p12": 78.05907172995781,
     "level_pct": null,
     "level_basis": null,
-    "outlook": 1.0733431909971225,
+    "outlook": 1.07040836165877,
     "outlook_source": "model",
     "steo": null,
-    "signal": "Stable",
-    "stance": "stable",
-    "action": "No unusual move. Review at the normal contract cycle.",
+    "signal": "Watch",
+    "stance": "rise_labor",
+    "action": "Wages are rising unusually fast for this sector. Expect supplier labor-rate increases and budget for them. Tie labor escalators to a published BLS index with a cap. Wages rarely fall back, so waiting is unlikely to help.",
     "reasons": [
-     "3-month move +0.7% (cost terms) is at the 54th percentile of 3-month moves since 2006.",
-     "12-month move +4.2% is at the 74th percentile of 12-month moves.",
+     "3-month move +1.4% (cost terms) is at the 78th percentile of 3-month moves since 2006.",
+     "12-month move +4.5% is at the 78th percentile of 12-month moves.",
      "Backtested model expects +1.1% cost change over 6 months."
     ]
    },
@@ -39152,11 +39240,15 @@
     ],
     [
      "2026-09",
-     42.23
+     42.24
     ],
     [
      "2026-10",
-     42.35
+     42.37
+    ],
+    [
+     "2026-11",
+     42.52
     ]
    ]
   },
@@ -42928,8 +43020,8 @@
     "CES3000000008"
    ],
    "pressure_3m": -0.5375978710695062,
-   "pressure_12m": 3.7504261847937315,
-   "pressure_f6": 4.440892098500626e-14,
+   "pressure_12m": 6.6457637516188495,
+   "pressure_f6": 6.661338147750939e-14,
    "alerts": 1,
    "watches": 2,
    "opportunities": 0,
@@ -42964,16 +43056,16 @@
      "follow": "PCU336412336412",
      "lag": 2,
      "r": 0.2717124991742931,
-     "r0": 0.18705656474800617,
+     "r0": 0.18175924865839163,
      "n": 103
     },
     {
      "lead": "WBNICKEL",
      "follow": "DJFUELUSGULF",
      "lag": 2,
-     "r": 0.244853411548466,
-     "r0": 0.23841408753752885,
-     "n": 103
+     "r": 0.24752576059288053,
+     "r0": 0.2341963569177892,
+     "n": 104
     },
     {
      "lead": "DJFUELUSGULF",
@@ -43064,9 +43156,9 @@
     "DEXMXUS",
     "DEXJPUS"
    ],
-   "pressure_3m": 0.3526951085510377,
-   "pressure_12m": 4.2459093117270585,
-   "pressure_f6": 5.551115123125783e-15,
+   "pressure_3m": 0.5165924441815295,
+   "pressure_12m": 4.2690013040759585,
+   "pressure_f6": 2.7755575615628914e-14,
    "alerts": 2,
    "watches": 2,
    "opportunities": 0,
@@ -43138,7 +43230,7 @@
      0.75,
      0.48,
      -0.16,
-     0.12,
+     0.13,
      -0.19,
      0.02
     ],
@@ -43174,7 +43266,7 @@
     ],
     [
      0.51,
-     0.12,
+     0.13,
      0.25,
      0.47,
      0.55,
@@ -43216,13 +43308,13 @@
     "CES3000000008",
     "DEXUSEU"
    ],
-   "pressure_3m": 0.5495765730763602,
-   "pressure_12m": 3.8502054863467916,
-   "pressure_f6": 2.220446049250313e-14,
+   "pressure_3m": -0.6663779165233918,
+   "pressure_12m": 3.873297478695692,
+   "pressure_f6": 3.3306690738754696e-14,
    "alerts": 1,
-   "watches": 2,
+   "watches": 1,
    "opportunities": 1,
-   "top_driver": "WBCOPPER",
+   "top_driver": "WPU1017",
    "leadlag": [
     {
      "lead": "WBCOPPER",
@@ -43265,12 +43357,12 @@
      "n": 103
     },
     {
-     "lead": "WPU114",
-     "follow": "WBCOPPER",
-     "lag": 6,
-     "r": -0.212507583563606,
-     "r0": -0.11258153095942515,
-     "n": 99
+     "lead": "CES3000000008",
+     "follow": "WPU114",
+     "lag": 4,
+     "r": 0.2102875638394164,
+     "r0": 0.058187594450322316,
+     "n": 101
     }
    ],
    "corr": [
@@ -43287,7 +43379,7 @@
      1.0,
      0.61,
      0.22,
-     0.12,
+     0.13,
      0.03
     ],
     [
@@ -43308,7 +43400,7 @@
     ],
     [
      0.53,
-     0.12,
+     0.13,
      0.02,
      0.58,
      1.0,
@@ -43337,11 +43429,11 @@
     "DEXKOUS",
     "DEXCHUS"
    ],
-   "pressure_3m": 1.3474622548223736,
+   "pressure_3m": 0.6545426179577207,
    "pressure_12m": 6.117977528089891,
-   "pressure_f6": -2.220446049250313e-14,
+   "pressure_f6": -1.1102230246251565e-14,
    "alerts": 1,
-   "watches": 4,
+   "watches": 3,
    "opportunities": 0,
    "top_driver": "WBCOPPER",
    "leadlag": [
@@ -43473,11 +43565,11 @@
     "WPU072",
     "CES3000000003"
    ],
-   "pressure_3m": 1.0857763300760048,
+   "pressure_3m": 1.083130246412134,
    "pressure_12m": 8.614875242095321,
    "pressure_f6": 0.0,
-   "alerts": 1,
-   "watches": 5,
+   "alerts": 0,
+   "watches": 6,
    "opportunities": 0,
    "top_driver": "DCOILWTICO",
    "leadlag": [
@@ -43533,7 +43625,7 @@
    "corr": [
     [
      1.0,
-     0.46,
+     0.45,
      0.8,
      0.83,
      0.76,
@@ -43541,7 +43633,7 @@
      -0.29
     ],
     [
-     0.46,
+     0.45,
      1.0,
      0.54,
      0.64,
@@ -43610,7 +43702,7 @@
     "DEXCAUS"
    ],
    "pressure_3m": 0.2548696276576168,
-   "pressure_12m": 4.7085201793722,
+   "pressure_12m": 4.569158182269661,
    "pressure_f6": 4.440892098500626e-14,
    "alerts": 2,
    "watches": 1,
@@ -43638,7 +43730,7 @@
      "follow": "DEXCAUS",
      "lag": 3,
      "r": 0.3008156358984328,
-     "r0": 0.03447553238484273,
+     "r0": 0.0311060658756727,
      "n": 102
     },
     {
@@ -43653,9 +43745,9 @@
      "lead": "PCU327320327320",
      "follow": "CES2000000003",
      "lag": 2,
-     "r": 0.2366531469551701,
-     "r0": 0.04266751214097199,
-     "n": 103
+     "r": 0.2408925779516784,
+     "r0": 0.04668036577917756,
+     "n": 104
     },
     {
      "lead": "PCU327310327310",
@@ -43691,7 +43783,7 @@
      1.0,
      0.93,
      -0.16,
-     0.73,
+     0.74,
      0.36
     ],
     [
@@ -43715,7 +43807,7 @@
     [
      0.13,
      -0.33,
-     0.73,
+     0.74,
      0.76,
      0.07,
      1.0,
@@ -43744,11 +43836,11 @@
     "WPU1026",
     "CES4422000003"
    ],
-   "pressure_3m": 1.0271354650391418,
+   "pressure_3m": 1.6670090677566862,
    "pressure_12m": 1.8074250341021447,
-   "pressure_f6": 5.551115123125783e-15,
-   "alerts": 0,
-   "watches": 2,
+   "pressure_f6": 1.1102230246251565e-14,
+   "alerts": 1,
+   "watches": 1,
    "opportunities": 1,
    "top_driver": "WPU1026",
    "leadlag": [
@@ -43772,17 +43864,17 @@
      "lead": "CES4422000003",
      "follow": "WPU051",
      "lag": 1,
-     "r": 0.2709265382844227,
-     "r0": -0.06617797310748463,
+     "r": 0.2710616522852014,
+     "r0": -0.06851800381877403,
      "n": 104
     },
     {
-     "lead": "WPU1026",
-     "follow": "MHHNGSP",
-     "lag": 6,
-     "r": 0.23085588158851705,
+     "lead": "MHHNGSP",
+     "follow": "WPU1026",
+     "lag": 4,
+     "r": 0.23034471515747765,
      "r0": 0.08783233261780964,
-     "n": 99
+     "n": 101
     },
     {
      "lead": "WPU1026",
@@ -43796,9 +43888,9 @@
      "lead": "PCU335311335311",
      "follow": "MHHNGSP",
      "lag": 3,
-     "r": 0.21110584892114048,
+     "r": 0.21112176265116908,
      "r0": 0.07277244705641633,
-     "n": 102
+     "n": 103
     }
    ],
    "corr": [
@@ -43816,7 +43908,7 @@
      0.67,
      0.74,
      0.1,
-     0.32
+     0.31
     ],
     [
      0.25,
@@ -43832,7 +43924,7 @@
      0.7,
      1.0,
      0.58,
-     0.3
+     0.29
     ],
     [
      0.63,
@@ -43844,9 +43936,9 @@
     ],
     [
      -0.12,
-     0.32,
+     0.31,
      0.41,
-     0.3,
+     0.29,
      0.08,
      1.0
     ]
@@ -43866,21 +43958,29 @@
     "PCU327213327213",
     "CES3000000008"
    ],
-   "pressure_3m": 0.3032256622732654,
-   "pressure_12m": 10.446767532686952,
+   "pressure_3m": -3.5189986267451068,
+   "pressure_12m": 5.704413186197277,
    "pressure_f6": 1.1102230246251565e-14,
-   "alerts": 1,
-   "watches": 3,
-   "opportunities": 1,
-   "top_driver": "WBWHEAT",
+   "alerts": 0,
+   "watches": 1,
+   "opportunities": 4,
+   "top_driver": "WBSOYOIL",
    "leadlag": [
     {
      "lead": "PCU332431332431",
      "follow": "WBWHEAT",
      "lag": 6,
-     "r": -0.29436551385326315,
+     "r": -0.2922717079395736,
      "r0": 0.07188405199146744,
-     "n": 99
+     "n": 100
+    },
+    {
+     "lead": "WBSOYOIL",
+     "follow": "WBCOFFEE",
+     "lag": 4,
+     "r": 0.2806175042939974,
+     "r0": -0.1499320380824046,
+     "n": 102
     },
     {
      "lead": "PCU327213327213",
@@ -43891,42 +43991,34 @@
      "n": 101
     },
     {
-     "lead": "WBSOYOIL",
-     "follow": "WBCOFFEE",
-     "lag": 4,
-     "r": 0.27494232605213836,
-     "r0": -0.1647492418413869,
-     "n": 101
-    },
-    {
      "lead": "PCU332431332431",
      "follow": "WBSOYOIL",
      "lag": 2,
-     "r": 0.2609917324541028,
+     "r": 0.2704909338634776,
      "r0": 0.12008443306538762,
-     "n": 103
+     "n": 104
     },
     {
      "lead": "WBMAIZE",
      "follow": "PCU327213327213",
      "lag": 5,
      "r": -0.22890936317766178,
-     "r0": -0.09056107461935907,
+     "r0": -0.08884548651708951,
      "n": 100
     },
     {
-     "lead": "WBMAIZE",
-     "follow": "PCU332431332431",
-     "lag": 2,
-     "r": 0.21913231811775605,
-     "r0": 0.11950265587636562,
-     "n": 103
+     "lead": "WBCOFFEE",
+     "follow": "WBSUGAR",
+     "lag": 4,
+     "r": -0.22511591150802804,
+     "r0": 0.034188276683326496,
+     "n": 102
     }
    ],
    "corr": [
     [
      1.0,
-     0.71,
+     0.7,
      0.31,
      0.72,
      0.25,
@@ -43935,13 +44027,13 @@
      -0.06
     ],
     [
-     0.71,
+     0.7,
      1.0,
      0.4,
      0.85,
      0.3,
      0.45,
-     0.08,
+     0.09,
      -0.1
     ],
     [
@@ -43949,7 +44041,7 @@
      0.4,
      1.0,
      0.29,
-     -0.13,
+     -0.14,
      0.04,
      0.44,
      0.09
@@ -43959,7 +44051,7 @@
      0.85,
      0.29,
      1.0,
-     0.34,
+     0.33,
      0.36,
      -0.06,
      -0.09
@@ -43967,8 +44059,8 @@
     [
      0.25,
      0.3,
-     -0.13,
-     0.34,
+     -0.14,
+     0.33,
      1.0,
      0.22,
      0.17,
@@ -43986,7 +44078,7 @@
     ],
     [
      0.22,
-     0.08,
+     0.09,
      0.44,
      -0.06,
      0.17,
@@ -44019,7 +44111,7 @@
     "CES7000000003",
     "GASDESW"
    ],
-   "pressure_3m": 1.0056468418254472,
+   "pressure_3m": 0.9267059814658918,
    "pressure_12m": 0.8752806784242839,
    "pressure_f6": 2.220446049250313e-14,
    "alerts": 1,
@@ -44032,7 +44124,7 @@
      "follow": "WPU0221",
      "lag": 1,
      "r": 0.7777829280448836,
-     "r0": 0.055648298341344736,
+     "r0": 0.055335784341497836,
      "n": 104
     },
     {
@@ -44040,16 +44132,16 @@
      "follow": "WPU02",
      "lag": 1,
      "r": 0.7177499264791567,
-     "r0": 0.04061294344931578,
+     "r0": 0.04049260404304779,
      "n": 104
     },
     {
      "lead": "WBBEEF",
      "follow": "CES7000000003",
      "lag": 5,
-     "r": 0.4782960176779839,
-     "r0": -0.05167620863808596,
-     "n": 100
+     "r": 0.4757177032356465,
+     "r0": -0.053227501041344445,
+     "n": 101
     },
     {
      "lead": "APU0000708111",
@@ -44072,7 +44164,7 @@
      "follow": "CUSR0000SEFV",
      "lag": 5,
      "r": 0.3425466008080636,
-     "r0": 0.006909082250872309,
+     "r0": 0.0076581582896152025,
      "n": 100
     }
    ],
@@ -44101,8 +44193,8 @@
      1.0,
      -0.07,
      -0.41,
-     0.16,
-     0.17
+     0.17,
+     0.15
     ],
     [
      0.54,
@@ -44125,19 +44217,19 @@
     [
      0.81,
      0.39,
-     0.16,
+     0.17,
      0.35,
      0.56,
      1.0,
-     0.58
+     0.56
     ],
     [
      0.68,
      0.04,
-     0.17,
+     0.15,
      0.12,
      0.32,
-     0.58,
+     0.56,
      1.0
     ]
    ]
@@ -44154,9 +44246,9 @@
     "CES4200000003",
     "CES4300000003"
    ],
-   "pressure_3m": 0.9719788583815836,
+   "pressure_3m": 0.7046809351938355,
    "pressure_12m": 5.167106573233637,
-   "pressure_f6": 1.439502542953508,
+   "pressure_f6": 1.4797921035100137,
    "alerts": 1,
    "watches": 2,
    "opportunities": 0,
@@ -44242,14 +44334,14 @@
      0.21,
      0.3,
      1.0,
-     -0.08
+     -0.06
     ],
     [
      0.45,
      0.6,
      0.29,
      0.48,
-     -0.08,
+     -0.06,
      1.0
     ]
    ]
@@ -44268,7 +44360,7 @@
    ],
    "pressure_3m": 0.2975946447304145,
    "pressure_12m": 7.58610823298751,
-   "pressure_f6": 2.220446049250313e-14,
+   "pressure_f6": 5.551115123125783e-14,
    "alerts": 0,
    "watches": 3,
    "opportunities": 1,
@@ -44389,8 +44481,8 @@
    "pressure_3m": 0.2826894504472599,
    "pressure_12m": 4.241737934678147,
    "pressure_f6": 0.7576696450886544,
-   "alerts": 1,
-   "watches": 4,
+   "alerts": 2,
+   "watches": 3,
    "opportunities": 0,
    "top_driver": "PCU339113339113",
    "leadlag": [
@@ -44406,9 +44498,9 @@
      "lead": "WPU072",
      "follow": "CES6500000003",
      "lag": 5,
-     "r": 0.29035850303992883,
-     "r0": 0.19376109999346017,
-     "n": 100
+     "r": 0.3037793836692465,
+     "r0": 0.18644052061616356,
+     "n": 101
     },
     {
      "lead": "DEXCHUS",
@@ -44423,7 +44515,7 @@
      "follow": "PCU339113339113",
      "lag": 5,
      "r": -0.22366501613785128,
-     "r0": -0.04089438131382105,
+     "r0": -0.043059965416432325,
      "n": 100
     }
    ],
@@ -44433,7 +44525,7 @@
      -0.07,
      -0.33,
      -0.15,
-     -0.21,
+     -0.22,
      0.54
     ],
     [
@@ -44441,7 +44533,7 @@
      1.0,
      0.57,
      0.37,
-     0.17,
+     0.18,
      0.1
     ],
     [
@@ -44457,14 +44549,14 @@
      0.37,
      -0.13,
      1.0,
-     0.74,
+     0.75,
      -0.21
     ],
     [
-     -0.21,
-     0.17,
+     -0.22,
+     0.18,
      -0.05,
-     0.74,
+     0.75,
      1.0,
      -0.07
     ],
@@ -44491,7 +44583,7 @@
     "WPU071",
     "CES4300000003"
    ],
-   "pressure_3m": 0.4294478527607337,
+   "pressure_3m": 0.3675344563552896,
    "pressure_12m": 4.741392438660386,
    "pressure_f6": -1.1102230246251565e-14,
    "alerts": 3,
@@ -44528,7 +44620,7 @@
      "follow": "PCU484122484122",
      "lag": 6,
      "r": 0.26032799272787266,
-     "r0": -0.05666007712986715,
+     "r0": -0.05769901006803681,
      "n": 99
     },
     {
@@ -44556,7 +44648,7 @@
      0.93,
      0.69,
      0.8,
-     0.32
+     0.29
     ],
     [
      0.85,
@@ -44604,7 +44696,7 @@
      0.55
     ],
     [
-     0.32,
+     0.29,
      0.23,
      0.2,
      0.23,
@@ -44627,7 +44719,7 @@
     "DEXUSEU",
     "DEXCHUS"
    ],
-   "pressure_3m": 3.318503928094363,
+   "pressure_3m": 2.0139634801288775,
    "pressure_12m": 6.117977528089891,
    "pressure_f6": 0.0,
    "alerts": 3,
@@ -44690,7 +44782,7 @@
      0.66,
      0.64,
      0.76,
-     0.27,
+     0.26,
      -0.26,
      -0.36
     ],
@@ -44722,7 +44814,7 @@
      -0.02
     ],
     [
-     0.27,
+     0.26,
      0.17,
      0.42,
      0.27,
@@ -44763,12 +44855,12 @@
     "WBSOYBEANS",
     "WBWHEAT"
    ],
-   "pressure_3m": 2.2580645161290214,
-   "pressure_12m": 14.336193841494204,
-   "pressure_f6": 2.220446049250313e-14,
+   "pressure_3m": 0.046093322899798395,
+   "pressure_12m": 11.45616657999653,
+   "pressure_f6": -1.1102230246251565e-14,
    "alerts": 1,
-   "watches": 3,
-   "opportunities": 0,
+   "watches": 1,
+   "opportunities": 1,
    "top_driver": "GASDESW",
    "leadlag": [
     {
@@ -44853,18 +44945,18 @@
      0.63,
      0.63,
      1.0,
-     0.56,
+     0.54,
      0.53,
-     0.74
+     0.73
     ],
     [
      0.68,
      0.48,
      0.26,
-     0.56,
+     0.54,
      1.0,
      0.84,
-     0.71
+     0.7
     ],
     [
      0.55,
@@ -44879,8 +44971,8 @@
      0.76,
      0.6,
      0.47,
-     0.74,
-     0.71,
+     0.73,
+     0.7,
      0.75,
      1.0
     ]
@@ -44898,11 +44990,11 @@
     "WPU101706",
     "CES1000000003"
    ],
-   "pressure_3m": 2.9554707879295594,
-   "pressure_12m": 3.4805566441290514,
-   "pressure_f6": 0.5366715954985724,
-   "alerts": 1,
-   "watches": 2,
+   "pressure_3m": 4.491159591951477,
+   "pressure_12m": 3.6125902973241253,
+   "pressure_f6": 0.5352041808293961,
+   "alerts": 0,
+   "watches": 4,
    "opportunities": 0,
    "top_driver": "DCOILWTICO",
    "leadlag": [
@@ -44918,9 +45010,9 @@
      "lead": "PCU213111213111",
      "follow": "CES1000000003",
      "lag": 6,
-     "r": 0.28589939933413355,
-     "r0": -0.05098255494936224,
-     "n": 99
+     "r": 0.28558291053189155,
+     "r0": -0.05103120621859573,
+     "n": 100
     },
     {
      "lead": "WPU101706",
@@ -44942,30 +45034,30 @@
      "lead": "CES1000000003",
      "follow": "MHHNGSP",
      "lag": 3,
-     "r": -0.26009169711991365,
-     "r0": -0.08301683154862108,
-     "n": 102
+     "r": -0.25959114643729075,
+     "r0": -0.08272076548540828,
+     "n": 103
     },
     {
      "lead": "PCU213112213112",
      "follow": "CES1000000003",
      "lag": 2,
-     "r": 0.23047440767823701,
-     "r0": 0.004968154101114101,
-     "n": 103
+     "r": 0.23128936513436288,
+     "r0": 0.005193500659486328,
+     "n": 104
     }
    ],
    "corr": [
     [
      1.0,
-     0.46,
+     0.45,
      0.29,
      0.26,
      0.65,
-     -0.28
+     -0.27
     ],
     [
-     0.46,
+     0.45,
      1.0,
      0.25,
      0.27,
@@ -44997,7 +45089,7 @@
      -0.41
     ],
     [
-     -0.28,
+     -0.27,
      -0.59,
      0.21,
      0.27,
@@ -45020,7 +45112,7 @@
     "PCU518210518210",
     "CES2000000003"
    ],
-   "pressure_3m": 0.647202621903975,
+   "pressure_3m": 0.5808289530966348,
    "pressure_12m": 3.816081945269856,
    "pressure_f6": -1.6653345369377348e-14,
    "alerts": 2,
@@ -45040,8 +45132,8 @@
      "lead": "CES2000000003",
      "follow": "PCU333415333415",
      "lag": 1,
-     "r": 0.3491696029447298,
-     "r0": 0.047104208588174566,
+     "r": 0.3496430170122877,
+     "r0": 0.053276695161551216,
      "n": 104
     },
     {
@@ -45053,20 +45145,20 @@
      "n": 102
     },
     {
-     "lead": "PCU335311335311",
-     "follow": "CES2000000003",
-     "lag": 3,
-     "r": 0.31313805313319676,
-     "r0": 0.16501400157888124,
-     "n": 102
-    },
-    {
      "lead": "WPU1026",
      "follow": "PCU335311335311",
      "lag": 6,
      "r": 0.3092458048516351,
      "r0": 0.28034697376630324,
      "n": 99
+    },
+    {
+     "lead": "PCU335311335311",
+     "follow": "CES2000000003",
+     "lag": 3,
+     "r": 0.30804726798019666,
+     "r0": 0.16605048233925093,
+     "n": 103
     },
     {
      "lead": "PCU335311335311",
@@ -45086,7 +45178,7 @@
      0.76,
      0.33,
      -0.08,
-     0.73
+     0.74
     ],
     [
      0.72,
@@ -45096,7 +45188,7 @@
      0.76,
      0.53,
      -0.17,
-     0.78
+     0.77
     ],
     [
      0.63,
@@ -45149,8 +45241,8 @@
      -0.21
     ],
     [
-     0.73,
-     0.78,
+     0.74,
+     0.77,
      0.77,
      0.58,
      0.64,

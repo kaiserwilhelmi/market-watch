@@ -6,7 +6,7 @@
    "ok": true
   },
   "spot": {
-   "checked": "2026-11-30T22:26:29Z",
+   "checked": "2026-12-04T16:23:27Z",
    "failed": [],
    "ok": true
   },
@@ -16,12 +16,12 @@
    "ok": true
   },
   "usa": {
-   "checked": "2026-11-30T22:26:29Z",
+   "checked": "2026-12-04T16:23:27Z",
    "failed": [],
    "ok": true
   }
  },
- "run": "2026-11-30T22:26:29Z",
+ "run": "2026-12-04T16:23:27Z",
  "schema": 1,
  "series": {
   "APU0000708111": {
@@ -52,120 +52,120 @@
   },
   "CES1000000003": {
    "code": "CES1000000003",
-   "first_seen": null,
-   "next_by": "2026-12-16T04:59:00Z",
-   "next_from": "2026-12-02T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-04T16:23:27Z",
+   "next_by": "2027-01-16T04:59:00Z",
+   "next_from": "2027-01-02T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
    "state": "current",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "42.35"
+   "tracked_since": null,
+   "value": "42.52"
   },
   "CES2000000003": {
    "code": "CES2000000003",
-   "first_seen": null,
-   "next_by": "2026-12-16T04:59:00Z",
-   "next_from": "2026-12-02T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-04T16:23:27Z",
+   "next_by": "2027-01-16T04:59:00Z",
+   "next_from": "2027-01-02T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
    "state": "current",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "42.03"
+   "tracked_since": null,
+   "value": "42.11"
   },
   "CES3000000003": {
    "code": "CES3000000003",
-   "first_seen": null,
-   "next_by": "2026-12-16T04:59:00Z",
-   "next_from": "2026-12-02T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-04T16:23:27Z",
+   "next_by": "2027-01-16T04:59:00Z",
+   "next_from": "2027-01-02T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
    "state": "current",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "37.24"
+   "tracked_since": null,
+   "value": "37.33"
   },
   "CES3000000008": {
    "code": "CES3000000008",
-   "first_seen": null,
-   "next_by": "2026-12-16T04:59:00Z",
-   "next_from": "2026-12-02T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-04T16:23:27Z",
+   "next_by": "2027-01-16T04:59:00Z",
+   "next_from": "2027-01-02T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
    "state": "current",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "30.43"
+   "tracked_since": null,
+   "value": "30.62"
   },
   "CES4200000003": {
    "code": "CES4200000003",
-   "first_seen": null,
-   "next_by": "2026-12-16T04:59:00Z",
-   "next_from": "2026-12-02T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-04T16:23:27Z",
+   "next_by": "2027-01-16T04:59:00Z",
+   "next_from": "2027-01-02T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
    "state": "current",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "26.55"
+   "tracked_since": null,
+   "value": "26.53"
   },
   "CES4300000003": {
    "code": "CES4300000003",
-   "first_seen": null,
-   "next_by": "2026-12-16T04:59:00Z",
-   "next_from": "2026-12-02T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-04T16:23:27Z",
+   "next_by": "2027-01-16T04:59:00Z",
+   "next_from": "2027-01-02T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
    "state": "current",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "32.74"
+   "tracked_since": null,
+   "value": "32.77"
   },
   "CES4422000003": {
    "code": "CES4422000003",
-   "first_seen": null,
-   "next_by": "2026-12-16T04:59:00Z",
-   "next_from": "2026-12-02T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-04T16:23:27Z",
+   "next_by": "2027-01-16T04:59:00Z",
+   "next_from": "2027-01-02T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
    "state": "current",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "56.33"
+   "tracked_since": null,
+   "value": "57.06"
   },
   "CES6500000003": {
    "code": "CES6500000003",
-   "first_seen": null,
-   "next_by": "2026-12-16T04:59:00Z",
-   "next_from": "2026-12-02T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-04T16:23:27Z",
+   "next_by": "2027-01-16T04:59:00Z",
+   "next_from": "2027-01-02T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
    "state": "current",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "36.67"
+   "tracked_since": null,
+   "value": "36.94"
   },
   "CES7000000003": {
    "code": "CES7000000003",
-   "first_seen": null,
-   "next_by": "2026-12-16T04:59:00Z",
-   "next_from": "2026-12-02T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-04T16:23:27Z",
+   "next_by": "2027-01-16T04:59:00Z",
+   "next_from": "2027-01-02T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
    "state": "current",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "23.9"
+   "tracked_since": null,
+   "value": "23.96"
   },
   "CUSR0000SEFV": {
    "code": "CUSR0000SEFV",
@@ -182,16 +182,16 @@
   },
   "DCOILWTICO": {
    "code": "RWTC",
-   "first_seen": null,
-   "next_by": "2026-12-14T04:59:00Z",
-   "next_from": "2026-12-01T15:00:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-04T16:23:27Z",
+   "next_by": "2027-01-14T04:59:00Z",
+   "next_from": "2027-01-01T15:00:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": false,
    "src": "EIA",
    "state": "current",
-   "tracked_since": "2026-11-25T10:17:26Z",
-   "value": "102.07"
+   "tracked_since": null,
+   "value": "89.38"
   },
   "DEXCAUS": {
    "code": "H10 CAD",
@@ -202,7 +202,7 @@
    "period": "2026-10",
    "preliminary": false,
    "src": "FRB",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:18:42Z",
    "value": "1.4135"
   },
@@ -215,7 +215,7 @@
    "period": "2026-10",
    "preliminary": false,
    "src": "FRB",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:18:42Z",
    "value": "6.6844"
   },
@@ -228,7 +228,7 @@
    "period": "2026-10",
    "preliminary": false,
    "src": "FRB",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:18:42Z",
    "value": "157.9748"
   },
@@ -241,7 +241,7 @@
    "period": "2026-10",
    "preliminary": false,
    "src": "FRB",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:18:42Z",
    "value": "1337.3605"
   },
@@ -254,7 +254,7 @@
    "period": "2026-10",
    "preliminary": false,
    "src": "FRB",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:18:42Z",
    "value": "18.4464"
   },
@@ -267,7 +267,7 @@
    "period": "2026-10",
    "preliminary": false,
    "src": "FRB",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:18:42Z",
    "value": "32.2695"
   },
@@ -280,48 +280,48 @@
    "period": "2026-10",
    "preliminary": false,
    "src": "FRB",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:18:42Z",
    "value": "1.1198"
   },
   "DJFUELUSGULF": {
    "code": "EER_EPJK_PF4_RGC_DPG",
-   "first_seen": null,
-   "next_by": "2026-12-14T04:59:00Z",
-   "next_from": "2026-12-01T15:00:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-04T16:23:27Z",
+   "next_by": "2027-01-14T04:59:00Z",
+   "next_from": "2027-01-01T15:00:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": false,
    "src": "EIA",
    "state": "current",
-   "tracked_since": "2026-11-25T10:17:26Z",
-   "value": "4.483"
+   "tracked_since": null,
+   "value": "3.799"
   },
   "GASDESW": {
    "code": "EMD_EPD2D_PTE_NUS_DPG",
-   "first_seen": null,
-   "next_by": "2026-12-14T04:59:00Z",
-   "next_from": "2026-12-01T15:00:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-04T16:23:27Z",
+   "next_by": "2027-01-14T04:59:00Z",
+   "next_from": "2027-01-01T15:00:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": false,
    "src": "EIA",
    "state": "current",
-   "tracked_since": "2026-11-25T10:17:26Z",
-   "value": "6.252"
+   "tracked_since": null,
+   "value": "5.905"
   },
   "MHHNGSP": {
    "code": "RNGWHHD",
-   "first_seen": null,
-   "next_by": "2026-12-14T04:59:00Z",
-   "next_from": "2026-12-01T15:00:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-04T16:23:27Z",
+   "next_by": "2027-01-14T04:59:00Z",
+   "next_from": "2027-01-01T15:00:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": false,
    "src": "EIA",
    "state": "current",
-   "tracked_since": "2026-11-25T10:17:26Z",
-   "value": "2.99"
+   "tracked_since": null,
+   "value": "3.03"
   },
   "PCU213111213111": {
    "code": "PCU213111213111",
@@ -702,133 +702,133 @@
   },
   "WBALUMINUM": {
    "code": "Aluminum",
-   "first_seen": null,
-   "next_by": "2026-12-14T04:59:00Z",
-   "next_from": "2026-12-01T16:00:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-04T16:23:27Z",
+   "next_by": "2027-01-14T04:59:00Z",
+   "next_from": "2027-01-01T16:00:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": false,
    "src": "WB",
    "state": "current",
-   "tracked_since": "2026-11-25T10:17:26Z",
-   "value": "3061"
+   "tracked_since": null,
+   "value": "3093"
   },
   "WBBEEF": {
    "code": "Beef",
-   "first_seen": null,
-   "next_by": "2026-12-14T04:59:00Z",
-   "next_from": "2026-12-01T16:00:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-04T16:23:27Z",
+   "next_by": "2027-01-14T04:59:00Z",
+   "next_from": "2027-01-01T16:00:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": false,
    "src": "WB",
    "state": "current",
-   "tracked_since": "2026-11-25T10:17:26Z",
-   "value": "6.83"
+   "tracked_since": null,
+   "value": "7.02"
   },
   "WBCOFFEE": {
    "code": "Coffee, Arabica",
-   "first_seen": null,
-   "next_by": "2026-12-14T04:59:00Z",
-   "next_from": "2026-12-01T16:00:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-04T16:23:27Z",
+   "next_by": "2027-01-14T04:59:00Z",
+   "next_from": "2027-01-01T16:00:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": false,
    "src": "WB",
    "state": "current",
-   "tracked_since": "2026-11-25T10:17:26Z",
-   "value": "7.4"
+   "tracked_since": null,
+   "value": "7.05"
   },
   "WBCOPPER": {
    "code": "Copper",
-   "first_seen": null,
-   "next_by": "2026-12-14T04:59:00Z",
-   "next_from": "2026-12-01T16:00:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-04T16:23:27Z",
+   "next_by": "2027-01-14T04:59:00Z",
+   "next_from": "2027-01-01T16:00:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": false,
    "src": "WB",
    "state": "current",
-   "tracked_since": "2026-11-25T10:17:26Z",
-   "value": "14508"
+   "tracked_since": null,
+   "value": "13109"
   },
   "WBMAIZE": {
    "code": "Maize",
-   "first_seen": null,
-   "next_by": "2026-12-14T04:59:00Z",
-   "next_from": "2026-12-01T16:00:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-04T16:23:27Z",
+   "next_by": "2027-01-14T04:59:00Z",
+   "next_from": "2027-01-01T16:00:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": false,
    "src": "WB",
    "state": "current",
-   "tracked_since": "2026-11-25T10:17:26Z",
-   "value": "226.5"
+   "tracked_since": null,
+   "value": "211.8"
   },
   "WBNICKEL": {
    "code": "Nickel",
-   "first_seen": null,
-   "next_by": "2026-12-14T04:59:00Z",
-   "next_from": "2026-12-01T16:00:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-04T16:23:27Z",
+   "next_by": "2027-01-14T04:59:00Z",
+   "next_from": "2027-01-01T16:00:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": false,
    "src": "WB",
    "state": "current",
-   "tracked_since": "2026-11-25T10:17:26Z",
-   "value": "15436"
+   "tracked_since": null,
+   "value": "15646"
   },
   "WBSOYBEANS": {
    "code": "Soybeans",
-   "first_seen": null,
-   "next_by": "2026-12-14T04:59:00Z",
-   "next_from": "2026-12-01T16:00:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-04T16:23:27Z",
+   "next_by": "2027-01-14T04:59:00Z",
+   "next_from": "2027-01-01T16:00:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": false,
    "src": "WB",
    "state": "current",
-   "tracked_since": "2026-11-25T10:17:26Z",
-   "value": "515"
+   "tracked_since": null,
+   "value": "508"
   },
   "WBSOYOIL": {
    "code": "Soybean oil",
-   "first_seen": null,
-   "next_by": "2026-12-14T04:59:00Z",
-   "next_from": "2026-12-01T16:00:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-04T16:23:27Z",
+   "next_by": "2027-01-14T04:59:00Z",
+   "next_from": "2027-01-01T16:00:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": false,
    "src": "WB",
    "state": "current",
-   "tracked_since": "2026-11-25T10:17:26Z",
-   "value": "1546"
+   "tracked_since": null,
+   "value": "1420"
   },
   "WBSUGAR": {
    "code": "Sugar, world",
-   "first_seen": null,
-   "next_by": "2026-12-14T04:59:00Z",
-   "next_from": "2026-12-01T16:00:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-04T16:23:27Z",
+   "next_by": "2027-01-14T04:59:00Z",
+   "next_from": "2027-01-01T16:00:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": false,
    "src": "WB",
    "state": "current",
-   "tracked_since": "2026-11-25T10:17:26Z",
-   "value": "0.43"
+   "tracked_since": null,
+   "value": "0.39"
   },
   "WBWHEAT": {
    "code": "Wheat, US HRW",
-   "first_seen": null,
-   "next_by": "2026-12-14T04:59:00Z",
-   "next_from": "2026-12-01T16:00:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-04T16:23:27Z",
+   "next_by": "2027-01-14T04:59:00Z",
+   "next_from": "2027-01-01T16:00:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": false,
    "src": "WB",
    "state": "current",
-   "tracked_since": "2026-11-25T10:17:26Z",
-   "value": "317"
+   "tracked_since": null,
+   "value": "281"
   },
   "WPU02": {
    "code": "WPU02",
@@ -1068,51 +1068,51 @@
  "sources": {
   "BLS": {
    "api": "BLS Public Data API v2",
-   "checked": "2026-11-29T18:15:53Z",
+   "checked": "2026-12-04T16:23:27Z",
    "error": null,
    "fails": 0,
    "keyed": true,
-   "last_ok": "2026-11-29T18:15:53Z",
+   "last_ok": "2026-12-04T16:23:27Z",
    "missing": [],
    "name": "U.S. Bureau of Labor Statistics",
-   "next_check": "2026-12-02T13:30:00Z",
+   "next_check": "2026-12-08T13:30:00Z",
    "ok": true,
    "preliminary": {
     "CES1000000003": [
-     "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "CES2000000003": [
-     "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "CES3000000003": [
-     "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "CES3000000008": [
-     "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "CES4200000003": [
-     "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "CES4300000003": [
-     "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "CES4422000003": [
-     "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "CES6500000003": [
-     "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "CES7000000003": [
-     "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU213111213111": [
      "2026-07",
@@ -1418,14 +1418,14 @@
   },
   "EIA": {
    "api": "EIA Open Data API v2",
-   "checked": "2026-11-29T18:15:53Z",
+   "checked": "2026-12-04T16:23:27Z",
    "error": null,
    "fails": 0,
    "keyed": true,
-   "last_ok": "2026-11-29T18:15:53Z",
+   "last_ok": "2026-12-04T16:23:27Z",
    "missing": [],
    "name": "U.S. Energy Information Administration",
-   "next_check": "2026-12-01T15:00:00Z",
+   "next_check": "2027-01-01T15:00:00Z",
    "ok": true,
    "rights": "Public domain (U.S. government work)",
    "series": 4,
@@ -1440,7 +1440,7 @@
    "last_ok": "2026-11-29T18:15:53Z",
    "missing": [],
    "name": "Board of Governors of the Federal Reserve System",
-   "next_check": "2026-12-01T21:30:00Z",
+   "next_check": "2026-12-04T21:35:00Z",
    "ok": false,
    "rights": "Public domain (U.S. government work)",
    "series": 7,
@@ -1448,19 +1448,19 @@
   },
   "WB": {
    "api": "Commodity Price Data (The Pink Sheet), monthly workbook",
-   "checked": "2026-11-29T18:15:53Z",
+   "checked": "2026-12-04T16:23:27Z",
    "error": null,
    "fails": 0,
    "keyed": false,
-   "last_ok": "2026-11-29T18:15:53Z",
+   "last_ok": "2026-12-04T16:23:27Z",
    "missing": [],
    "name": "World Bank",
-   "next_check": "2026-12-01T16:00:00Z",
+   "next_check": "2027-01-01T16:00:00Z",
    "ok": true,
    "rights": "Creative Commons Attribution 4.0 (CC BY 4.0)",
    "series": 10,
    "url": "https://www.worldbank.org/en/research/commodity-markets"
   }
  },
- "version": "1737ed617c9b"
+ "version": "e704745f638e"
 }
