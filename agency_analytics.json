@@ -4318,22 +4318,18 @@
    "source": "https://mymarketnews.ams.usda.gov/viewReport/2453",
    "publisher": "USDA Agricultural Marketing Service, Livestock Mandatory Reporting",
    "publisher_url": "https://mpr.datamart.ams.usda.gov/",
-   "latest": 365.39,
-   "latest_date": "2026-12-03",
+   "latest": 363.59,
+   "latest_date": "2026-12-04",
    "move_threshold": 10.0,
    "large_move": false,
-   "chg_short": 1.0592985949773093,
-   "short_from": "2026-11-05",
-   "chg_year": 0.7361049845610923,
-   "year_from": "2025-12-04",
+   "chg_short": 0.7760747249092148,
+   "short_from": "2026-11-06",
+   "chg_year": 0.6616832779623438,
+   "year_from": "2025-12-05",
    "prev_month": "2026-11",
    "prev_month_avg": 358.95750000000004,
-   "vs_prev_month": 1.7919948740449554,
+   "vs_prev_month": 1.2905427522756696,
    "series": [
-    [
-     "2026-06-05",
-     392.7
-    ],
     [
      "2026-06-08",
      392.2
@@ -4837,6 +4833,10 @@
     [
      "2026-12-03",
      365.39
+    ],
+    [
+     "2026-12-04",
+     363.59
     ]
    ]
   },
@@ -4849,22 +4849,18 @@
    "source": "https://mymarketnews.ams.usda.gov/viewReport/2453",
    "publisher": "USDA Agricultural Marketing Service, Livestock Mandatory Reporting",
    "publisher_url": "https://mpr.datamart.ams.usda.gov/",
-   "latest": 351.99,
-   "latest_date": "2026-12-03",
+   "latest": 348.69,
+   "latest_date": "2026-12-04",
    "move_threshold": 10.0,
    "large_move": false,
-   "chg_short": -0.09366485013623249,
-   "short_from": "2026-11-05",
-   "chg_year": 0.4767070107330573,
-   "year_from": "2025-12-04",
+   "chg_short": -1.3774182599841645,
+   "short_from": "2026-11-06",
+   "chg_year": 0.37421917729354437,
+   "year_from": "2025-12-05",
    "prev_month": "2026-11",
    "prev_month_avg": 349.59250000000003,
-   "vs_prev_month": 0.68579846535608,
+   "vs_prev_month": -0.25815771219349637,
    "series": [
-    [
-     "2026-06-05",
-     382.69
-    ],
     [
      "2026-06-08",
      378.09
@@ -5368,6 +5364,10 @@
     [
      "2026-12-03",
      351.99
+    ],
+    [
+     "2026-12-04",
+     348.69
     ]
    ]
   },
@@ -5899,22 +5899,18 @@
    "source": "https://mymarketnews.ams.usda.gov/viewReport/3646",
    "publisher": "USDA Agricultural Marketing Service, My Market News",
    "publisher_url": "https://mymarketnews.ams.usda.gov/",
-   "latest": 115.91,
-   "latest_date": "2026-11-27",
-   "move_threshold": 16.043857998130694,
+   "latest": 114.76,
+   "latest_date": "2026-12-04",
+   "move_threshold": 14.032626245754676,
    "large_move": false,
-   "chg_short": 3.676207513416818,
-   "short_from": "2026-10-30",
-   "chg_year": 1.1784217877094827,
-   "year_from": "2025-11-28",
-   "prev_month": "2026-10",
-   "prev_month_avg": 115.78599999999999,
-   "vs_prev_month": 0.1070941219145638,
+   "chg_short": 4.005800253761094,
+   "short_from": "2026-11-06",
+   "chg_year": -1.4258718433258877,
+   "year_from": "2025-12-05",
+   "prev_month": "2026-11",
+   "prev_month_avg": 113.79999999999998,
+   "vs_prev_month": 0.8435852372583597,
    "series": [
-    [
-     "2026-06-05",
-     137.35
-    ],
     [
      "2026-06-12",
      135.59
@@ -6014,6 +6010,10 @@
     [
      "2026-11-27",
      115.91
+    ],
+    [
+     "2026-12-04",
+     114.76
     ]
    ]
   },
@@ -6026,22 +6026,18 @@
    "source": "https://mymarketnews.ams.usda.gov/viewReport/3646",
    "publisher": "USDA Agricultural Marketing Service, My Market News",
    "publisher_url": "https://mymarketnews.ams.usda.gov/",
-   "latest": 107.4,
-   "latest_date": "2026-11-27",
-   "move_threshold": 16.575553635802354,
+   "latest": 107.5,
+   "latest_date": "2026-12-04",
+   "move_threshold": 16.134453781512615,
    "large_move": false,
-   "chg_short": 0.2801120448179484,
-   "short_from": "2026-10-30",
-   "chg_year": 8.495807657339128,
-   "year_from": "2025-11-28",
-   "prev_month": "2026-10",
-   "prev_month_avg": 109.226,
-   "vs_prev_month": -1.6717631333199034,
+   "chg_short": 0.4954660185098714,
+   "short_from": "2026-11-06",
+   "chg_year": 9.98567628401883,
+   "year_from": "2025-12-05",
+   "prev_month": "2026-11",
+   "prev_month_avg": 107.07499999999999,
+   "vs_prev_month": 0.39691804809713904,
    "series": [
-    [
-     "2026-06-05",
-     82.89
-    ],
     [
      "2026-06-12",
      85.0
@@ -6141,59 +6137,63 @@
     [
      "2026-11-27",
      107.4
+    ],
+    [
+     "2026-12-04",
+     107.5
     ]
    ]
   }
  },
  "fx": {
   "DEXMXUS": {
-   "latest": 19.038,
-   "latest_date": "2026-11-20",
+   "latest": 19.155,
+   "latest_date": "2026-11-23",
    "prev_month": "2026-10",
    "prev_month_avg": 18.446357142857142,
-   "vs_prev_month": 3.2073696316345934
+   "vs_prev_month": 3.84164120674233
   },
   "DEXJPUS": {
-   "latest": 158.76,
-   "latest_date": "2026-11-20",
+   "latest": 159.28,
+   "latest_date": "2026-11-23",
    "prev_month": "2026-10",
    "prev_month_avg": 157.9747619047619,
-   "vs_prev_month": 0.497065534880492
+   "vs_prev_month": 0.8262320382701471
   },
   "DEXUSEU": {
-   "latest": 1.0981,
-   "latest_date": "2026-11-20",
+   "latest": 1.0894,
+   "latest_date": "2026-11-23",
    "prev_month": "2026-10",
    "prev_month_avg": 1.1197666666666666,
-   "vs_prev_month": -1.9349269192986518
+   "vs_prev_month": -2.7118744976632025
   },
   "DEXTAUS": {
-   "latest": 32.97,
-   "latest_date": "2026-11-20",
+   "latest": 32.87,
+   "latest_date": "2026-11-23",
    "prev_month": "2026-10",
    "prev_month_avg": 32.269523809523804,
-   "vs_prev_month": 2.1707050733406286
+   "vs_prev_month": 1.8608151580438603
   },
   "DEXKOUS": {
-   "latest": 1342.41,
-   "latest_date": "2026-11-20",
+   "latest": 1343.12,
+   "latest_date": "2026-11-23",
    "prev_month": "2026-10",
    "prev_month_avg": 1337.3604761904762,
-   "vs_prev_month": 0.37757387775565476
+   "vs_prev_month": 0.43066352805116725
   },
   "DEXCHUS": {
-   "latest": 6.677,
-   "latest_date": "2026-11-20",
+   "latest": 6.6643,
+   "latest_date": "2026-11-23",
    "prev_month": "2026-10",
    "prev_month_avg": 6.684371428571428,
-   "vs_prev_month": -0.11027856022363114
+   "vs_prev_month": -0.3002739866554305
   },
   "DEXCAUS": {
-   "latest": 1.4323,
-   "latest_date": "2026-11-20",
+   "latest": 1.4367,
+   "latest_date": "2026-11-23",
    "prev_month": "2026-10",
    "prev_month_avg": 1.4134666666666669,
-   "vs_prev_month": 1.332421469672651
+   "vs_prev_month": 1.6437128572776016
   }
  },
  "census": {
