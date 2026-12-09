@@ -6,22 +6,22 @@
    "ok": true
   },
   "spot": {
-   "checked": "2026-12-08T22:11:08Z",
+   "checked": "2026-12-09T21:57:49Z",
    "failed": [],
    "ok": true
   },
   "steo": {
-   "checked": "2026-12-08T22:11:08Z",
+   "checked": "2026-12-09T21:57:49Z",
    "failed": [],
    "ok": true
   },
   "usa": {
-   "checked": "2026-12-08T22:11:08Z",
+   "checked": "2026-12-09T21:57:49Z",
    "failed": [],
    "ok": true
   }
  },
- "run": "2026-12-08T22:11:08Z",
+ "run": "2026-12-09T21:57:49Z",
  "schema": 1,
  "series": {
   "APU0000708111": {
@@ -39,16 +39,16 @@
   },
   "BTSTSIFREIGHT": {
    "code": "TSI freight",
-   "first_seen": null,
-   "next_by": "2027-01-05T04:59:00Z",
-   "next_from": "2026-12-05T16:00:00Z",
-   "next_period": "2026-10",
-   "period": "2026-09",
+   "first_seen": "2026-12-09T21:57:49Z",
+   "next_by": "2027-02-04T04:59:00Z",
+   "next_from": "2027-01-04T16:00:00Z",
+   "next_period": "2026-11",
+   "period": "2026-10",
    "preliminary": false,
    "src": "BTS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:17:26Z",
-   "value": "135.8"
+   "state": "current",
+   "tracked_since": null,
+   "value": "136.4"
   },
   "CES1000000003": {
    "code": "CES1000000003",
@@ -332,7 +332,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "407.59"
   },
@@ -345,7 +345,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "227.575"
   },
@@ -358,7 +358,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "506.674"
   },
@@ -371,7 +371,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "185.112"
   },
@@ -384,7 +384,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "335.923"
   },
@@ -397,7 +397,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "186.664"
   },
@@ -410,7 +410,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "306.849"
   },
@@ -423,7 +423,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "353.235"
   },
@@ -436,7 +436,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "402.369"
   },
@@ -449,7 +449,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "243.8"
   },
@@ -462,7 +462,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "304.457"
   },
@@ -475,7 +475,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "326.064"
   },
@@ -488,7 +488,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "103.266"
   },
@@ -501,7 +501,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "28.852"
   },
@@ -514,7 +514,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "483.91"
   },
@@ -527,7 +527,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "141.61"
   },
@@ -540,7 +540,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "278.074"
   },
@@ -553,7 +553,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "216.725"
   },
@@ -566,7 +566,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "163.231"
   },
@@ -579,7 +579,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "270.567"
   },
@@ -592,7 +592,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "403.171"
   },
@@ -605,7 +605,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "182.539"
   },
@@ -618,7 +618,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "272.186"
   },
@@ -631,7 +631,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "572.968"
   },
@@ -644,7 +644,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "230.994"
   },
@@ -657,7 +657,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "325.613"
   },
@@ -670,7 +670,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "403.432"
   },
@@ -683,7 +683,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "168.507"
   },
@@ -696,7 +696,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "126.911"
   },
@@ -839,7 +839,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "277.635"
   },
@@ -852,7 +852,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "271.828"
   },
@@ -865,7 +865,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "282.248"
   },
@@ -878,7 +878,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "312.63"
   },
@@ -891,7 +891,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "345.026"
   },
@@ -904,7 +904,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "296.551"
   },
@@ -917,7 +917,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "411.514"
   },
@@ -930,7 +930,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "283.875"
   },
@@ -943,7 +943,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "240.724"
   },
@@ -956,7 +956,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "290.435"
   },
@@ -969,7 +969,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "275.584"
   },
@@ -982,7 +982,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "332.572"
   },
@@ -995,7 +995,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "399.645"
   },
@@ -1008,7 +1008,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "462.366"
   },
@@ -1021,7 +1021,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "401.529"
   },
@@ -1034,7 +1034,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "488.486"
   },
@@ -1047,7 +1047,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "382.669"
   },
@@ -1060,7 +1060,7 @@
    "period": "2026-10",
    "preliminary": true,
    "src": "BLS",
-   "state": "current",
+   "state": "due",
    "tracked_since": "2026-11-25T10:27:27Z",
    "value": "381.552"
   }
@@ -1068,14 +1068,14 @@
  "sources": {
   "BLS": {
    "api": "BLS Public Data API v2",
-   "checked": "2026-12-08T22:11:08Z",
+   "checked": "2026-12-09T21:57:49Z",
    "error": null,
    "fails": 0,
    "keyed": true,
-   "last_ok": "2026-12-08T22:11:08Z",
+   "last_ok": "2026-12-09T21:57:49Z",
    "missing": [],
    "name": "U.S. Bureau of Labor Statistics",
-   "next_check": "2026-12-08T23:00:00Z",
+   "next_check": "2026-12-09T22:00:00Z",
    "ok": true,
    "preliminary": {
     "CES1000000003": [
@@ -1403,14 +1403,14 @@
   },
   "BTS": {
    "api": "Transportation Services Index, data.bts.gov",
-   "checked": "2026-12-08T22:11:08Z",
+   "checked": "2026-12-09T21:57:49Z",
    "error": null,
    "fails": 0,
    "keyed": false,
-   "last_ok": "2026-12-08T22:11:08Z",
+   "last_ok": "2026-12-09T21:57:49Z",
    "missing": [],
    "name": "U.S. Bureau of Transportation Statistics",
-   "next_check": "2026-12-09T16:05:00Z",
+   "next_check": "2027-01-04T16:00:00Z",
    "ok": true,
    "rights": "Public domain (U.S. government work)",
    "series": 1,
@@ -1462,5 +1462,5 @@
    "url": "https://www.worldbank.org/en/research/commodity-markets"
   }
  },
- "version": "a1b4849d15cf"
+ "version": "fe852e8a837a"
 }
