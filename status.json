@@ -6,22 +6,22 @@
    "ok": true
   },
   "spot": {
-   "checked": "2026-12-11T03:42:07Z",
+   "checked": "2026-12-11T20:13:49Z",
    "failed": [],
    "ok": true
   },
   "steo": {
-   "checked": "2026-12-11T03:42:07Z",
+   "checked": "2026-12-11T20:13:49Z",
    "failed": [],
    "ok": true
   },
   "usa": {
-   "checked": "2026-12-11T03:42:07Z",
+   "checked": "2026-12-11T20:13:49Z",
    "failed": [],
    "ok": true
   }
  },
- "run": "2026-12-11T03:42:07Z",
+ "run": "2026-12-11T20:13:49Z",
  "schema": 1,
  "series": {
   "APU0000708111": {
@@ -1068,14 +1068,14 @@
  "sources": {
   "BLS": {
    "api": "BLS Public Data API v2",
-   "checked": "2026-12-11T03:42:07Z",
+   "checked": "2026-12-11T20:13:49Z",
    "error": null,
    "fails": 0,
    "keyed": true,
-   "last_ok": "2026-12-11T03:42:07Z",
+   "last_ok": "2026-12-11T20:13:49Z",
    "missing": [],
    "name": "U.S. Bureau of Labor Statistics",
-   "next_check": "2026-12-11T13:35:00Z",
+   "next_check": "2026-12-11T21:00:00Z",
    "ok": true,
    "preliminary": {
     "CES1000000003": [
@@ -1462,5 +1462,5 @@
    "url": "https://www.worldbank.org/en/research/commodity-markets"
   }
  },
- "version": "e278dacf4269"
+ "version": "4750439f5d33"
 }

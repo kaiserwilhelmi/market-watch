@@ -5380,22 +5380,18 @@
    "source": "https://mymarketnews.ams.usda.gov/viewReport/2843",
    "publisher": "USDA Agricultural Marketing Service, My Market News",
    "publisher_url": "https://mymarketnews.ams.usda.gov/",
-   "latest": 104.0,
-   "latest_date": "2026-12-10",
+   "latest": 102.52,
+   "latest_date": "2026-12-11",
    "move_threshold": 85.33575469229908,
    "large_move": false,
-   "chg_short": 50.375939849624075,
-   "short_from": "2026-11-12",
-   "chg_year": -41.22633512291607,
-   "year_from": "2025-12-11",
+   "chg_short": 40.30381825646641,
+   "short_from": "2026-11-13",
+   "chg_year": -29.403663407244185,
+   "year_from": "2025-12-12",
    "prev_month": "2026-11",
    "prev_month_avg": 87.07789473684211,
-   "vs_prev_month": 19.433296262269707,
+   "vs_prev_month": 17.73366858469125,
    "series": [
-    [
-     "2026-06-12",
-     24.34
-    ],
     [
      "2026-06-15",
      25.55
@@ -5887,6 +5883,10 @@
     [
      "2026-12-10",
      104.0
+    ],
+    [
+     "2026-12-11",
+     102.52
     ]
    ]
   },
@@ -5899,22 +5899,18 @@
    "source": "https://mymarketnews.ams.usda.gov/viewReport/3646",
    "publisher": "USDA Agricultural Marketing Service, My Market News",
    "publisher_url": "https://mymarketnews.ams.usda.gov/",
-   "latest": 114.76,
-   "latest_date": "2026-12-04",
+   "latest": 118.94,
+   "latest_date": "2026-12-11",
    "move_threshold": 14.032626245754676,
    "large_move": false,
-   "chg_short": 4.005800253761094,
-   "short_from": "2026-11-06",
-   "chg_year": -1.4258718433258877,
-   "year_from": "2025-12-05",
+   "chg_short": 4.636227676607718,
+   "short_from": "2026-11-13",
+   "chg_year": 3.1748785565579363,
+   "year_from": "2025-12-12",
    "prev_month": "2026-11",
    "prev_month_avg": 113.79999999999998,
-   "vs_prev_month": 0.8435852372583597,
+   "vs_prev_month": 4.51669595782076,
    "series": [
-    [
-     "2026-06-12",
-     135.59
-    ],
     [
      "2026-06-19",
      134.55
@@ -6014,6 +6010,10 @@
     [
      "2026-12-04",
      114.76
+    ],
+    [
+     "2026-12-11",
+     118.94
     ]
    ]
   },
@@ -6026,22 +6026,18 @@
    "source": "https://mymarketnews.ams.usda.gov/viewReport/3646",
    "publisher": "USDA Agricultural Marketing Service, My Market News",
    "publisher_url": "https://mymarketnews.ams.usda.gov/",
-   "latest": 107.5,
-   "latest_date": "2026-12-04",
+   "latest": 107.76,
+   "latest_date": "2026-12-11",
    "move_threshold": 16.134453781512615,
    "large_move": false,
-   "chg_short": 0.4954660185098714,
-   "short_from": "2026-11-06",
-   "chg_year": 9.98567628401883,
-   "year_from": "2025-12-05",
+   "chg_short": 0.9650520003747776,
+   "short_from": "2026-11-13",
+   "chg_year": 10.071501532175686,
+   "year_from": "2025-12-12",
    "prev_month": "2026-11",
    "prev_month_avg": 107.07499999999999,
-   "vs_prev_month": 0.39691804809713904,
+   "vs_prev_month": 0.6397385010506795,
    "series": [
-    [
-     "2026-06-12",
-     85.0
-    ],
     [
      "2026-06-19",
      84.56
@@ -6141,6 +6137,10 @@
     [
      "2026-12-04",
      107.5
+    ],
+    [
+     "2026-12-11",
+     107.76
     ]
    ]
   }
