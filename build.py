@@ -134,7 +134,10 @@ OUT.mkdir(parents=True, exist_ok=True)
 (OUT / "index.html").write_text(render("Industry Market Watch", hub,
     f"Input-cost signals for {len(A['industries'])} industries from published price, wage, freight and currency data, checked against each publisher several times a day."))
 
+# the one-line description comes from series.py, so a wording change shows on the next build without waiting for new data
+BLURB = {slug: blurb for slug, _, blurb, _ in INDUSTRIES}
 for ind in A["industries"]:
+    ind = {**ind, "blurb": BLURB.get(ind["slug"], ind["blurb"])}
     x = G["industries"].get(ind["slug"], dict(spot=[], hs=[], naics=[]))
     extras = dict(spot=[G["spot"][k] for k in x["spot"]],
                   hs=[{**h, **G["census"].get(h["code"], {})} for h in x["hs"]],
