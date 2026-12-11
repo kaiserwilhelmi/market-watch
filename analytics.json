@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11 03:47 UTC",
+ "built": "2026-12-11 22:21 UTC",
  "series": {
   "PCU336413336413": {
    "id": "PCU336413336413",
@@ -43049,7 +43049,7 @@
   {
    "slug": "aerospace-defense",
    "name": "Aerospace & defense",
-   "blurb": "Long-cycle programs with specialty alloys, castings and engines. Escalation clauses usually index to PPI aircraft parts and metals.",
+   "blurb": "Programs run for years and use specialty alloys, castings and engines. Escalation clauses usually tie to the producer price indexes for aircraft parts and metals.",
    "series": [
     "PCU336413336413",
     "PCU336412336412",
@@ -43185,7 +43185,7 @@
   {
    "slug": "automotive",
    "name": "Automotive",
-   "blurb": "High-volume parts with steel, aluminum, rubber and chips, much of it sourced in Mexico and Japan.",
+   "blurb": "Parts are bought in high volume and use steel, aluminum, rubber and chips. Much of it comes from Mexico and Japan.",
    "series": [
     "PCU336390336390",
     "WPU1017",
@@ -43339,7 +43339,7 @@
   {
    "slug": "machinery-metal-fab",
    "name": "Machinery & metal fabrication",
-   "blurb": "Steel- and copper-heavy builds; European components priced in euros.",
+   "blurb": "Mostly steel and copper, plus some European components priced in euros.",
    "series": [
     "WPU114",
     "WPU1017",
@@ -43459,7 +43459,7 @@
   {
    "slug": "electronics-semis",
    "name": "Electronics & semiconductors",
-   "blurb": "Chips, copper and resin, with supply concentrated in Taiwan, Korea and China.",
+   "blurb": "The main costs are chips, copper and resin. Most of the supply comes from Taiwan, Korea and China.",
    "series": [
     "PCU334413334413",
     "WBCOPPER",
@@ -43595,7 +43595,7 @@
   {
    "slug": "chemicals-plastics",
    "name": "Chemicals & plastics",
-   "blurb": "Feedstock-driven: crude oil and natural gas flow through petrochemicals into resins within months.",
+   "blurb": "Crude oil and natural gas prices reach petrochemicals, and then resins, within a few months.",
    "series": [
     "DCOILWTICO",
     "MHHNGSP",
@@ -43731,7 +43731,7 @@
   {
    "slug": "construction",
    "name": "Construction",
-   "blurb": "Bid-to-build lag makes escalation risk real; lumber and steel swing hardest.",
+   "blurb": "Prices can rise between the bid and the build. Lumber and steel move the most.",
    "series": [
     "WPUSI012011",
     "WPU081",
@@ -43867,7 +43867,7 @@
   {
    "slug": "electric-utilities",
    "name": "Electric utilities",
-   "blurb": "Fuel costs pass through to rates; grid equipment (transformers, cable) has long lead times.",
+   "blurb": "Fuel costs pass through to customer rates. Grid equipment such as transformers and cable has long lead times.",
    "series": [
     "MHHNGSP",
     "WPU051",
@@ -43987,7 +43987,7 @@
   {
    "slug": "food-beverage-mfg",
    "name": "Food & beverage manufacturing",
-   "blurb": "Grains, sweeteners and oils drive ingredient cost; cans and glass drive packaging.",
+   "blurb": "Grains, sweeteners and oils set ingredient costs. Cans and glass set packaging costs.",
    "series": [
     "WBWHEAT",
     "WBMAIZE",
@@ -44141,7 +44141,7 @@
   {
    "slug": "restaurants",
    "name": "Restaurants & food service",
-   "blurb": "Protein, eggs and labor are the big three; distributor delivery fees follow diesel.",
+   "blurb": "Meat, eggs and wages are the largest costs here. Distributor delivery fees move with diesel.",
    "series": [
     "WPU02",
     "WPU0221",
@@ -44277,7 +44277,7 @@
   {
    "slug": "retail-ecommerce",
    "name": "Retail & e-commerce fulfillment",
-   "blurb": "Parcel, warehousing and corrugated are the controllable cost lines.",
+   "blurb": "Parcel shipping, warehousing and boxes are the costs a buyer here can negotiate.",
    "series": [
     "PCU492110492110",
     "PCU493110493110",
@@ -44389,7 +44389,7 @@
   {
    "slug": "packaging-cpg",
    "name": "Packaging & CPG",
-   "blurb": "Substrates (paper, resin, metal, glass) set packaging cost; aluminum drives cans.",
+   "blurb": "Paper, resin, metal and glass set packaging costs. Aluminum sets the cost of cans.",
    "series": [
     "PCU322211322211",
     "WPU0915",
@@ -44509,7 +44509,7 @@
   {
    "slug": "healthcare",
    "name": "Healthcare",
-   "blurb": "Drugs, devices and supplies under GPO contracts; many generics and supplies come from China.",
+   "blurb": "Drugs, devices and supplies are mostly bought through group purchasing contracts. Many generics and supplies come from China.",
    "series": [
     "WPU0638",
     "PCU339113339113",
@@ -44613,7 +44613,7 @@
   {
    "slug": "trucking-freight",
    "name": "Trucking & freight",
-   "blurb": "Diesel feeds fuel surcharges within weeks; freight volumes flag capacity shifts.",
+   "blurb": "Diesel prices reach fuel surcharges within weeks. Changes in freight volume show when capacity is tightening or loosening.",
    "series": [
     "GASDESW",
     "PCU484121484121",
@@ -44749,7 +44749,7 @@
   {
    "slug": "air-ocean",
    "name": "Airlines, air cargo & ocean",
-   "blurb": "Jet fuel and ocean rates dominate; China and euro lanes carry FX exposure.",
+   "blurb": "Jet fuel and ocean rates are the largest costs. Routes to China and Europe add exchange-rate risk.",
    "series": [
     "DJFUELUSGULF",
     "PCU481112481112",
@@ -44885,7 +44885,7 @@
   {
    "slug": "agriculture",
    "name": "Agriculture",
-   "blurb": "Input buyers face fertilizer, chemicals, machinery and fuel; crop prices set what growers can absorb.",
+   "blurb": "Farms buy fertilizer, chemicals, machinery and fuel. Crop prices decide how much of those costs growers can absorb.",
    "series": [
     "WPU0652",
     "PCU325320325320",
@@ -45021,7 +45021,7 @@
   {
    "slug": "oil-gas",
    "name": "Oil & gas",
-   "blurb": "Oilfield service and tubular pricing follows crude with a lag; rig activity drives the cycle.",
+   "blurb": "Prices for oilfield services and pipe follow crude oil with a lag. Drilling activity drives the cycle.",
    "series": [
     "DCOILWTICO",
     "MHHNGSP",
@@ -45141,7 +45141,7 @@
   {
    "slug": "data-centers",
    "name": "Data centers",
-   "blurb": "Power, servers, chips, transformers and cooling; electrical gear has the longest lead times.",
+   "blurb": "The main costs are power, servers, chips, transformers and cooling. Electrical gear has the longest lead times.",
    "series": [
     "WPU0543",
     "PCU334111334111",

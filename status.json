@@ -21,7 +21,7 @@
    "ok": true
   }
  },
- "run": "2026-12-11T20:13:49Z",
+ "run": "2026-12-11T22:17:04Z",
  "schema": 1,
  "series": {
   "APU0000708111": {
@@ -1068,14 +1068,14 @@
  "sources": {
   "BLS": {
    "api": "BLS Public Data API v2",
-   "checked": "2026-12-11T20:13:49Z",
+   "checked": "2026-12-11T22:17:04Z",
    "error": null,
    "fails": 0,
    "keyed": true,
-   "last_ok": "2026-12-11T20:13:49Z",
+   "last_ok": "2026-12-11T22:17:04Z",
    "missing": [],
    "name": "U.S. Bureau of Labor Statistics",
-   "next_check": "2026-12-11T21:00:00Z",
+   "next_check": "2026-12-11T23:00:00Z",
    "ok": true,
    "preliminary": {
     "CES1000000003": [
@@ -1433,9 +1433,9 @@
   },
   "FRB": {
    "api": "H.10 Data Download Program",
-   "checked": "2026-12-11T03:42:07Z",
-   "error": "H.10: not the expected CSV (73928 characters): <!DOCTYPE html> <html> <head> <meta charset=\"utf-8\" /> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" /> <meta",
-   "fails": 4,
+   "checked": "2026-12-11T22:17:04Z",
+   "error": "H.10: only 0 daily values for MXN",
+   "fails": 5,
    "keyed": false,
    "last_ok": "2026-12-04T23:30:42Z",
    "missing": [],
@@ -1462,5 +1462,5 @@
    "url": "https://www.worldbank.org/en/research/commodity-markets"
   }
  },
- "version": "4750439f5d33"
+ "version": "9b5e8091b4d4"
 }
