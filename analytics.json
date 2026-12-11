@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09 22:02 UTC",
+ "built": "2026-12-11 03:47 UTC",
  "series": {
   "PCU336413336413": {
    "id": "PCU336413336413",
@@ -18318,7 +18318,7 @@
     "window_start": "2004-01",
     "p3": 36.76470588235294,
     "p12": 57.414448669201526,
-    "level_pct": 14.181818181818182,
+    "level_pct": 14.545454545454545,
     "level_basis": "real",
     "outlook": null,
     "outlook_source": null,
@@ -18858,7 +18858,7 @@
     "window_start": "2004-01",
     "p3": 25.735294117647058,
     "p12": 60.07604562737643,
-    "level_pct": 66.54545454545455,
+    "level_pct": 66.9090909090909,
     "level_basis": "real",
     "outlook": null,
     "outlook_source": null,
@@ -20478,7 +20478,7 @@
     "window_start": "2004-01",
     "p3": 27.941176470588236,
     "p12": 55.51330798479087,
-    "level_pct": 22.545454545454547,
+    "level_pct": 22.90909090909091,
     "level_basis": "real",
     "outlook": null,
     "outlook_source": null,
@@ -23635,90 +23635,90 @@
    "publisher_url": "https://www.bls.gov/cpi/",
    "source": "https://data.bls.gov/timeseries/APU0000708111",
    "code": "APU0000708111",
-   "latest_month": "2026-10",
-   "latest": 2.32,
+   "latest_month": "2026-11",
+   "latest": 2.301,
    "change": {
-    "m1": 2.1126760563380254,
-    "m3": 5.984467793513004,
-    "m12": -26.90611216131066
+    "m1": -0.8189655172413657,
+    "m3": 1.2764084507042472,
+    "m12": -19.545454545454533
    },
    "cost_change": {
-    "m1": 2.1126760563380254,
-    "m3": 5.984467793513004,
-    "m12": -26.90611216131066
+    "m1": -0.8189655172413657,
+    "m3": 1.2764084507042472,
+    "m12": -19.545454545454533
    },
    "signal": "Stable",
    "low": 1.203,
    "high": 6.227,
-   "range_pct": 22.233280254777064,
+   "range_pct": 21.855095541401276,
    "forecast": [
     {
-     "month": "2026-11",
-     "mid": 2.32,
-     "lo": 2.058619417749016,
-     "hi": 2.721699189306285
-    },
-    {
      "month": "2026-12",
-     "mid": 2.32,
-     "lo": 1.8331601333392982,
-     "hi": 2.8793005996660117
+     "mid": 2.301,
+     "lo": 2.0431370558375637,
+     "hi": 2.698132366697849
     },
     {
      "month": "2027-01",
-     "mid": 2.32,
-     "lo": 1.7858417882265567,
-     "hi": 3.255247557624801
+     "mid": 2.301,
+     "lo": 1.8195061316163035,
+     "hi": 2.8551523740014404
     },
     {
      "month": "2027-02",
-     "mid": 2.32,
-     "lo": 1.6777508645535701,
-     "hi": 3.275649776065242
+     "mid": 2.301,
+     "lo": 1.7723509630171783,
+     "hi": 3.2271960250372533
     },
     {
      "month": "2027-03",
-     "mid": 2.32,
-     "lo": 1.5213971123608505,
-     "hi": 3.4001455844310553
+     "mid": 2.301,
+     "lo": 1.6729413627403775,
+     "hi": 3.2473715611860303
     },
     {
      "month": "2027-04",
-     "mid": 2.32,
-     "lo": 1.446127632651009,
-     "hi": 3.580318096653882
+     "mid": 2.301,
+     "lo": 1.5203643629766899,
+     "hi": 3.371728335966061
+    },
+    {
+     "month": "2027-05",
+     "mid": 2.301,
+     "lo": 1.4363923430296683,
+     "hi": 3.544768572257706
     }
    ],
    "forecast_6m_pct": 0.0,
    "forecast_6m_cost": 0.0,
    "backtest": {
     "ets": {
-     "h1": 8.251943125736991,
-     "h3": 21.35214248762915,
-     "h6": 40.02302336975135,
-     "avg": 24.3287359040566
+     "h1": 8.127361605393633,
+     "h3": 20.983501366226072,
+     "h6": 39.34026999636216,
+     "avg": 23.935964907530785
     },
     "naive": {
-     "h1": 8.325275861413813,
-     "h3": 20.774226765898227,
-     "h6": 35.36721372297562,
-     "avg": 22.600013317799732
+     "h1": 8.195973311119989,
+     "h3": 20.42576417363763,
+     "h6": 34.79010648677342,
+     "avg": 22.248372768623607
     },
-    "n_origins_h3": 55,
-    "n_origins_h6": 52,
+    "n_origins_h3": 56,
+    "n_origins_h6": 53,
     "coverage80": {
-     "h3": 71.42857142857143,
-     "n3": 42,
-     "h6": 72.22222222222221,
-     "n6": 36
+     "h3": 72.09302325581395,
+     "n3": 43,
+     "h6": 72.97297297297297,
+     "n6": 37
     },
     "chosen": "naive"
    },
    "context": {
     "window_start": "2004-01",
-    "p3": 66.05166051660517,
-    "p12": 12.595419847328243,
-    "level_pct": 37.591240875912405,
+    "p3": 52.20588235294118,
+    "p12": 17.490494296577946,
+    "level_pct": 36.36363636363637,
     "level_basis": "real",
     "outlook": null,
     "outlook_source": null,
@@ -23727,9 +23727,9 @@
     "stance": "stable",
     "action": "No unusual move. Review at the normal contract cycle.",
     "reasons": [
-     "3-month move +6.0% (cost terms) is at the 66th percentile of 3-month moves since 2004.",
-     "12-month move -26.9% is at the 12th percentile of 12-month moves.",
-     "Price level after inflation is at the 37th percentile of monthly levels since 2004.",
+     "3-month move +1.3% (cost terms) is at the 52nd percentile of 3-month moves since 2004.",
+     "12-month move -19.5% is at the 17th percentile of 12-month moves.",
+     "Price level after inflation is at the 36th percentile of monthly levels since 2004.",
      "No forecast beat \"no change\" in backtests, so no direction is assumed."
     ]
    },
@@ -24160,6 +24160,10 @@
     [
      "2026-10",
      2.32
+    ],
+    [
+     "2026-11",
+     2.301
     ]
    ]
   },
@@ -24266,7 +24270,7 @@
      "avg_next12": 79.0,
      "key": "WTI",
      "name": "WTI spot",
-     "release": "latest, retrieved 2026-12-09",
+     "release": "latest, retrieved 2026-12-11",
      "basis": "this month's estimate"
     },
     "signal": "Watch",
@@ -24276,7 +24280,7 @@
      "3-month move +6.5% (cost terms) is at the 58th percentile of 3-month moves since 2004.",
      "12-month move +48.8% is at the 85th percentile of 12-month moves.",
      "Price level after inflation is at the 48th percentile of monthly levels since 2004.",
-     "EIA (latest, retrieved 2026-12-09 outlook, WTI spot): next-12-month average -7% vs this month's estimate."
+     "EIA (latest, retrieved 2026-12-11 outlook, WTI spot): next-12-month average -7% vs this month's estimate."
     ]
    },
    "gaps": [],
@@ -24814,7 +24818,7 @@
      "avg_next12": 2.9078009166666665,
      "key": "HH",
      "name": "Henry Hub spot",
-     "release": "latest, retrieved 2026-12-09",
+     "release": "latest, retrieved 2026-12-11",
      "basis": "this month's estimate"
     },
     "signal": "Stable",
@@ -24824,7 +24828,7 @@
      "3-month move +9.0% (cost terms) is at the 66th percentile of 3-month moves since 2004.",
      "12-month move -20.1% is at the 30th percentile of 12-month moves.",
      "Price level after inflation is at the 16th percentile of monthly levels since 2004.",
-     "EIA (latest, retrieved 2026-12-09 outlook, Henry Hub spot): next-12-month average -7% vs this month's estimate."
+     "EIA (latest, retrieved 2026-12-11 outlook, Henry Hub spot): next-12-month average -7% vs this month's estimate."
     ]
    },
    "gaps": [],
@@ -25352,7 +25356,7 @@
     "window_start": "2004-01",
     "p3": 77.20588235294117,
     "p12": 95.81749049429658,
-    "level_pct": 91.27272727272727,
+    "level_pct": 91.63636363636364,
     "level_basis": "real",
     "outlook": -14.33058779306593,
     "outlook_source": "EIA",
@@ -25362,7 +25366,7 @@
      "avg_next12": 465.76891666666666,
      "key": "DIESEL",
      "name": "On-highway diesel, retail",
-     "release": "latest, retrieved 2026-12-09",
+     "release": "latest, retrieved 2026-12-11",
      "basis": "this month's estimate"
     },
     "signal": "Alert",
@@ -25372,7 +25376,7 @@
      "3-month move +8.1% (cost terms) is at the 77th percentile of 3-month moves since 2004.",
      "12-month move +54.5% is at the 95th percentile of 12-month moves.",
      "Price level after inflation is at the 91st percentile of monthly levels since 2004.",
-     "EIA (latest, retrieved 2026-12-09 outlook, On-highway diesel, retail): next-12-month average -14% vs this month's estimate."
+     "EIA (latest, retrieved 2026-12-11 outlook, On-highway diesel, retail): next-12-month average -14% vs this month's estimate."
     ]
    },
    "gaps": [],
@@ -25910,7 +25914,7 @@
      "avg_next12": 302.91968333333335,
      "key": "JET",
      "name": "Jet fuel",
-     "release": "latest, retrieved 2026-12-09",
+     "release": "latest, retrieved 2026-12-11",
      "basis": "this month's estimate"
     },
     "signal": "Alert",
@@ -25920,7 +25924,7 @@
      "3-month move +2.0% (cost terms) is at the 48th percentile of 3-month moves since 2004.",
      "12-month move +68.2% is at the 90th percentile of 12-month moves.",
      "Price level after inflation is at the 74th percentile of monthly levels since 2004.",
-     "EIA (latest, retrieved 2026-12-09 outlook, Jet fuel): next-12-month average -5% vs this month's estimate."
+     "EIA (latest, retrieved 2026-12-11 outlook, Jet fuel): next-12-month average -5% vs this month's estimate."
     ]
    },
    "gaps": [],
@@ -26994,7 +26998,7 @@
      "avg_next12": 9.15514125,
      "key": "ELEC_IND",
      "name": "Electricity, industrial",
-     "release": "latest, retrieved 2026-12-09",
+     "release": "latest, retrieved 2026-12-11",
      "basis": "this month's estimate"
     },
     "signal": "Opportunity",
@@ -27004,7 +27008,7 @@
      "3-month move -9.1% (cost terms) is at the 1st percentile of 3-month moves since 2004.",
      "12-month move -2.0% is at the 10th percentile of 12-month moves.",
      "Price level after inflation is at the 59th percentile of monthly levels since 2004.",
-     "EIA (latest, retrieved 2026-12-09 outlook, Electricity, industrial): next-12-month average +6% vs this month's estimate."
+     "EIA (latest, retrieved 2026-12-11 outlook, Electricity, industrial): next-12-month average +6% vs this month's estimate."
     ]
    },
    "gaps": [],
@@ -33877,102 +33881,102 @@
    "publisher_url": "https://www.bls.gov/cpi/",
    "source": "https://data.bls.gov/timeseries/CUSR0000SEFV",
    "code": "CUSR0000SEFV",
-   "latest_month": "2026-10",
-   "latest": 400.85,
+   "latest_month": "2026-11",
+   "latest": 402.163,
    "change": {
-    "m1": 0.5183270099277104,
-    "m3": 1.0056468418254472,
-    "m12": 3.7593848726401147
+    "m1": 0.3275539478607925,
+    "m3": 1.0795037550142217,
+    "m12": 3.8638746700688564
    },
    "cost_change": {
-    "m1": 0.5183270099277104,
-    "m3": 1.0056468418254472,
-    "m12": 3.7593848726401147
+    "m1": 0.3275539478607925,
+    "m3": 1.0795037550142217,
+    "m12": 3.8638746700688564
    },
    "signal": "Watch",
    "low": 272.772,
-   "high": 400.85,
+   "high": 402.163,
    "range_pct": 100.0,
    "forecast": [
     {
-     "month": "2026-11",
-     "mid": 402.2875025964628,
-     "lo": 401.35820251227244,
-     "hi": 403.2197320249315
-    },
-    {
      "month": "2026-12",
-     "mid": 403.715048843196,
-     "lo": 402.32017481733027,
-     "hi": 405.3908267603674
+     "mid": 403.53601084526065,
+     "lo": 402.6158588072707,
+     "hi": 404.4596594104919
     },
     {
      "month": "2027-01",
-     "mid": 405.1326548986868,
-     "lo": 403.27474335680523,
-     "hi": 407.36915187783933
+     "mid": 404.89877806963466,
+     "lo": 403.5118777216427,
+     "hi": 406.57286365383743
     },
     {
      "month": "2027-02",
-     "mid": 406.540338110714,
-     "lo": 404.4168565920241,
-     "hi": 409.0578770111359
+     "mid": 406.2513284925848,
+     "lo": 404.40080979242794,
+     "hi": 408.463761881331
     },
     {
      "month": "2027-03",
-     "mid": 407.9381169727707,
-     "lo": 404.9556960978715,
-     "hi": 411.77172217310726
+     "mid": 407.59369000994616,
+     "lo": 405.4741410016879,
+     "hi": 410.104396113564
     },
     {
      "month": "2027-04",
-     "mid": 409.3260110970022,
-     "lo": 405.7041358077898,
-     "hi": 414.18605729212084
+     "mid": 408.9258915668174,
+     "lo": 405.98310203794455,
+     "hi": 412.5851952262048
+    },
+    {
+     "month": "2027-05",
+     "mid": 410.247963128984,
+     "lo": 406.70899395825757,
+     "hi": 414.97033194371113
     }
    ],
-   "forecast_6m_pct": 2.1145094416869625,
-   "forecast_6m_cost": 2.1145094416869625,
+   "forecast_6m_pct": 2.0103697080497085,
+   "forecast_6m_cost": 2.0103697080497085,
    "backtest": {
     "ets": {
-     "h1": 0.12015031670667917,
-     "h3": 0.31582374247710315,
-     "h6": 0.6065572879416692,
-     "avg": 0.36218804321883696
+     "h1": 0.11861252232242278,
+     "h3": 0.31556574909575247,
+     "h6": 0.6009461973767549,
+     "avg": 0.36068911554167754
     },
     "naive": {
-     "h1": 0.3971138941810226,
-     "h3": 1.185732394544548,
-     "h6": 2.345826918939116,
-     "avg": 1.3774731612010955
+     "h1": 0.39589614660682626,
+     "h3": 1.1836295825989285,
+     "h6": 2.3364481632772773,
+     "avg": 1.3736557987246725
     },
-    "n_origins_h3": 55,
-    "n_origins_h6": 52,
+    "n_origins_h3": 56,
+    "n_origins_h6": 53,
     "coverage80": {
-     "h3": 95.23809523809523,
-     "n3": 42,
-     "h6": 97.22222222222221,
-     "n6": 36
+     "h3": 95.34883720930233,
+     "n3": 43,
+     "h6": 97.2972972972973,
+     "n6": 37
     },
     "chosen": "ets"
    },
    "context": {
     "window_start": "2004-01",
-    "p3": 77.85977859778598,
-    "p12": 69.08396946564885,
-    "level_pct": 94.8905109489051,
+    "p3": 80.88235294117648,
+    "p12": 73.00380228136882,
+    "level_pct": 98.9090909090909,
     "level_basis": "real",
-    "outlook": 2.1145094416869625,
+    "outlook": 2.0103697080497085,
     "outlook_source": "model",
     "steo": null,
     "signal": "Watch",
     "stance": "rise_high",
     "action": "The price is already high for this series and hard to forecast. Cover upcoming needs in stages, a share now and more later, instead of all at once. Prefer index-linked pricing with a cap over long fixed terms.",
     "reasons": [
-     "3-month move +1.0% (cost terms) is at the 77th percentile of 3-month moves since 2004.",
-     "12-month move +3.8% is at the 69th percentile of 12-month moves.",
-     "Price level after inflation is at the 94th percentile of monthly levels since 2004.",
-     "Backtested model expects +2.1% cost change over 6 months."
+     "3-month move +1.1% (cost terms) is at the 80th percentile of 3-month moves since 2004.",
+     "12-month move +3.9% is at the 73rd percentile of 12-month moves.",
+     "Price level after inflation is at the 98th percentile of monthly levels since 2004.",
+     "Backtested model expects +2.0% cost change over 6 months."
     ]
    },
    "gaps": [
@@ -34402,6 +34406,10 @@
     [
      "2026-10",
      400.85
+    ],
+    [
+     "2026-11",
+     402.163
     ]
    ]
   },
@@ -44187,17 +44195,17 @@
      "lead": "WPU02",
      "follow": "CUSR0000SEFV",
      "lag": 4,
-     "r": 0.34377704107806034,
+     "r": 0.34441006654945117,
      "r0": -0.03918288213847357,
-     "n": 101
+     "n": 102
     },
     {
      "lead": "CES7000000003",
      "follow": "CUSR0000SEFV",
      "lag": 5,
-     "r": 0.3425466008080636,
-     "r0": 0.0076581582896152025,
-     "n": 100
+     "r": 0.3427250673658445,
+     "r0": 0.008190867847835154,
+     "n": 101
     }
    ],
    "corr": [
@@ -44223,28 +44231,28 @@
      0.23,
      0.46,
      1.0,
-     -0.07,
-     -0.41,
+     -0.06,
+     -0.4,
      0.17,
      0.15
     ],
     [
      0.54,
      -0.12,
-     -0.07,
+     -0.06,
      1.0,
      0.47,
      0.35,
-     0.12
+     0.11
     ],
     [
      0.51,
      -0.13,
-     -0.41,
+     -0.4,
      0.47,
      1.0,
      0.56,
-     0.32
+     0.3
     ],
     [
      0.81,
@@ -44259,8 +44267,8 @@
      0.68,
      0.04,
      0.15,
-     0.12,
-     0.32,
+     0.11,
+     0.3,
      0.56,
      1.0
     ]
