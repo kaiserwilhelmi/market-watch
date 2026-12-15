@@ -6,22 +6,22 @@
    "ok": true
   },
   "spot": {
-   "checked": "2026-12-15T02:59:02Z",
+   "checked": "2026-12-15T22:56:04Z",
    "failed": [],
    "ok": true
   },
   "steo": {
-   "checked": "2026-12-15T02:59:02Z",
+   "checked": "2026-12-15T22:56:04Z",
    "failed": [],
    "ok": true
   },
   "usa": {
-   "checked": "2026-12-15T02:59:02Z",
+   "checked": "2026-12-15T22:56:04Z",
    "failed": [],
    "ok": true
   }
  },
- "run": "2026-12-15T02:59:02Z",
+ "run": "2026-12-15T22:56:04Z",
  "schema": 1,
  "series": {
   "APU0000708111": {
@@ -325,380 +325,380 @@
   },
   "PCU213111213111": {
    "code": "PCU213111213111",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "407.59"
+   "state": "current",
+   "tracked_since": null,
+   "value": "409.662"
   },
   "PCU213112213112": {
    "code": "PCU213112213112",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "227.575"
+   "state": "current",
+   "tracked_since": null,
+   "value": "227.344"
   },
   "PCU322211322211": {
    "code": "PCU322211322211",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "506.674"
+   "state": "current",
+   "tracked_since": null,
+   "value": "536.277"
   },
   "PCU325110325110": {
    "code": "PCU325110325110",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "185.112"
+   "state": "current",
+   "tracked_since": null,
+   "value": "196.777"
   },
   "PCU325211325211": {
    "code": "PCU325211325211",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "335.923"
+   "state": "current",
+   "tracked_since": null,
+   "value": "339.967"
   },
   "PCU325320325320": {
    "code": "PCU325320325320",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "186.664"
+   "state": "current",
+   "tracked_since": null,
+   "value": "186.542"
   },
   "PCU327213327213": {
    "code": "PCU327213327213",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "306.849"
+   "state": "current",
+   "tracked_since": null,
+   "value": "306.600"
   },
   "PCU327310327310": {
    "code": "PCU327310327310",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "353.235"
+   "state": "current",
+   "tracked_since": null,
+   "value": "353.105"
   },
   "PCU327320327320": {
    "code": "PCU327320327320",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "402.369"
+   "state": "current",
+   "tracked_since": null,
+   "value": "404.885"
   },
   "PCU332431332431": {
    "code": "PCU332431332431",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "243.8"
+   "state": "current",
+   "tracked_since": null,
+   "value": "245.132"
   },
   "PCU333111333111": {
    "code": "PCU333111333111",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "304.457"
+   "state": "current",
+   "tracked_since": null,
+   "value": "306.052"
   },
   "PCU333415333415": {
    "code": "PCU333415333415",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "326.064"
+   "state": "current",
+   "tracked_since": null,
+   "value": "329.713"
   },
   "PCU334111334111": {
    "code": "PCU334111334111",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "103.266"
+   "state": "current",
+   "tracked_since": null,
+   "value": "117.281"
   },
   "PCU334413334413": {
    "code": "PCU334413334413",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "28.852"
+   "state": "current",
+   "tracked_since": null,
+   "value": "29.868"
   },
   "PCU335311335311": {
    "code": "PCU335311335311",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "483.91"
+   "state": "current",
+   "tracked_since": null,
+   "value": "482.724"
   },
   "PCU336390336390": {
    "code": "PCU336390336390",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "141.61"
+   "state": "current",
+   "tracked_since": null,
+   "value": "144.658"
   },
   "PCU336412336412": {
    "code": "PCU336412336412",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "278.074"
+   "state": "current",
+   "tracked_since": null,
+   "value": "278.071"
   },
   "PCU336413336413": {
    "code": "PCU336413336413",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "216.725"
+   "state": "current",
+   "tracked_since": null,
+   "value": "216.752"
   },
   "PCU339112339112": {
    "code": "PCU339112339112",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "163.231"
+   "state": "current",
+   "tracked_since": null,
+   "value": "163.205"
   },
   "PCU339113339113": {
    "code": "PCU339113339113",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "270.567"
+   "state": "current",
+   "tracked_since": null,
+   "value": "270.004"
   },
   "PCU481111481111": {
    "code": "PCU481111481111",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "403.171"
+   "state": "current",
+   "tracked_since": null,
+   "value": "398.861"
   },
   "PCU481112481112": {
    "code": "PCU481112481112",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "182.539"
+   "state": "current",
+   "tracked_since": null,
+   "value": "192.390"
   },
   "PCU482111482111": {
    "code": "PCU482111482111",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "272.186"
+   "state": "current",
+   "tracked_since": null,
+   "value": "272.490"
   },
   "PCU483111483111": {
    "code": "PCU483111483111",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "572.968"
+   "state": "current",
+   "tracked_since": null,
+   "value": "587.672"
   },
   "PCU484121484121": {
    "code": "PCU484121484121",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "230.994"
+   "state": "current",
+   "tracked_since": null,
+   "value": "220.932"
   },
   "PCU484122484122": {
    "code": "PCU484122484122",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "325.613"
+   "state": "current",
+   "tracked_since": null,
+   "value": "327.184"
   },
   "PCU492110492110": {
    "code": "PCU492110492110",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "403.432"
+   "state": "current",
+   "tracked_since": null,
+   "value": "414.642"
   },
   "PCU493110493110": {
    "code": "PCU493110493110",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
+   "state": "current",
+   "tracked_since": null,
    "value": "168.507"
   },
   "PCU518210518210": {
    "code": "PCU518210518210",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "126.911"
+   "state": "current",
+   "tracked_since": null,
+   "value": "124.791"
   },
   "WBALUMINUM": {
    "code": "Aluminum",
@@ -832,250 +832,250 @@
   },
   "WPU02": {
    "code": "WPU02",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "277.635"
+   "state": "current",
+   "tracked_since": null,
+   "value": "276.781"
   },
   "WPU0221": {
    "code": "WPU0221",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "271.828"
+   "state": "current",
+   "tracked_since": null,
+   "value": "260.961"
   },
   "WPU051": {
    "code": "WPU051",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "282.248"
+   "state": "current",
+   "tracked_since": null,
+   "value": "286.547"
   },
   "WPU0543": {
    "code": "WPU0543",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "312.63"
+   "state": "current",
+   "tracked_since": null,
+   "value": "317.785"
   },
   "WPU061": {
    "code": "WPU061",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "345.026"
+   "state": "current",
+   "tracked_since": null,
+   "value": "346.322"
   },
   "WPU0638": {
    "code": "WPU0638",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "296.551"
+   "state": "current",
+   "tracked_since": null,
+   "value": "296.472"
   },
   "WPU0652": {
    "code": "WPU0652",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "411.514"
+   "state": "current",
+   "tracked_since": null,
+   "value": "417.276"
   },
   "WPU066": {
    "code": "WPU066",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "283.875"
+   "state": "current",
+   "tracked_since": null,
+   "value": "287.290"
   },
   "WPU071": {
    "code": "WPU071",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "240.724"
+   "state": "current",
+   "tracked_since": null,
+   "value": "241.205"
   },
   "WPU072": {
    "code": "WPU072",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "290.435"
+   "state": "current",
+   "tracked_since": null,
+   "value": "291.752"
   },
   "WPU081": {
    "code": "WPU081",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "275.584"
+   "state": "current",
+   "tracked_since": null,
+   "value": "268.038"
   },
   "WPU0915": {
    "code": "WPU0915",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "332.572"
+   "state": "current",
+   "tracked_since": null,
+   "value": "340.238"
   },
   "WPU1017": {
    "code": "WPU1017",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "399.645"
+   "state": "current",
+   "tracked_since": null,
+   "value": "404.979"
   },
   "WPU101706": {
    "code": "WPU101706",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "462.366"
+   "state": "current",
+   "tracked_since": null,
+   "value": "475.724"
   },
   "WPU1025": {
    "code": "WPU1025",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "401.529"
+   "state": "current",
+   "tracked_since": null,
+   "value": "393.899"
   },
   "WPU1026": {
    "code": "WPU1026",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "488.486"
+   "state": "current",
+   "tracked_since": null,
+   "value": "486.836"
   },
   "WPU114": {
    "code": "WPU114",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "382.669"
+   "state": "current",
+   "tracked_since": null,
+   "value": "383.965"
   },
   "WPUSI012011": {
    "code": "WPUSI012011",
-   "first_seen": null,
-   "next_by": "2026-12-26T04:59:00Z",
-   "next_from": "2026-12-09T13:30:00Z",
-   "next_period": "2026-11",
-   "period": "2026-10",
+   "first_seen": "2026-12-15T22:56:04Z",
+   "next_by": "2027-01-26T04:59:00Z",
+   "next_from": "2027-01-09T13:30:00Z",
+   "next_period": "2026-12",
+   "period": "2026-11",
    "preliminary": true,
    "src": "BLS",
-   "state": "due",
-   "tracked_since": "2026-11-25T10:27:27Z",
-   "value": "381.552"
+   "state": "current",
+   "tracked_since": null,
+   "value": "382.338"
   }
  },
  "sources": {
   "BLS": {
    "api": "BLS Public Data API v2",
-   "checked": "2026-12-15T02:59:02Z",
+   "checked": "2026-12-15T22:56:04Z",
    "error": null,
    "fails": 0,
    "keyed": true,
-   "last_ok": "2026-12-15T02:59:02Z",
+   "last_ok": "2026-12-15T22:56:04Z",
    "missing": [],
    "name": "U.S. Bureau of Labor Statistics",
-   "next_check": "2026-12-15T13:35:00Z",
+   "next_check": "2027-01-02T13:30:00Z",
    "ok": true,
    "preliminary": {
     "CES1000000003": [
@@ -1115,286 +1115,286 @@
      "2026-11"
     ],
     "PCU213111213111": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU213112213112": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU322211322211": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU325110325110": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU325211325211": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU325320325320": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU327213327213": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU327310327310": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU327320327320": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU332431332431": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU333111333111": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU333415333415": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU334111334111": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU334413334413": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU335311335311": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU336390336390": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU336412336412": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU336413336413": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU339112339112": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU339113339113": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU481111481111": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU481112481112": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU482111482111": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU483111483111": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU484121484121": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU484122484122": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU492110492110": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU493110493110": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "PCU518210518210": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "WPU02": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "WPU0221": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "WPU051": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "WPU0543": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "WPU061": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "WPU0638": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "WPU0652": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "WPU066": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "WPU071": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "WPU072": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "WPU081": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "WPU0915": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "WPU1017": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "WPU101706": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "WPU1025": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "WPU1026": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "WPU114": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "WPUSI012011": [
-     "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ]
    },
    "rights": "Public domain (U.S. government work)",
@@ -1433,9 +1433,9 @@
   },
   "FRB": {
    "api": "H.10 Data Download Program",
-   "checked": "2026-12-15T02:59:02Z",
-   "error": "H.10: not the expected CSV (0 characters):",
-   "fails": 7,
+   "checked": "2026-12-15T22:56:04Z",
+   "error": "H.10: only 0 daily values for MXN",
+   "fails": 8,
    "keyed": false,
    "last_ok": "2026-12-04T23:30:42Z",
    "missing": [],
@@ -1462,5 +1462,5 @@
    "url": "https://www.worldbank.org/en/research/commodity-markets"
   }
  },
- "version": "5f27edfb6402"
+ "version": "823cd5634e6f"
 }
