@@ -6,12 +6,12 @@
    "ok": true
   },
   "spot": {
-   "checked": "2026-12-17T14:40:51Z",
+   "checked": "2026-12-17T19:25:37Z",
    "failed": [],
    "ok": true
   },
   "steo": {
-   "checked": "2026-12-16T19:58:28Z",
+   "checked": "2026-12-17T19:25:37Z",
    "failed": [],
    "ok": true
   },
@@ -21,7 +21,7 @@
    "ok": true
   }
  },
- "run": "2026-12-17T14:40:51Z",
+ "run": "2026-12-17T19:25:37Z",
  "schema": 1,
  "series": {
   "APU0000708111": {
