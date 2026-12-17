@@ -6,7 +6,7 @@
    "ok": true
   },
   "spot": {
-   "checked": "2026-12-17T19:25:37Z",
+   "checked": "2026-12-17T23:03:16Z",
    "failed": [],
    "ok": true
   },
@@ -21,7 +21,7 @@
    "ok": true
   }
  },
- "run": "2026-12-17T19:25:37Z",
+ "run": "2026-12-17T23:03:16Z",
  "schema": 1,
  "series": {
   "APU0000708111": {
@@ -1433,9 +1433,9 @@
   },
   "FRB": {
    "api": "H.10 Data Download Program",
-   "checked": "2026-12-17T01:24:17Z",
+   "checked": "2026-12-17T23:03:16Z",
    "error": "H.10: only 0 daily values for MXN",
-   "fails": 9,
+   "fails": 10,
    "keyed": false,
    "last_ok": "2026-12-04T23:30:42Z",
    "missing": [],
@@ -1462,5 +1462,5 @@
    "url": "https://www.worldbank.org/en/research/commodity-markets"
   }
  },
- "version": "f6f8c98cf223"
+ "version": "51f547a6db55"
 }
