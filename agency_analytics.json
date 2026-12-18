@@ -4318,22 +4318,18 @@
    "source": "https://mymarketnews.ams.usda.gov/viewReport/2453",
    "publisher": "USDA Agricultural Marketing Service, Livestock Mandatory Reporting",
    "publisher_url": "https://mpr.datamart.ams.usda.gov/",
-   "latest": 360.52,
-   "latest_date": "2026-12-17",
+   "latest": 360.19,
+   "latest_date": "2026-12-18",
    "move_threshold": 10.0,
    "large_move": false,
-   "chg_short": 1.9800859923059466,
-   "short_from": "2026-11-19",
-   "chg_year": 0.9068517689207356,
-   "year_from": "2025-12-18",
+   "chg_short": 2.0830971545176435,
+   "short_from": "2026-11-20",
+   "chg_year": -0.3981970522357048,
+   "year_from": "2025-12-19",
    "prev_month": "2026-11",
    "prev_month_avg": 358.95750000000004,
-   "vs_prev_month": 0.435288300146941,
+   "vs_prev_month": 0.34335541115591006,
    "series": [
-    [
-     "2026-06-19",
-     394.37
-    ],
     [
      "2026-06-22",
      396.06
@@ -4837,6 +4833,10 @@
     [
      "2026-12-17",
      360.52
+    ],
+    [
+     "2026-12-18",
+     360.19
     ]
    ]
   },
@@ -4849,22 +4849,18 @@
    "source": "https://mymarketnews.ams.usda.gov/viewReport/2453",
    "publisher": "USDA Agricultural Marketing Service, Livestock Mandatory Reporting",
    "publisher_url": "https://mpr.datamart.ams.usda.gov/",
-   "latest": 348.37,
-   "latest_date": "2026-12-17",
+   "latest": 348.92,
+   "latest_date": "2026-12-18",
    "move_threshold": 10.0,
    "large_move": false,
-   "chg_short": 1.8715091967131503,
-   "short_from": "2026-11-19",
-   "chg_year": 1.2791813239526606,
-   "year_from": "2025-12-18",
+   "chg_short": 1.7496792254753313,
+   "short_from": "2026-11-20",
+   "chg_year": 0.8381018438240684,
+   "year_from": "2025-12-19",
    "prev_month": "2026-11",
    "prev_month_avg": 349.59250000000003,
-   "vs_prev_month": -0.3496928566831481,
+   "vs_prev_month": -0.19236682709155017,
    "series": [
-    [
-     "2026-06-19",
-     372.08
-    ],
     [
      "2026-06-22",
      375.59
@@ -5368,6 +5364,10 @@
     [
      "2026-12-17",
      348.37
+    ],
+    [
+     "2026-12-18",
+     348.92
     ]
    ]
   },
@@ -5903,22 +5903,18 @@
    "source": "https://mymarketnews.ams.usda.gov/viewReport/3646",
    "publisher": "USDA Agricultural Marketing Service, My Market News",
    "publisher_url": "https://mymarketnews.ams.usda.gov/",
-   "latest": 118.94,
-   "latest_date": "2026-12-11",
+   "latest": 124.13,
+   "latest_date": "2026-12-18",
    "move_threshold": 14.032626245754676,
    "large_move": false,
-   "chg_short": 4.636227676607718,
-   "short_from": "2026-11-13",
-   "chg_year": 3.1748785565579363,
-   "year_from": "2025-12-12",
+   "chg_short": 7.676960444136016,
+   "short_from": "2026-11-20",
+   "chg_year": 7.156422651933703,
+   "year_from": "2025-12-19",
    "prev_month": "2026-11",
    "prev_month_avg": 113.79999999999998,
-   "vs_prev_month": 4.51669595782076,
+   "vs_prev_month": 9.077328646748683,
    "series": [
-    [
-     "2026-06-19",
-     134.55
-    ],
     [
      "2026-06-26",
      131.34
@@ -6018,6 +6014,10 @@
     [
      "2026-12-11",
      118.94
+    ],
+    [
+     "2026-12-18",
+     124.13
     ]
    ]
   },
@@ -6030,22 +6030,18 @@
    "source": "https://mymarketnews.ams.usda.gov/viewReport/3646",
    "publisher": "USDA Agricultural Marketing Service, My Market News",
    "publisher_url": "https://mymarketnews.ams.usda.gov/",
-   "latest": 107.76,
-   "latest_date": "2026-12-11",
+   "latest": 113.42,
+   "latest_date": "2026-12-18",
    "move_threshold": 16.134453781512615,
    "large_move": false,
-   "chg_short": 0.9650520003747776,
-   "short_from": "2026-11-13",
-   "chg_year": 10.071501532175686,
-   "year_from": "2025-12-12",
+   "chg_short": 5.80223880597015,
+   "short_from": "2026-11-20",
+   "chg_year": 15.687474500204,
+   "year_from": "2025-12-19",
    "prev_month": "2026-11",
    "prev_month_avg": 107.07499999999999,
-   "vs_prev_month": 0.6397385010506795,
+   "vs_prev_month": 5.925752976885379,
    "series": [
-    [
-     "2026-06-19",
-     84.56
-    ],
     [
      "2026-06-26",
      87.97
@@ -6145,6 +6141,10 @@
     [
      "2026-12-11",
      107.76
+    ],
+    [
+     "2026-12-18",
+     113.42
     ]
    ]
   }
