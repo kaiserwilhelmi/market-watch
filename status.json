@@ -6,7 +6,7 @@
    "ok": true
   },
   "spot": {
-   "checked": "2026-12-17T23:03:16Z",
+   "checked": "2026-12-18T15:17:38Z",
    "failed": [],
    "ok": true
   },
@@ -16,12 +16,12 @@
    "ok": true
   },
   "usa": {
-   "checked": "2026-12-17T14:40:51Z",
+   "checked": "2026-12-18T15:17:38Z",
    "failed": [],
    "ok": true
   }
  },
- "run": "2026-12-17T23:03:16Z",
+ "run": "2026-12-18T15:17:38Z",
  "schema": 1,
  "series": {
   "APU0000708111": {
@@ -1462,5 +1462,5 @@
    "url": "https://www.worldbank.org/en/research/commodity-markets"
   }
  },
- "version": "51f547a6db55"
+ "version": "3d27b4cd02e8"
 }
