@@ -37,7 +37,7 @@
    "ok": true
   }
  },
- "run": "2026-12-18T23:20:04Z",
+ "run": "2026-12-20T11:00:25Z",
  "schema": 1,
  "series": {
   "APU0000708111": {
@@ -1084,11 +1084,11 @@
  "sources": {
   "BLS": {
    "api": "BLS Public Data API v2",
-   "checked": "2026-12-15T22:56:04Z",
+   "checked": "2026-12-20T11:00:25Z",
    "error": null,
    "fails": 0,
    "keyed": true,
-   "last_ok": "2026-12-15T22:56:04Z",
+   "last_ok": "2026-12-20T11:00:25Z",
    "missing": [],
    "name": "U.S. Bureau of Labor Statistics",
    "next_check": "2027-01-02T13:30:00Z",
@@ -1419,11 +1419,11 @@
   },
   "BTS": {
    "api": "Transportation Services Index, data.bts.gov",
-   "checked": "2026-12-13T16:38:43Z",
+   "checked": "2026-12-20T11:00:25Z",
    "error": null,
    "fails": 0,
    "keyed": false,
-   "last_ok": "2026-12-13T16:38:43Z",
+   "last_ok": "2026-12-20T11:00:25Z",
    "missing": [],
    "name": "U.S. Bureau of Transportation Statistics",
    "next_check": "2027-01-04T16:00:00Z",
@@ -1434,24 +1434,24 @@
   },
   "EIA": {
    "api": "EIA Open Data API v2",
-   "checked": "2026-12-13T16:38:43Z",
-   "error": null,
-   "fails": 0,
+   "checked": "2026-12-20T11:00:25Z",
+   "error": "HTTP 403: <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don't have permission to access \"http&#58;&#47;&#47;api&#45;a&#46;eia&#46;gov&#47;v2&#47;petroleum&#47;pri&",
+   "fails": 1,
    "keyed": true,
    "last_ok": "2026-12-13T16:38:43Z",
    "missing": [],
    "name": "U.S. Energy Information Administration",
    "next_check": "2027-01-01T15:00:00Z",
-   "ok": true,
+   "ok": false,
    "rights": "Public domain (U.S. government work)",
    "series": 4,
    "url": "https://www.eia.gov/opendata/"
   },
   "FRB": {
    "api": "H.10 Data Download Program",
-   "checked": "2026-12-18T23:20:04Z",
+   "checked": "2026-12-20T11:00:25Z",
    "error": "H.10: only 0 daily values for MXN",
-   "fails": 11,
+   "fails": 12,
    "keyed": false,
    "last_ok": "2026-12-04T23:30:42Z",
    "missing": [],
@@ -1464,11 +1464,11 @@
   },
   "WB": {
    "api": "Commodity Price Data (The Pink Sheet), monthly workbook",
-   "checked": "2026-12-13T16:38:43Z",
+   "checked": "2026-12-20T11:00:25Z",
    "error": null,
    "fails": 0,
    "keyed": false,
-   "last_ok": "2026-12-13T16:38:43Z",
+   "last_ok": "2026-12-20T11:00:25Z",
    "missing": [],
    "name": "World Bank",
    "next_check": "2027-01-01T16:00:00Z",
