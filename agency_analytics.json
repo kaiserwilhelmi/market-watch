@@ -4318,22 +4318,18 @@
    "source": "https://mymarketnews.ams.usda.gov/viewReport/2453",
    "publisher": "USDA Agricultural Marketing Service, Livestock Mandatory Reporting",
    "publisher_url": "https://mpr.datamart.ams.usda.gov/",
-   "latest": 360.19,
-   "latest_date": "2026-12-18",
+   "latest": 364.76,
+   "latest_date": "2026-12-21",
    "move_threshold": 10.0,
    "large_move": false,
-   "chg_short": 2.0830971545176435,
-   "short_from": "2026-11-20",
-   "chg_year": -0.3981970522357048,
-   "year_from": "2025-12-19",
+   "chg_short": 2.5701591586524852,
+   "short_from": "2026-11-23",
+   "chg_year": 0.5208476864992928,
+   "year_from": "2025-12-22",
    "prev_month": "2026-11",
    "prev_month_avg": 358.95750000000004,
-   "vs_prev_month": 0.34335541115591006,
+   "vs_prev_month": 1.6164866314257065,
    "series": [
-    [
-     "2026-06-22",
-     396.06
-    ],
     [
      "2026-06-23",
      400.31
@@ -4837,6 +4833,10 @@
     [
      "2026-12-18",
      360.19
+    ],
+    [
+     "2026-12-21",
+     364.76
     ]
    ]
   },
@@ -4849,22 +4849,18 @@
    "source": "https://mymarketnews.ams.usda.gov/viewReport/2453",
    "publisher": "USDA Agricultural Marketing Service, Livestock Mandatory Reporting",
    "publisher_url": "https://mpr.datamart.ams.usda.gov/",
-   "latest": 348.92,
-   "latest_date": "2026-12-18",
+   "latest": 352.5,
+   "latest_date": "2026-12-21",
    "move_threshold": 10.0,
    "large_move": false,
-   "chg_short": 1.7496792254753313,
-   "short_from": "2026-11-20",
-   "chg_year": 0.8381018438240684,
-   "year_from": "2025-12-19",
+   "chg_short": 2.96179460217314,
+   "short_from": "2026-11-23",
+   "chg_year": 0.5161253528757515,
+   "year_from": "2025-12-22",
    "prev_month": "2026-11",
    "prev_month_avg": 349.59250000000003,
-   "vs_prev_month": -0.19236682709155017,
+   "vs_prev_month": 0.8316826018864631,
    "series": [
-    [
-     "2026-06-22",
-     375.59
-    ],
     [
      "2026-06-23",
      381.06
@@ -5368,6 +5364,10 @@
     [
      "2026-12-18",
      348.92
+    ],
+    [
+     "2026-12-21",
+     352.5
     ]
    ]
   },
