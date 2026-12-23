@@ -23,7 +23,7 @@
    "ok": true
   },
   "spot": {
-   "checked": "2026-12-22T21:35:54Z",
+   "checked": "2026-12-23T01:45:06Z",
    "failed": [
     "BRENT",
     "DIESEL_R10",
@@ -37,7 +37,6 @@
     "HH",
     "JET",
     "NG_IND",
-    "STEO",
     "ULSD_GULF",
     "ULSD_NYH",
     "WTI"
@@ -88,7 +87,7 @@
    "ok": true
   }
  },
- "run": "2026-12-22T21:35:54Z",
+ "run": "2026-12-23T01:45:06Z",
  "schema": 1,
  "series": {
   "APU0000708111": {
@@ -269,9 +268,9 @@
    "period": "2026-11",
    "preliminary": false,
    "src": "FRB",
-   "state": "failed",
+   "state": "current",
    "tracked_since": null,
-   "value": "1.4186"
+   "value": "1.4202"
   },
   "DEXCHUS": {
    "code": "H10 CNY",
@@ -282,9 +281,9 @@
    "period": "2026-11",
    "preliminary": false,
    "src": "FRB",
-   "state": "failed",
+   "state": "current",
    "tracked_since": null,
-   "value": "6.6683"
+   "value": "6.6669"
   },
   "DEXJPUS": {
    "code": "H10 JPY",
@@ -295,9 +294,9 @@
    "period": "2026-11",
    "preliminary": false,
    "src": "FRB",
-   "state": "failed",
+   "state": "current",
    "tracked_since": null,
-   "value": "158.8660"
+   "value": "158.9532"
   },
   "DEXKOUS": {
    "code": "H10 KRW",
@@ -308,9 +307,9 @@
    "period": "2026-11",
    "preliminary": false,
    "src": "FRB",
-   "state": "failed",
+   "state": "current",
    "tracked_since": null,
-   "value": "1341.7673"
+   "value": "1340.8895"
   },
   "DEXMXUS": {
    "code": "H10 MXN",
@@ -321,9 +320,9 @@
    "period": "2026-11",
    "preliminary": false,
    "src": "FRB",
-   "state": "failed",
+   "state": "current",
    "tracked_since": null,
-   "value": "18.7061"
+   "value": "18.8983"
   },
   "DEXTAUS": {
    "code": "H10 TWD",
@@ -334,9 +333,9 @@
    "period": "2026-11",
    "preliminary": false,
    "src": "FRB",
-   "state": "failed",
+   "state": "current",
    "tracked_since": null,
-   "value": "32.8720"
+   "value": "32.8942"
   },
   "DEXUSEU": {
    "code": "H10/H10/RXI$US_N.B.EU",
@@ -347,9 +346,9 @@
    "period": "2026-11",
    "preliminary": false,
    "src": "FRB",
-   "state": "failed",
+   "state": "current",
    "tracked_since": null,
-   "value": "1.1086"
+   "value": "1.1055"
   },
   "DJFUELUSGULF": {
    "code": "EER_EPJK_PF4_RGC_DPG",
@@ -1500,15 +1499,15 @@
   },
   "FRB": {
    "api": "H.10 Data Download Program",
-   "checked": "2026-12-22T01:52:10Z",
-   "error": "H.10: not the expected CSV (0 characters):",
-   "fails": 13,
+   "checked": "2026-12-23T01:45:06Z",
+   "error": null,
+   "fails": 0,
    "keyed": false,
-   "last_ok": "2026-12-04T23:30:42Z",
+   "last_ok": "2026-12-23T01:45:06Z",
    "missing": [],
    "name": "Board of Governors of the Federal Reserve System",
    "next_check": "2027-01-01T21:30:00Z",
-   "ok": false,
+   "ok": true,
    "rights": "Public domain (U.S. government work)",
    "series": 7,
    "url": "https://www.federalreserve.gov/releases/h10/"
@@ -1529,5 +1528,5 @@
    "url": "https://www.worldbank.org/en/research/commodity-markets"
   }
  },
- "version": "50c2ef6918aa"
+ "version": "c5f78640bfb5"
 }

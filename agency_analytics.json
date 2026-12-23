@@ -6151,53 +6151,53 @@
  },
  "fx": {
   "DEXMXUS": {
-   "latest": 19.155,
-   "latest_date": "2026-11-23",
-   "prev_month": "2026-10",
-   "prev_month_avg": 18.446357142857142,
-   "vs_prev_month": 3.84164120674233
+   "latest": 20.064,
+   "latest_date": "2026-12-18",
+   "prev_month": "2026-11",
+   "prev_month_avg": 18.898326315789472,
+   "vs_prev_month": 6.168131847933078
   },
   "DEXJPUS": {
-   "latest": 159.28,
-   "latest_date": "2026-11-23",
-   "prev_month": "2026-10",
-   "prev_month_avg": 157.9747619047619,
-   "vs_prev_month": 0.8262320382701471
+   "latest": 161.67,
+   "latest_date": "2026-12-18",
+   "prev_month": "2026-11",
+   "prev_month_avg": 158.95315789473688,
+   "vs_prev_month": 1.7092092672120973
   },
   "DEXUSEU": {
-   "latest": 1.0894,
-   "latest_date": "2026-11-23",
-   "prev_month": "2026-10",
-   "prev_month_avg": 1.1197666666666666,
-   "vs_prev_month": -2.7118744976632025
+   "latest": 1.0693,
+   "latest_date": "2026-12-18",
+   "prev_month": "2026-11",
+   "prev_month_avg": 1.1055105263157896,
+   "vs_prev_month": -3.275457397630077
   },
   "DEXTAUS": {
-   "latest": 32.87,
-   "latest_date": "2026-11-23",
-   "prev_month": "2026-10",
-   "prev_month_avg": 32.269523809523804,
-   "vs_prev_month": 1.8608151580438603
+   "latest": 33.14,
+   "latest_date": "2026-12-18",
+   "prev_month": "2026-11",
+   "prev_month_avg": 32.89421052631578,
+   "vs_prev_month": 0.7472119553913137
   },
   "DEXKOUS": {
-   "latest": 1343.12,
-   "latest_date": "2026-11-23",
-   "prev_month": "2026-10",
-   "prev_month_avg": 1337.3604761904762,
-   "vs_prev_month": 0.43066352805116725
+   "latest": 1341.06,
+   "latest_date": "2026-12-18",
+   "prev_month": "2026-11",
+   "prev_month_avg": 1340.8894736842105,
+   "vs_prev_month": 0.012717402823736457
   },
   "DEXCHUS": {
-   "latest": 6.6643,
-   "latest_date": "2026-11-23",
-   "prev_month": "2026-10",
-   "prev_month_avg": 6.684371428571428,
-   "vs_prev_month": -0.3002739866554305
+   "latest": 6.703,
+   "latest_date": "2026-12-18",
+   "prev_month": "2026-11",
+   "prev_month_avg": 6.666878947368421,
+   "vs_prev_month": 0.5417985374676304
   },
   "DEXCAUS": {
-   "latest": 1.4367,
-   "latest_date": "2026-11-23",
-   "prev_month": "2026-10",
-   "prev_month_avg": 1.4134666666666669,
-   "vs_prev_month": 1.6437128572776016
+   "latest": 1.4418,
+   "latest_date": "2026-12-18",
+   "prev_month": "2026-11",
+   "prev_month_avg": 1.4202052631578947,
+   "vs_prev_month": 1.52053631980551
   }
  },
  "census": {
