@@ -4318,22 +4318,18 @@
    "source": "https://mymarketnews.ams.usda.gov/viewReport/2453",
    "publisher": "USDA Agricultural Marketing Service, Livestock Mandatory Reporting",
    "publisher_url": "https://mpr.datamart.ams.usda.gov/",
-   "latest": 360.81,
-   "latest_date": "2026-12-23",
+   "latest": 361.92,
+   "latest_date": "2026-12-24",
    "move_threshold": 10.0,
    "large_move": false,
-   "chg_short": 1.183431952662728,
+   "chg_short": 1.494713816988713,
    "short_from": "2026-11-25",
-   "chg_year": 1.7455304269358818,
+   "chg_year": 2.058541537420333,
    "year_from": "2025-12-24",
    "prev_month": "2026-11",
    "prev_month_avg": 358.95750000000004,
-   "vs_prev_month": 0.5160778086542139,
+   "vs_prev_month": 0.825306617078625,
    "series": [
-    [
-     "2026-06-25",
-     396.32
-    ],
     [
      "2026-06-26",
      391.03
@@ -4837,6 +4833,10 @@
     [
      "2026-12-23",
      360.81
+    ],
+    [
+     "2026-12-24",
+     361.92
     ]
    ]
   },
@@ -4849,22 +4849,18 @@
    "source": "https://mymarketnews.ams.usda.gov/viewReport/2453",
    "publisher": "USDA Agricultural Marketing Service, Livestock Mandatory Reporting",
    "publisher_url": "https://mpr.datamart.ams.usda.gov/",
-   "latest": 350.96,
-   "latest_date": "2026-12-23",
+   "latest": 349.18,
+   "latest_date": "2026-12-24",
    "move_threshold": 10.0,
    "large_move": false,
-   "chg_short": 1.8131182733312157,
+   "chg_short": 1.296742189086486,
    "short_from": "2026-11-25",
-   "chg_year": 1.506869125090371,
+   "chg_year": 0.9920462762111448,
    "year_from": "2025-12-24",
    "prev_month": "2026-11",
    "prev_month_avg": 349.59250000000003,
-   "vs_prev_month": 0.3911697190299934,
+   "vs_prev_month": -0.11799452219369844,
    "series": [
-    [
-     "2026-06-25",
-     374.74
-    ],
     [
      "2026-06-26",
      371.58
@@ -5368,6 +5364,10 @@
     [
      "2026-12-23",
      350.96
+    ],
+    [
+     "2026-12-24",
+     349.18
     ]
    ]
   },
