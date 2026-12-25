@@ -37,6 +37,7 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
 .crumb { font-size: 13px; }
 .crumb a { display: inline-block; padding: 4px 0; }
 .site-wrap { max-width: var(--dw-frame, 1240px); margin: 0 auto; padding: 0 var(--dw-gutter, 16px); }
+#app:empty { min-height: 100vh; }   /* before the page is drawn, keep the footer off the first screen so it does not jump */
 .top { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: flex-end; }
 .pill { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--text-2); border: 1px solid var(--border); background: var(--surface); border-radius: 999px; padding: 4px 10px; }
 .pill i { width: 8px; height: 8px; border-radius: 50%; background: var(--good); }
@@ -76,14 +77,21 @@ dialog .t th { background: var(--surface); }
 .t td.wrap-ok { white-space: normal; min-width: 180px; }
 .t th[data-sort] { cursor: pointer; user-select: none; }
 .t th .sortb { font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: pointer; text-align: inherit; min-height: 24px; display: inline-flex; align-items: center; }
-.t th[data-sort]::after { content: " ↕"; color: var(--text-3); font-weight: 400; }
-.t th[aria-sort="ascending"]::after { content: " ↑"; color: var(--accent); }
-.t th[aria-sort="descending"]::after { content: " ↓"; color: var(--accent); }
+.t th[data-sort]::after { content: "\00a0↕"; color: var(--text-3); font-weight: 400; }
+.t th[aria-sort="ascending"]::after { content: "\00a0↑"; color: var(--accent); }
+.t th[aria-sort="descending"]::after { content: "\00a0↓"; color: var(--accent); }
 .t tbody tr.click { cursor: pointer; }
 .t tbody tr.click:hover, .t tbody tr.sel { background: var(--accent-soft); }
 .t .nm { font-weight: 600; }
 .t .id { color: var(--text-3); font-size: 12px; }
 .t .rng { color: var(--text-3); font-size: 12px; }
+/* a picked or hovered row has a lighter ground, so its small print steps up one shade to stay readable (4.5:1) */
+.t tbody tr.click:hover .id, .t tbody tr.sel .id, .t tbody tr.click:hover .rng, .t tbody tr.sel .rng { color: var(--text-2); }
+/* long cells, long column headings (class w) and the note under a signal may wrap, so a wide table still fits the page */
+.t td .xnote { display: inline-block; white-space: normal; min-width: 124px; max-width: 150px; line-height: 1.3; }
+.t td.w, .t th.w { white-space: normal; }
+#drv td:first-child { white-space: normal; min-width: 170px; }
+#drv th, #drv td { padding-left: 7px; padding-right: 7px; }
 .t .better { color: var(--good-ink); font-weight: 600; }
 .spark svg { display: block; width: 96px; height: 24px; }
 .filters { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
@@ -145,7 +153,11 @@ details.fold[open] > summary::before { content: "▾"; }
 details.fold > summary .head { flex: 1; }
 details.fold > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
 /* phones: the big tables keep name, signal and 12-month change; the rest is in the detail that opens on tap */
-@media (max-width: 600px) { .t th.ph, .t td.ph { display: none; } .t:has(.ph) td:first-child, .t:has(.ph) th:first-child { white-space: normal; } .mix { gap: 5px; } }
+/* columns leave in three steps as the page narrows: .pm below a laptop width, .pt on a tablet, .ph on a phone */
+@media (max-width: 1239px) { .t th.pm, .t td.pm { display: none; } }
+@media (max-width: 900px) { .t th.pt, .t td.pt { display: none; } }
+@media (max-width: 720px) { .t th.ph, .t td.ph { display: none; } .t td:first-child, .t th:first-child { white-space: normal; } .mix { gap: 5px; }
+  #drv td:first-child { min-width: 104px; } .t td .xnote { min-width: 0; max-width: 112px; } }
 .heat td.c { min-width: 52px; text-align: center; }
 .heat th.rot { white-space: normal; min-width: 52px; max-width: 80px; font-size: 12px; text-align: center; vertical-align: bottom; }
 .three { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px; }
@@ -242,7 +254,7 @@ main:focus { outline: none; }
 </header>
 </div>
 <main class="wrap" id="app" tabindex="-1"></main>
-<div class="site-wrap"><footer class="dw-foot"><span>© 2026 Dawson Wilhelmi</span><span>Hosted on GitHub Pages</span></footer></div>
+<div class="site-wrap"><footer class="dw-foot"><span>© Dawson Wilhelmi</span><nav aria-label="Contact"><a href="/dawson-wilhelmi-resume.pdf">Résumé</a><a href="mailto:work@dawsonwilhelmi.com">Email</a><a href="https://www.linkedin.com/in/dawsonwilhelmi/" rel="me">LinkedIn</a></nav></footer></div>
 <script>
 {
 const D = /*__DATA__*/null;
@@ -300,14 +312,14 @@ const rangeTag = L => L && L.range && L.range.side ? `<br><span class="xnote">${
 const moveLine = m => `<p><b>${esc(m.name)}: large move since ${monthName(m.prev_month)}.</b> The newest ${m.freq} price, ${fmtU(m.unit, m.latest)} on ${dLabel(m.latest_date)}, is ${Math.abs(m.vs_prev_month).toFixed(1)}% ${m.vs_prev_month < 0 ? "below" : "above"} the ${monthName(m.prev_month)} average of ${fmtU(m.unit, m.prev_month_avg)}. A move counts as large past ${m.move_threshold.toFixed(1)}% for this price, ${m.move_threshold > 10.05 ? "twice its usual monthly change" : "the 10% minimum, since twice its usual monthly change is smaller"}. This price has no signal of its own.</p>`;
 function spotTable(items) {
   if (!items.length) return "";
-  return `<div class="scroll"><table class="t"><thead><tr><th class="l">Price</th><th>Latest</th><th>4 wk / 1 mo</th><th>52 wk / 12 mo</th><th>vs last month's avg</th><th class="l">6 mo</th><th class="l">Source</th></tr></thead><tbody>
-    ${items.map(s => `<tr><td class="l"><span class="nm">${esc(s.name)}</span><br><span class="id">${esc(s.unit)} · ${esc(s.freq)}</span></td>
+  return `<div class="scroll dw-scroll"><table class="t"><thead><tr><th class="l">Price</th><th>Latest</th><th class="w">4 wk / 1 mo</th><th class="ph w">52 wk / 12 mo</th><th class="ph pt w">vs last month's avg</th><th class="l ph">6 mo</th><th class="l ph pt">Source</th></tr></thead><tbody>
+    ${items.map(s => `<tr><td class="l w"><span class="nm">${esc(s.name)}</span><br><span class="id">${esc(s.unit)} · ${esc(s.freq)}</span></td>
       <td>${fmtU(s.unit, s.latest)}<br><span class="rng">${dLabel(s.latest_date)}</span></td>
       <td class="${cls(s.chg_short)}">${pct(s.chg_short)}<br><span class="rng">${shortLbl(s)}</span></td>
-      <td class="${cls(s.chg_year)}">${pct(s.chg_year)}</td>
-      <td class="${cls(s.vs_prev_month)}">${s.prev_month_avg === null ? "—" : pct(s.vs_prev_month) + `<br><span class="rng">${mLabel(s.prev_month)} ${fmtU(s.unit, s.prev_month_avg)}</span>`}</td>
-      <td class="l">${sparkPts(s.series)}</td>
-      <td class="l"><a class="id" href="${s.source}" target="_blank" rel="noopener">${esc(s.publisher.split(",")[0].replace("U.S. ", "").replace("USDA Agricultural Marketing Service", "USDA AMS"))}</a></td></tr>`).join("")}
+      <td class="ph ${cls(s.chg_year)}">${pct(s.chg_year)}</td>
+      <td class="ph pt ${cls(s.vs_prev_month)}">${s.prev_month_avg === null ? "—" : pct(s.vs_prev_month) + `<br><span class="rng">${mLabel(s.prev_month)} ${fmtU(s.unit, s.prev_month_avg)}</span>`}</td>
+      <td class="l ph">${sparkPts(s.series)}</td>
+      <td class="l ph pt"><a class="id" href="${s.source}" target="_blank" rel="noopener">${esc(s.publisher.split(",")[0].replace("U.S. ", "").replace("USDA Agricultural Marketing Service", "USDA AMS"))}</a></td></tr>`).join("")}
   </tbody></table></div>`;
 }
 
@@ -378,8 +390,8 @@ function hsBlock(h) {
   return `<div class="hs"><h3>HS ${esc(h.code)} · ${esc(h.label)}</h3>
     <p class="note"><b>${bn(h.total)}</b> imported, ${mLabel(h.first)}–${mLabel(h.last)} · <span class="${cls(h.yoy)}">${pct(h.yoy)}</span> vs prior 12 mo · ${h.countries} countries</p>
     <p style="margin:6px 0">${hhiFlag(h.hhi)}</p>
-    <div class="scroll"><table class="t"><thead><tr><th class="l">Country</th><th class="l">Share</th><th>12 mo</th><th>YoY</th></tr></thead><tbody>
-    ${h.top.map(c => `<tr><td class="l">${esc(c.name)}</td><td class="l"><span class="bar" style="width:${Math.max(2, c.share * 0.8).toFixed(0)}px"></span> ${c.share.toFixed(1)}%</td><td>${bn(c.value)}</td><td class="${cls(c.yoy)}">${c.yoy === null ? "new" : pct(c.yoy)}</td></tr>`).join("")}
+    <div class="scroll dw-scroll"><table class="t"><thead><tr><th class="l">Country</th><th class="l">Share</th><th>12 mo</th><th>YoY</th></tr></thead><tbody>
+    ${h.top.map(c => `<tr><td class="l w">${esc(c.name)}</td><td class="l"><span class="bar" style="width:${Math.max(2, c.share * 0.5).toFixed(0)}px"></span> ${c.share.toFixed(1)}%</td><td>${bn(c.value)}</td><td class="${cls(c.yoy)}">${c.yoy === null ? "new" : pct(c.yoy)}</td></tr>`).join("")}
     </tbody></table></div></div>`;
 }
 function fedBlock(n) {
@@ -415,24 +427,29 @@ function stamps(s) {
     <div><dt>Next release</dt><dd>${mLabel(f.next_period, true)}, from ${dayOnly(f.next_from)}${f.state === "late" ? " · late" : f.state === "due" ? " · due now" : ""}</dd></div>
   </dl>`;
 }
+/* Series whose publisher failed on its last call keep the previous data. The pill beside the title and the Data freshness
+   line both count them here, and neither counts them as current. */
+const staleIds = ids => ids.filter(i => { const f = D.series[i] && D.series[i].fresh; return f && SRC[f.src] && SRC[f.src].ok === false; });
 function freshCard(ids) {
+  const stale = new Set(staleIds(ids));
   const fs = ids.map(i => D.series[i].fresh).filter(Boolean);
   if (!fs.length) return "";
-  const n = st => fs.filter(f => f.state === st).length;
+  const n = st => ids.filter(i => D.series[i].fresh && !stale.has(i) && D.series[i].fresh.state === st).length;
   const used = [...new Set(fs.map(f => f.src))].filter(k => SRC[k]);
   const last = used.map(k => SRC[k].checked).filter(Boolean).sort().pop();
   const nextUp = used.map(k => [SRC[k].next_check, SRC[k].name]).filter(x => x[0]).sort()[0];
-  const bits = [`${n("current")} of ${fs.length} series current`, n("due") ? `${n("due")} with a release due` : "", n("late") ? `${n("late")} late` : "", n("failed") ? `${n("failed")} not updating` : ""].filter(Boolean);
+  const bits = [`${n("current")} of ${fs.length} series current`, n("due") ? `${n("due")} with a release due` : "", n("late") ? `${n("late")} late` : "", stale.size ? `${stale.size} not refreshed` : ""].filter(Boolean);
   return `<details class="card fold fresh" id="fresh"${document.getElementById("fresh")?.open ? " open" : ""}>
     <summary><span class="head"><h2>Data freshness</h2><span class="note">${bits.join(" · ")}</span></span></summary>
     <p class="line">A publisher was last called ${agoSpan(last)}.${nextUp ? ` Next monthly release check: ${esc(nextUp[1])}, ${when(nextUp[0])}.` : ""} Each series updates when its publisher releases new data; this page looks for changes every minute.</p>
-    <div class="scroll"><table class="t"><thead><tr><th class="l">Publisher</th><th class="ph">Series</th><th class="l">Last called</th><th class="l">Result</th><th class="l">Next planned call</th><th class="l ph">Rights</th></tr></thead><tbody>
-    ${used.map(k => { const x = SRC[k]; return `<tr><td class="l"><a href="${x.url}" target="_blank" rel="noopener">${esc(x.name)}</a><br><span class="rng">${esc(x.api)}</span></td><td class="ph">${fs.filter(f => f.src === k).length}</td><td class="l">${agoSpan(x.checked)}</td><td class="l">${x.ok === false ? `<span class="st bad" style="margin:0">Failed</span>` : x.ok ? "OK" : "—"}</td><td class="l">${x.next_check ? when(x.next_check) : "—"}</td><td class="l ph">${esc(x.rights)}</td></tr>`; }).join("")}
+    <div class="scroll dw-scroll"><table class="t"><thead><tr><th class="l">Publisher</th><th class="ph pt">Series</th><th class="l">Last called</th><th class="l">Result</th><th class="l w">Next planned call</th><th class="l ph">Rights</th></tr></thead><tbody>
+    ${used.map(k => { const x = SRC[k]; return `<tr><td class="l"><a href="${x.url}" target="_blank" rel="noopener">${esc(x.name)}</a><br><span class="rng">${esc(x.api)}</span></td><td class="ph pt">${fs.filter(f => f.src === k).length}</td><td class="l w">${agoSpan(x.checked)}</td><td class="l">${x.ok === false ? `<span class="st bad" style="margin:0">Failed</span>` : x.ok ? "OK" : "—"}</td><td class="l w">${x.next_check ? when(x.next_check) : "—"}</td><td class="l ph w">${esc(x.rights)}</td></tr>`; }).join("")}
     </tbody></table></div>
   </details>`;
 }
 let FRESH_IDS = [];
-function drawFresh() { const el = document.getElementById("fresh"); if (el) el.outerHTML = freshCard(FRESH_IDS); }
+function drawFresh() { const el = document.getElementById("fresh"); if (el) el.outerHTML = freshCard(FRESH_IDS);
+  const pill = document.getElementById("stale"); if (pill) pill.outerHTML = staleNote(); }
 async function pollStatus() {
   if (!D.status_url || !/^https?:$/.test(location.protocol)) return;
   try {
@@ -529,7 +546,7 @@ function detailHTML(s, o) {
         <p class="note">Each move is ranked against this driver's own ${s.group === "Currency" ? "cost-terms " : ""}moves since ${mLabel(c.window_start, true)}. Alert: rise above the 90th percentile; Watch: above the 75th; Opportunity: a 3-month fall below the 10th. A move must also be at least 1% over 3 months or 2% over 12 to count.</p>
       </section>
       <section><h3>Forecast accuracy</h3>
-        <div class="scroll"><table class="t acc"><thead><tr><th class="l">Average miss</th><th>1 mo</th><th>3 mo</th><th>6 mo</th><th>Avg</th></tr></thead><tbody>
+        <div class="scroll dw-scroll"><table class="t acc"><thead><tr><th class="l">Average miss</th><th>1 mo</th><th>3 mo</th><th>6 mo</th><th>Avg</th></tr></thead><tbody>
           ${[["ets", "Trend model"], ["naive", "No change"]].map(([k, l]) => `<tr><td class="l${b.chosen === k ? " pub" : ""}">${l}${b.chosen === k ? `<span class="tag">Used</span>` : ""}</td>${["h1", "h3", "h6", "avg"].map(h => `<td class="${b.chosen === k ? "pub" : ""}">${b[k][h].toFixed(1)}%</td>`).join("")}</tr>`).join("")}
         </tbody></table></div>
         <p class="note">Mean absolute percentage error 1, 3 and 6 months ahead, and the average over 1 to 6 months. Trend model: damped-trend exponential smoothing on log values.</p>
@@ -634,8 +651,8 @@ function mountDetail(root, s, o) {
 const localTime = built => { const d = new Date(String(built).replace(" UTC", "Z").replace(" ", "T"));
   return isNaN(d) ? esc(built) : d.toLocaleString(undefined, { year: "numeric", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short" }); };
 /* series whose last download failed keep their previous data; say so next to "Updated" (data/refresh_status.json) */
-const staleNote = () => { const r = D.refresh; if (!r || !r.failed.length) return "";
-  return `<span class="pill stale" title="Download failed on the last update, so these show the previous data: ${esc(r.failed.join(", "))}"><i></i>${r.failed.length} of ${r.total} series not refreshed</span>`; };
+const staleNote = () => { const bad = staleIds(FRESH_IDS); if (!bad.length) return `<span id="stale" hidden></span>`;
+  return `<span class="pill stale" id="stale" title="Download failed on the last update, so these show the previous data: ${esc(bad.map(i => D.series[i].name).join(", "))}"><i></i>${bad.length} of ${FRESH_IDS.length} series not refreshed</span>`; };
 const hashId = () => { const m = location.hash.match(/^#driver=([A-Za-z0-9]+)$/); return m && D.series[m[1]] ? m[1] : null; };
 
 /* ------------------------------ HUB ------------------------------ */
@@ -666,11 +683,11 @@ function hub() {
 
   <div class="card">
     <div class="head"><h2>Industries</h2><span class="note">Each figure is the median of the industry's cost drivers, in cost terms · + means costs rose</span></div>
-    <div class="scroll"><table class="t" id="ind"><thead><tr>
+    <div class="scroll dw-scroll"><table class="t" id="ind"><thead><tr>
       <th class="l" data-sort="name" data-first="asc">Industry</th>
       <th class="l" data-sort="alerts">Signals</th>
-      <th class="ph" data-sort="p3">3 mo</th><th data-sort="p12">12 mo</th><th class="ph" data-sort="f6">Next 6 mo (fcst)</th>
-      <th class="l ph" data-sort="topv">Biggest 12-mo riser</th><th class="l ph">Drivers</th></tr></thead><tbody></tbody></table></div>
+      <th class="ph pt" data-sort="p3">3 mo</th><th data-sort="p12">12 mo</th><th class="ph" data-sort="f6">Next 6 mo (fcst)</th>
+      <th class="l ph w" data-sort="topv">Biggest 12-mo riser</th><th class="l ph pt">Drivers</th></tr></thead><tbody></tbody></table></div>
   </div>
 
   <div class="card">
@@ -678,12 +695,12 @@ function hub() {
       <div class="filters" id="gf"></div>
     </div>
     <div class="row" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><input type="search" id="q" placeholder="Search drivers or series IDs" aria-label="Search drivers"><span class="note" id="cnt"></span></div>
-    <div class="scroll"><table class="t" id="drv"><thead><tr>
-      <th class="l" data-sort="name" data-first="asc">Driver</th><th class="l ph" data-sort="group" data-first="asc">Group</th><th class="ph" data-sort="latest_month">Latest</th>
-      <th class="ph" data-sort="dw" title="Newest daily or weekly value vs last month's average">Daily/weekly</th>
-      <th class="ph" data-sort="m1">1 mo</th><th class="ph" data-sort="m3">3 mo</th><th data-sort="m12">12 mo</th><th class="l" data-sort="sigr">Signal</th>
-      <th class="ph" data-sort="f6">6-mo fcst</th><th class="ph" data-sort="mape">Backtest error, 3 mo</th><th class="l ph">24 mo</th><th class="l ph">Used in</th></tr></thead><tbody></tbody></table></div>
-    <p class="note">Changes are raw % changes; color shows cost impact. Backtest error is MAPE of the published method 3 months ahead, with the naive forecast's error alongside.</p>
+    <div class="scroll dw-scroll"><table class="t" id="drv"><thead><tr>
+      <th class="l" data-sort="name" data-first="asc">Driver</th><th class="ph" data-sort="latest_month">Latest</th>
+      <th class="ph pm" data-sort="dw" title="Newest daily or weekly value vs last month's average">Daily/weekly</th>
+      <th class="ph pm" data-sort="m1">1 mo</th><th class="ph pt" data-sort="m3">3 mo</th><th data-sort="m12">12 mo</th><th class="l" data-sort="sigr">Signal</th>
+      <th class="ph" data-sort="f6">6-mo fcst</th><th class="ph pm" data-sort="mape">Error, 3 mo</th><th class="l ph pt">24 mo</th></tr></thead><tbody></tbody></table></div>
+    <p class="note">Changes are raw % changes; color shows cost impact. Error is the backtest MAPE of the published method 3 months ahead, with the naive forecast's error alongside.</p>
   </div>
   ${methodHTML(Object.keys(D.series))}
   <dialog class="dlg" id="dlg" aria-labelledby="dt-title" tabindex="-1"></dialog>`;
@@ -696,19 +713,18 @@ function hub() {
       return `<tr class="click" tabindex="0" data-href="${d.slug}/index.html">
         <td class="l"><a href="${d.slug}/index.html" class="nm">${esc(d.name)}</a></td>
         <td class="l"><span class="mix"><span title="Alert"><i style="background:var(--crit)"></i>${d.alerts}</span><span title="Watch"><i style="background:var(--warn)"></i>${d.watches}</span><span title="Opportunity"><i style="background:var(--good)"></i>${d.opportunities}</span><span title="Stable"><i style="background:var(--neutral)"></i>${d.series.length - d.alerts - d.watches - d.opportunities}</span></span></td>
-        <td class="ph ${cls(d.pressure_3m)}">${pct(d.pressure_3m)}</td><td class="${cls(d.pressure_12m)}"><b>${pct(d.pressure_12m)}</b></td><td class="ph ${cls(d.pressure_f6)}">${pct(d.pressure_f6)}</td>
-        <td class="l ph">${esc(t.name)} <span class="${cls(t.cost_change.m12)}">${pct(t.cost_change.m12)}</span></td><td class="l ph">${d.series.length}</td></tr>`;
+        <td class="ph pt ${cls(d.pressure_3m)}">${pct(d.pressure_3m)}</td><td class="${cls(d.pressure_12m)}"><b>${pct(d.pressure_12m)}</b></td>${Math.abs(d.pressure_f6) < 0.05 ? `<td class="ph fl" title="The median driver publishes a flat forecast">Flat</td>` : `<td class="ph ${cls(d.pressure_f6)}">${pct(d.pressure_f6)}</td>`}
+        <td class="l ph w">${esc(t.name)} <span class="${cls(t.cost_change.m12)}">${pct(t.cost_change.m12)}</span></td><td class="l ph pt">${d.series.length}</td></tr>`;
     }).join("");
   }, ["p12", -1]);
   itb.addEventListener("click", e => { const tr = e.target.closest("tr[data-href]"); if (tr && !e.target.closest("a")) location.href = tr.dataset.href; });
   itb.addEventListener("keydown", e => { const tr = e.target.closest("tr[data-href]"); if (tr && e.target === tr && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); location.href = tr.dataset.href; } });
 
-  const usedIn = {}; inds.forEach(d => d.series.forEach(i => (usedIn[i] = usedIn[i] || []).push(d)));
   const groups = ["All", ...new Set(ALL.map(s => s.group))];
   let g = "All", q = "";
   document.getElementById("gf").innerHTML = groups.map(x => `<button class="chip" aria-pressed="${x === "All"}" data-g="${esc(x)}">${esc(x)}</button>`).join("");
   const LT = D.latest || {};
-  const mk = s => ({ s, sort: { name: s.name, group: s.group, latest_month: s.latest_month, dw: LT[s.id] && LT[s.id].vs_prev_month !== null ? LT[s.id].vs_prev_month * s.direction : null, m1: s.cost_change.m1, m3: s.cost_change.m3, m12: s.cost_change.m12, sigr: 4 - ORDER.indexOf(s.signal), f6: s.forecast_6m_cost, mape: s.backtest[s.backtest.chosen].h3 } });
+  const mk = s => ({ s, sort: { name: s.name, latest_month: s.latest_month, dw: LT[s.id] && LT[s.id].vs_prev_month !== null ? LT[s.id].vs_prev_month * s.direction : null, m1: s.cost_change.m1, m3: s.cost_change.m3, m12: s.cost_change.m12, sigr: 4 - ORDER.indexOf(s.signal), f6: s.forecast_6m_cost, mape: s.backtest[s.backtest.chosen].h3 } });
   const dtb = document.querySelector("#drv tbody");
   const filt = () => ALL.filter(s => (g === "All" || s.group === g) && (!q || (s.name + " " + s.id).toLowerCase().includes(q))).map(mk);
   let order = [];
@@ -717,15 +733,14 @@ function hub() {
     document.getElementById("cnt").textContent = `${rows.length} of ${ALL.length} drivers`;
     dtb.innerHTML = rows.map(({ s }) => {
       const b = s.backtest, f = s.forecast[5], ch = b.chosen;
-      return `<tr class="click" tabindex="0" data-id="${s.id}" aria-label="${esc(s.name)}: open details"><td class="l"><span class="nm">${esc(s.name)}</span><br><a class="id" href="${s.source}" target="_blank" rel="noopener">${esc(s.id)}</a></td>
-      <td class="l ph">${esc(s.group)}</td><td class="ph">${fmt(s, s.latest)}<br><span class="rng">${mLabel(s.latest_month)}</span>${prelimTag(s.fresh)}${stateTag(s.fresh)}</td>
-      ${LT[s.id] ? `<td class="ph">${fmt(s, LT[s.id].latest)} <span class="rng">${dLabel(LT[s.id].latest_date)}</span><br><span class="${cls(LT[s.id].vs_prev_month === null ? null : LT[s.id].vs_prev_month * s.direction)}">${pct(LT[s.id].vs_prev_month)}</span> <span class="rng">vs ${mLabel(LT[s.id].prev_month)} avg</span></td>` : `<td class="fl ph">—</td>`}
-      ${["m1", "m3", "m12"].map(k => `<td class="${k === "m12" ? "" : "ph "}${cls(s.cost_change[k])}">${pct(s.change[k])}</td>`).join("")}
+      return `<tr class="click" tabindex="0" data-id="${s.id}" aria-label="${esc(s.name)}: open details"><td class="l"><span class="nm">${esc(s.name)}</span><br><a class="id" href="${s.source}" target="_blank" rel="noopener">${esc(s.id)}</a><span class="id"> · ${esc(s.group)}</span></td>
+      <td class="ph">${fmt(s, s.latest)}<br><span class="rng">${mLabel(s.latest_month)}</span>${prelimTag(s.fresh)}${stateTag(s.fresh)}</td>
+      ${LT[s.id] ? `<td class="ph pm">${fmt(s, LT[s.id].latest)} <span class="rng">${dLabel(LT[s.id].latest_date)}</span><br><span class="${cls(LT[s.id].vs_prev_month === null ? null : LT[s.id].vs_prev_month * s.direction)}">${pct(LT[s.id].vs_prev_month)}</span> <span class="rng">vs ${mLabel(LT[s.id].prev_month)} avg</span></td>` : `<td class="fl ph pm">—</td>`}
+      ${["m1", "m3", "m12"].map(k => `<td class="${k === "m12" ? "" : k === "m1" ? "ph pm " : "ph pt "}${cls(s.cost_change[k])}">${pct(s.change[k])}</td>`).join("")}
       <td class="l">${sig(s.signal)}${rangeTag(LT[s.id])}</td>
       <td class="ph ${ch === "ets" ? cls(s.forecast_6m_cost) : "fl"}">${ch === "ets" ? pct(s.forecast_6m_pct) : "Flat"}<br><span class="rng">${fmt(s, f.lo)}–${fmt(s, f.hi)}</span></td>
-      <td class="ph">${b[ch].h3.toFixed(1)}%<br><span class="rng">naive ${b.naive.h3.toFixed(1)}%</span></td>
-      <td class="l ph">${spark(s)}</td>
-      <td class="l ph">${(usedIn[s.id] || []).map(d => `<a href="${d.slug}/index.html">${esc(d.name.split(/[ ,&]/)[0])}</a>`).join(", ")}</td></tr>`;
+      <td class="ph pm">${b[ch].h3.toFixed(1)}%<br><span class="rng">naive ${b.naive.h3.toFixed(1)}%</span></td>
+      <td class="l ph pt">${spark(s)}</td></tr>`;
     }).join("");
   }, ["m12", -1]);
   document.getElementById("gf").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; g = b.dataset.g;
@@ -796,11 +811,11 @@ function industry() {
   </div>
   <div class="card">
     <div class="head"><h2>Cost drivers</h2><span class="note">The selected driver's full detail is below the table</span></div>
-    <div class="scroll"><table class="t" id="drv"><thead><tr>
+    <div class="scroll dw-scroll"><table class="t" id="drv"><thead><tr>
       <th class="l" data-sort="name" data-first="asc">Driver</th><th class="l" data-sort="sigr">Signal</th><th class="ph" data-sort="latest_month">Latest</th>
-      ${hasLatest ? `<th class="ph" data-sort="dw" title="Newest daily or weekly value vs last month's average">Daily/weekly</th>` : ""}
-      <th class="ph" data-sort="m1">1 mo</th><th class="ph" data-sort="m3">3 mo</th><th data-sort="m12">12 mo</th>
-      <th class="ph" data-sort="f6">6-mo forecast</th><th class="ph" data-sort="mape">Error, 3 mo ahead</th><th class="ph" data-sort="hit">80% range hit rate</th><th class="l ph">24 mo</th></tr></thead><tbody></tbody></table></div>
+      ${hasLatest ? `<th class="ph pm" data-sort="dw" title="Newest daily or weekly value vs last month's average">Daily/weekly</th>` : ""}
+      <th class="ph pm" data-sort="m1">1 mo</th><th class="ph pt" data-sort="m3">3 mo</th><th data-sort="m12">12 mo</th>
+      <th class="ph" data-sort="f6">6-mo forecast</th><th class="ph pm" data-sort="mape">Error, 3 mo ahead</th><th class="l ph pt">24 mo</th></tr></thead><tbody></tbody></table></div>
   </div>
   <div class="card" id="detail" aria-live="polite"></div>
   ${X.spot.length ? `<div class="card"><div class="head"><h2>Latest spot prices</h2><span class="note">Daily, weekly or monthly from the publishing agency · + means the price rose</span></div>${spotTable(X.spot)}${(D.moves || []).length ? `<p class="note">Large move since ${monthName(D.moves[0].prev_month)}: ${D.moves.map(m => `${esc(m.name)} ${pct(m.vs_prev_month)}`).join(", ")}. See Buying notes.</p>` : ""}</div>` : ""}
@@ -825,14 +840,14 @@ function industry() {
   </div>
   <div class="two">
     <details class="card fold"><summary><span class="head"><h2>Lead/lag</h2><span class="note">Monthly changes, 2018 on</span></span></summary><div id="ll"></div></details>
-    <details class="card fold"><summary><span class="head"><h2>Correlation of 12-mo changes</h2><span class="note">Since Jan 2019</span></span></summary><div class="scroll" id="corr"></div></details>
+    <details class="card fold"><summary><span class="head"><h2>Correlation of 12-mo changes</h2><span class="note">Since Jan 2019</span></span></summary><div class="scroll dw-scroll" id="corr"></div></details>
   </div>
   ${methodHTML(d.series)}`;
 
   /* driver table */
   let selId = (hashId() && d.series.includes(hashId())) ? hashId() : S.slice().sort((a, b) => (b.cost_change.m3 ?? -99) - (a.cost_change.m3 ?? -99))[0].id;
   const tb = document.querySelector("#drv tbody");
-  const rows = S.map(s => ({ s, sort: { name: s.name, sigr: 4 - ORDER.indexOf(s.signal), latest_month: s.latest_month, m1: s.cost_change.m1, m3: s.cost_change.m3, m12: s.cost_change.m12, f6: s.forecast_6m_cost, mape: s.backtest[s.backtest.chosen].h3, hit: s.backtest.coverage80.h3, dw: LT[s.id] ? LT[s.id].vs_prev_month * s.direction : null } }));
+  const rows = S.map(s => ({ s, sort: { name: s.name, sigr: 4 - ORDER.indexOf(s.signal), latest_month: s.latest_month, m1: s.cost_change.m1, m3: s.cost_change.m3, m12: s.cost_change.m12, f6: s.forecast_6m_cost, mape: s.backtest[s.backtest.chosen].h3, dw: LT[s.id] ? LT[s.id].vs_prev_month * s.direction : null } }));
   sortable(document.getElementById("drv"), rows, r => {
     tb.innerHTML = r.map(({ s }) => {
       const b = s.backtest, f = s.forecast[5], ch = b.chosen, beat = ch === "ets";
@@ -840,12 +855,11 @@ function industry() {
         <td class="l"><span class="nm">${esc(s.name)}</span><br><span class="id">${esc(s.id)} · ${esc(s.group)}</span></td>
         <td class="l">${sig(s.signal)}${rangeTag(LT[s.id])}</td>
         <td class="ph">${fmt(s, s.latest)}<br><span class="rng">${mLabel(s.latest_month)}</span>${prelimTag(s.fresh)}${stateTag(s.fresh)}</td>
-        ${hasLatest ? (LT[s.id] ? `<td class="ph">${fmt(s, LT[s.id].latest)} <span class="rng">${dLabel(LT[s.id].latest_date)}</span><br><span class="${cls(LT[s.id].vs_prev_month === null ? null : LT[s.id].vs_prev_month * s.direction)}">${pct(LT[s.id].vs_prev_month)}</span> <span class="rng">vs ${mLabel(LT[s.id].prev_month)} avg</span></td>` : `<td class="fl ph">—</td>`) : ""}
-        ${["m1", "m3", "m12"].map(k => `<td class="${k === "m12" ? "" : "ph "}${cls(s.cost_change[k])}">${pct(s.change[k])}</td>`).join("")}
+        ${hasLatest ? (LT[s.id] ? `<td class="ph pm">${fmt(s, LT[s.id].latest)} <span class="rng">${dLabel(LT[s.id].latest_date)}</span><br><span class="${cls(LT[s.id].vs_prev_month === null ? null : LT[s.id].vs_prev_month * s.direction)}">${pct(LT[s.id].vs_prev_month)}</span> <span class="rng">vs ${mLabel(LT[s.id].prev_month)} avg</span></td>` : `<td class="fl ph pm">—</td>`) : ""}
+        ${["m1", "m3", "m12"].map(k => `<td class="${k === "m12" ? "" : k === "m1" ? "ph pm " : "ph pt "}${cls(s.cost_change[k])}">${pct(s.change[k])}</td>`).join("")}
         <td class="ph">${beat ? `<span class="${cls(s.forecast_6m_cost)}">${fmt(s, f.mid)} (${pct(s.forecast_6m_pct)})</span>` : `<span class="fl">${fmt(s, f.mid)} (flat)</span>`}<br><span class="rng">${fmt(s, f.lo)} – ${fmt(s, f.hi)} by ${mLabel(f.month)}</span></td>
-        <td class="ph"><span class="${beat ? "better" : ""}">${b[ch].h3.toFixed(1)}%</span><br><span class="rng">${beat ? "model; naive " + b.naive.h3.toFixed(1) + "%" : "naive; model " + b.ets.h3.toFixed(1) + "%"}</span></td>
-        <td class="ph">${b.coverage80.h3 === null ? "—" : b.coverage80.h3.toFixed(0) + "%"}<br><span class="rng">${b.coverage80.n3} tests</span></td>
-        <td class="l ph">${spark(s)}</td></tr>`;
+        <td class="ph pm"><span class="${beat ? "better" : ""}">${b[ch].h3.toFixed(1)}%</span><br><span class="rng">${beat ? "model; naive " + b.naive.h3.toFixed(1) + "%" : "naive; model " + b.ets.h3.toFixed(1) + "%"}</span></td>
+        <td class="l ph pt">${spark(s)}</td></tr>`;
     }).join("");
   }, ["sigr", -1]);
   const detailEl = document.getElementById("detail");
@@ -894,7 +908,7 @@ function industry() {
       const rl = (b1.lo ?? b1.v) / b0.v, rh = (b1.hi ?? b1.v) / b0.v;
       factor += w / 100 * adj;
       flo += w / 100 * (s.direction < 0 ? 1 / rh : rl); fhi += w / 100 * (s.direction < 0 ? 1 / rl : rh);
-      lines.push(`<tr><td class="l">${esc(s.name)}</td><td>${w}%</td><td class="${cls((adj - 1) * 100)}">${pct((adj - 1) * 100)}</td><td>${P0 ? money(P0 * w / 100 * (adj - 1)) : "—"}</td></tr>`);
+      lines.push(`<tr><td class="l w">${esc(s.name)}</td><td>${w}%</td><td class="${cls((adj - 1) * 100)}">${pct((adj - 1) * 100)}</td><td>${P0 ? money(P0 * w / 100 * (adj - 1)) : "—"}</td></tr>`);
     }
     const P1 = P0 * factor, isF = z > last;
     out.innerHTML = isNaN(factor) ? `<table class="t">${lines.join("")}</table>` : `
@@ -902,7 +916,7 @@ function industry() {
       <div class="big">$${Math.round(P1).toLocaleString("en-US")}</div>
       <div class="${cls((factor - 1) * 100)}"><b>${pct((factor - 1) * 100, 2)}</b> vs. base of $${Math.round(P0).toLocaleString("en-US")} (${mLabel(a, true)})</div>
       ${isF ? `<div class="note">If every indexed component lands at its 80% range edge: $${Math.round(P0 * flo).toLocaleString("en-US")} to $${Math.round(P0 * fhi).toLocaleString("en-US")}. Treat as a stress test, since inputs rarely all hit their extremes together.</div>` : ""}
-      <div class="scroll"><table class="t"><thead><tr><th class="l">Component</th><th>Weight</th><th>Index change</th><th>$ impact</th></tr></thead><tbody>${lines.join("")}
+      <div class="scroll dw-scroll"><table class="t"><thead><tr><th class="l">Component</th><th>Weight</th><th class="w">Index change</th><th class="w">$ impact</th></tr></thead><tbody>${lines.join("")}
       <tr><td class="l">Fixed share</td><td>${fixed}%</td><td>0.0%</td><td>$0</td></tr></tbody></table></div>
       <div class="formula">P₁ = P₀ × [ F + Σ wᵢ × Iᵢ(${z}) / Iᵢ(${a}) ]</div>
       ${anyEst ? `<div class="note">Not every value here is published. ${estNotes.join(". ")}.</div>` : ""}`;
@@ -915,8 +929,8 @@ function industry() {
   drawComps();
 
   /* lead/lag */
-  document.getElementById("ll").innerHTML = d.leadlag.length ? `<div class="scroll"><table class="t"><thead><tr><th class="l">Leads</th><th class="l">Follows</th><th>Lag</th><th>r (lagged)</th><th>r (same month)</th></tr></thead><tbody>
-    ${d.leadlag.map(l => `<tr><td class="l">${esc(D.series[l.lead].name)}</td><td class="l">${esc(D.series[l.follow].name)}</td><td>${l.lag} mo</td><td><b>${l.r.toFixed(2)}</b></td><td>${l.r0.toFixed(2)}</td></tr>`).join("")}
+  document.getElementById("ll").innerHTML = d.leadlag.length ? `<div class="scroll dw-scroll"><table class="t"><thead><tr><th class="l">Leads</th><th class="l">Follows</th><th>Lag</th><th class="w">r (lagged)</th><th class="ph w">r (same month)</th></tr></thead><tbody>
+    ${d.leadlag.map(l => `<tr><td class="l w">${esc(D.series[l.lead].name)}</td><td class="l w">${esc(D.series[l.follow].name)}</td><td>${l.lag} mo</td><td><b>${l.r.toFixed(2)}</b></td><td class="ph">${l.r0.toFixed(2)}</td></tr>`).join("")}
     </tbody></table></div><p class="note">In the first row, monthly moves in "${esc(D.series[d.leadlag[0].lead].name)}" have tended to show up in "${esc(D.series[d.leadlag[0].follow].name)}" about ${d.leadlag[0].lag} month${d.leadlag[0].lag > 1 ? "s" : ""} later (n = ${d.leadlag[0].n}). It shows what happened before and does not prove that one causes the other.</p>`
     : `<p class="note">No driver pair showed a lagged relationship stronger than its same-month one and the significance screen.</p>`;
 
