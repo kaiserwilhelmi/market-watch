@@ -23,7 +23,7 @@
    "ok": true
   },
   "spot": {
-   "checked": "2026-12-25T15:16:31Z",
+   "checked": "2026-12-25T20:42:49Z",
    "failed": [
     "BRENT",
     "DIESEL_R10",
@@ -37,6 +37,7 @@
     "HH",
     "JET",
     "NG_IND",
+    "STEO",
     "ULSD_GULF",
     "ULSD_NYH",
     "WTI"
@@ -44,7 +45,7 @@
    "ok": true
   },
   "steo": {
-   "checked": "2026-12-24T20:44:48Z",
+   "checked": "2026-12-25T20:42:49Z",
    "failed": [
     "BRENT",
     "DIESEL_R10",
@@ -87,7 +88,7 @@
    "ok": true
   }
  },
- "run": "2026-12-25T15:16:31Z",
+ "run": "2026-12-25T20:42:49Z",
  "schema": 1,
  "series": {
   "APU0000708111": {
