@@ -23,7 +23,7 @@
    "ok": true
   },
   "spot": {
-   "checked": "2026-12-25T20:42:49Z",
+   "checked": "2026-12-26T00:41:53Z",
    "failed": [
     "BRENT",
     "DIESEL_R10",
@@ -37,7 +37,6 @@
     "HH",
     "JET",
     "NG_IND",
-    "STEO",
     "ULSD_GULF",
     "ULSD_NYH",
     "WTI"
@@ -88,7 +87,7 @@
    "ok": true
   }
  },
- "run": "2026-12-25T20:42:49Z",
+ "run": "2026-12-26T00:41:53Z",
  "schema": 1,
  "series": {
   "APU0000708111": {
@@ -1500,11 +1499,11 @@
   },
   "FRB": {
    "api": "H.10 Data Download Program",
-   "checked": "2026-12-25T00:55:20Z",
+   "checked": "2026-12-26T00:41:53Z",
    "error": null,
    "fails": 0,
    "keyed": false,
-   "last_ok": "2026-12-25T00:55:20Z",
+   "last_ok": "2026-12-26T00:41:53Z",
    "missing": [],
    "name": "Board of Governors of the Federal Reserve System",
    "next_check": "2027-01-01T21:30:00Z",
