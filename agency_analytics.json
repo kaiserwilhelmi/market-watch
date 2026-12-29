@@ -4318,22 +4318,18 @@
    "source": "https://mymarketnews.ams.usda.gov/viewReport/2453",
    "publisher": "USDA Agricultural Marketing Service, Livestock Mandatory Reporting",
    "publisher_url": "https://mpr.datamart.ams.usda.gov/",
-   "latest": 360.47,
-   "latest_date": "2026-12-28",
+   "latest": 361.54,
+   "latest_date": "2026-12-29",
    "move_threshold": 10.0,
    "large_move": false,
-   "chg_short": -0.2766481312418745,
-   "short_from": "2026-11-30",
-   "chg_year": 3.188961726734041,
-   "year_from": "2025-12-29",
+   "chg_short": -0.5446742957746387,
+   "short_from": "2026-12-01",
+   "chg_year": 3.831131533601395,
+   "year_from": "2025-12-30",
    "prev_month": "2026-11",
    "prev_month_avg": 358.95750000000004,
-   "vs_prev_month": 0.421359074542238,
+   "vs_prev_month": 0.7194445024828688,
    "series": [
-    [
-     "2026-06-30",
-     393.16
-    ],
     [
      "2026-07-01",
      391.26
@@ -4833,6 +4829,10 @@
     [
      "2026-12-28",
      360.47
+    ],
+    [
+     "2026-12-29",
+     361.54
     ]
    ]
   },
@@ -4845,22 +4845,18 @@
    "source": "https://mymarketnews.ams.usda.gov/viewReport/2453",
    "publisher": "USDA Agricultural Marketing Service, Livestock Mandatory Reporting",
    "publisher_url": "https://mpr.datamart.ams.usda.gov/",
-   "latest": 352.17,
-   "latest_date": "2026-12-28",
+   "latest": 341.82,
+   "latest_date": "2026-12-29",
    "move_threshold": 10.0,
    "large_move": false,
-   "chg_short": -0.6264285109624956,
-   "short_from": "2026-11-30",
-   "chg_year": 1.8951449568890721,
-   "year_from": "2025-12-29",
+   "chg_short": -2.0965801684138197,
+   "short_from": "2026-12-01",
+   "chg_year": -0.39048840191165946,
+   "year_from": "2025-12-30",
    "prev_month": "2026-11",
    "prev_month_avg": 349.59250000000003,
-   "vs_prev_month": 0.7372869841315133,
+   "vs_prev_month": -2.223302845455788,
    "series": [
-    [
-     "2026-06-30",
-     371.68
-    ],
     [
      "2026-07-01",
      369.69
@@ -5360,6 +5356,10 @@
     [
      "2026-12-28",
      352.17
+    ],
+    [
+     "2026-12-29",
+     341.82
     ]
    ]
   },

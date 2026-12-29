@@ -22,7 +22,7 @@
    "ok": true
   },
   "spot": {
-   "checked": "2026-12-29T16:39:05Z",
+   "checked": "2026-12-29T22:29:40Z",
    "failed": [
     "BRENT",
     "DIESEL_R10",
@@ -36,6 +36,7 @@
     "HH",
     "JET",
     "NG_IND",
+    "STEO",
     "ULSD_GULF",
     "ULSD_NYH",
     "WTI"
@@ -43,7 +44,7 @@
    "ok": true
   },
   "steo": {
-   "checked": "2026-12-29T01:02:12Z",
+   "checked": "2026-12-29T22:29:40Z",
    "failed": [
     "BRENT",
     "DIESEL_R10",
@@ -86,7 +87,7 @@
    "ok": true
   }
  },
- "run": "2026-12-29T16:39:05Z",
+ "run": "2026-12-29T22:29:40Z",
  "schema": 1,
  "series": {
   "APU0000708111": {
@@ -1498,11 +1499,11 @@
   },
   "FRB": {
    "api": "H.10 Data Download Program",
-   "checked": "2026-12-29T01:02:12Z",
+   "checked": "2026-12-29T22:29:40Z",
    "error": null,
    "fails": 0,
    "keyed": false,
-   "last_ok": "2026-12-29T01:02:12Z",
+   "last_ok": "2026-12-29T22:29:40Z",
    "missing": [],
    "name": "Board of Governors of the Federal Reserve System",
    "next_check": "2027-01-01T21:30:00Z",
@@ -1527,5 +1528,5 @@
    "url": "https://www.worldbank.org/en/research/commodity-markets"
   }
  },
- "version": "30b65965999c"
+ "version": "16ffd52d40e7"
 }
