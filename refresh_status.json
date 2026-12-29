@@ -1,6 +1,6 @@
 {
  "agency": {
-  "checked": "2026-12-29 01:02 UTC",
+  "checked": "2026-12-29 16:40 UTC",
   "failed": [
    "BRENT",
    "DIESEL_R10",
@@ -14,11 +14,10 @@
    "HH",
    "JET",
    "NG_IND",
-   "STEO",
    "ULSD_GULF",
    "ULSD_NYH",
    "WTI"
   ],
-  "tried": 21
+  "tried": 27
  }
 }
