@@ -4318,22 +4318,18 @@
    "source": "https://mymarketnews.ams.usda.gov/viewReport/2453",
    "publisher": "USDA Agricultural Marketing Service, Livestock Mandatory Reporting",
    "publisher_url": "https://mpr.datamart.ams.usda.gov/",
-   "latest": 361.54,
-   "latest_date": "2026-12-29",
+   "latest": 361.71,
+   "latest_date": "2026-12-30",
    "move_threshold": 10.0,
    "large_move": false,
-   "chg_short": -0.5446742957746387,
-   "short_from": "2026-12-01",
-   "chg_year": 3.831131533601395,
-   "year_from": "2025-12-30",
+   "chg_short": -1.3903655843624851,
+   "short_from": "2026-12-02",
+   "chg_year": 4.1041876528997046,
+   "year_from": "2025-12-31",
    "prev_month": "2026-11",
    "prev_month_avg": 358.95750000000004,
-   "vs_prev_month": 0.7194445024828688,
+   "vs_prev_month": 0.7668038695388457,
    "series": [
-    [
-     "2026-07-01",
-     391.26
-    ],
     [
      "2026-07-02",
      387.07
@@ -4833,6 +4829,10 @@
     [
      "2026-12-29",
      361.54
+    ],
+    [
+     "2026-12-30",
+     361.71
     ]
    ]
   },
@@ -4845,22 +4845,18 @@
    "source": "https://mymarketnews.ams.usda.gov/viewReport/2453",
    "publisher": "USDA Agricultural Marketing Service, Livestock Mandatory Reporting",
    "publisher_url": "https://mpr.datamart.ams.usda.gov/",
-   "latest": 341.82,
-   "latest_date": "2026-12-29",
+   "latest": 343.67,
+   "latest_date": "2026-12-30",
    "move_threshold": 10.0,
    "large_move": false,
-   "chg_short": -2.0965801684138197,
-   "short_from": "2026-12-01",
-   "chg_year": -0.39048840191165946,
-   "year_from": "2025-12-30",
+   "chg_short": -2.210903710448431,
+   "short_from": "2026-12-02",
+   "chg_year": 0.376774344295816,
+   "year_from": "2025-12-31",
    "prev_month": "2026-11",
    "prev_month_avg": 349.59250000000003,
-   "vs_prev_month": -2.223302845455788,
+   "vs_prev_month": -1.6941152913749646,
    "series": [
-    [
-     "2026-07-01",
-     369.69
-    ],
     [
      "2026-07-02",
      367.43
@@ -5360,6 +5356,10 @@
     [
      "2026-12-29",
      341.82
+    ],
+    [
+     "2026-12-30",
+     343.67
     ]
    ]
   },
