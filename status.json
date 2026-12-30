@@ -22,7 +22,7 @@
    "ok": true
   },
   "spot": {
-   "checked": "2026-12-29T22:29:40Z",
+   "checked": "2026-12-30T02:59:00Z",
    "failed": [
     "BRENT",
     "DIESEL_R10",
@@ -36,7 +36,6 @@
     "HH",
     "JET",
     "NG_IND",
-    "STEO",
     "ULSD_GULF",
     "ULSD_NYH",
     "WTI"
@@ -87,7 +86,7 @@
    "ok": true
   }
  },
- "run": "2026-12-29T22:29:40Z",
+ "run": "2026-12-30T02:59:00Z",
  "schema": 1,
  "series": {
   "APU0000708111": {
@@ -1528,5 +1527,5 @@
    "url": "https://www.worldbank.org/en/research/commodity-markets"
   }
  },
- "version": "16ffd52d40e7"
+ "version": "9cdc9abf5056"
 }
