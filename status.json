@@ -22,7 +22,7 @@
    "ok": true
   },
   "spot": {
-   "checked": "2027-01-01T00:59:20Z",
+   "checked": "2027-01-01T16:40:09Z",
    "failed": [
     "BRENT",
     "DIESEL_R10",
@@ -65,7 +65,7 @@
    "ok": true
   },
   "usa": {
-   "checked": "2026-12-31T19:46:49Z",
+   "checked": "2027-01-01T16:40:09Z",
    "failed": [
     "BRENT",
     "DIESEL_R10",
@@ -79,7 +79,6 @@
     "HH",
     "JET",
     "NG_IND",
-    "STEO",
     "ULSD_GULF",
     "ULSD_NYH",
     "WTI"
@@ -87,7 +86,7 @@
    "ok": true
   }
  },
- "run": "2027-01-01T00:59:20Z",
+ "run": "2027-01-01T16:40:09Z",
  "schema": 1,
  "series": {
   "APU0000708111": {
@@ -255,7 +254,7 @@
    "period": "2026-11",
    "preliminary": false,
    "src": "EIA",
-   "state": "current",
+   "state": "failed",
    "tracked_since": null,
    "value": "89.38"
   },
@@ -359,7 +358,7 @@
    "period": "2026-11",
    "preliminary": false,
    "src": "EIA",
-   "state": "current",
+   "state": "failed",
    "tracked_since": null,
    "value": "3.799"
   },
@@ -372,7 +371,7 @@
    "period": "2026-11",
    "preliminary": false,
    "src": "EIA",
-   "state": "current",
+   "state": "failed",
    "tracked_since": null,
    "value": "5.905"
   },
@@ -385,7 +384,7 @@
    "period": "2026-11",
    "preliminary": false,
    "src": "EIA",
-   "state": "current",
+   "state": "failed",
    "tracked_since": null,
    "value": "3.03"
   },
@@ -775,7 +774,7 @@
    "period": "2026-11",
    "preliminary": false,
    "src": "WB",
-   "state": "current",
+   "state": "due",
    "tracked_since": null,
    "value": "3093"
   },
@@ -788,7 +787,7 @@
    "period": "2026-11",
    "preliminary": false,
    "src": "WB",
-   "state": "current",
+   "state": "due",
    "tracked_since": null,
    "value": "7.02"
   },
@@ -801,7 +800,7 @@
    "period": "2026-11",
    "preliminary": false,
    "src": "WB",
-   "state": "current",
+   "state": "due",
    "tracked_since": null,
    "value": "7.05"
   },
@@ -814,7 +813,7 @@
    "period": "2026-11",
    "preliminary": false,
    "src": "WB",
-   "state": "current",
+   "state": "due",
    "tracked_since": null,
    "value": "13109"
   },
@@ -827,7 +826,7 @@
    "period": "2026-11",
    "preliminary": false,
    "src": "WB",
-   "state": "current",
+   "state": "due",
    "tracked_since": null,
    "value": "211.8"
   },
@@ -840,7 +839,7 @@
    "period": "2026-11",
    "preliminary": false,
    "src": "WB",
-   "state": "current",
+   "state": "due",
    "tracked_since": null,
    "value": "15646"
   },
@@ -853,7 +852,7 @@
    "period": "2026-11",
    "preliminary": false,
    "src": "WB",
-   "state": "current",
+   "state": "due",
    "tracked_since": null,
    "value": "508"
   },
@@ -866,7 +865,7 @@
    "period": "2026-11",
    "preliminary": false,
    "src": "WB",
-   "state": "current",
+   "state": "due",
    "tracked_since": null,
    "value": "1420"
   },
@@ -879,7 +878,7 @@
    "period": "2026-11",
    "preliminary": false,
    "src": "WB",
-   "state": "current",
+   "state": "due",
    "tracked_since": null,
    "value": "0.39"
   },
@@ -892,7 +891,7 @@
    "period": "2026-11",
    "preliminary": false,
    "src": "WB",
-   "state": "current",
+   "state": "due",
    "tracked_since": null,
    "value": "281"
   },
@@ -1484,9 +1483,9 @@
   },
   "EIA": {
    "api": "EIA Open Data API v2",
-   "checked": "2026-12-27T15:45:19Z",
+   "checked": "2027-01-01T16:40:09Z",
    "error": "HTTP 403: <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don't have permission to access \"http&#58;&#47;&#47;api&#45;a&#46;eia&#46;gov&#47;v2&#47;petroleum&#47;pri&",
-   "fails": 2,
+   "fails": 3,
    "keyed": true,
    "last_ok": "2026-12-13T16:38:43Z",
    "missing": [],
@@ -1514,19 +1513,19 @@
   },
   "WB": {
    "api": "Commodity Price Data (The Pink Sheet), monthly workbook",
-   "checked": "2026-12-27T15:45:19Z",
+   "checked": "2027-01-01T16:40:09Z",
    "error": null,
    "fails": 0,
    "keyed": false,
-   "last_ok": "2026-12-27T15:45:19Z",
+   "last_ok": "2027-01-01T16:40:09Z",
    "missing": [],
    "name": "World Bank",
-   "next_check": "2027-01-01T16:00:00Z",
+   "next_check": "2027-01-01T23:00:00Z",
    "ok": true,
    "rights": "Creative Commons Attribution 4.0 (CC BY 4.0)",
    "series": 10,
    "url": "https://www.worldbank.org/en/research/commodity-markets"
   }
  },
- "version": "809f11e7aa3a"
+ "version": "625328139a72"
 }
