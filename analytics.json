@@ -1,5 +1,5 @@
 {
- "built": "2026-12-25 04:38 UTC",
+ "built": "2027-01-01 22:33 UTC",
  "series": {
   "PCU336413336413": {
    "id": "PCU336413336413",
@@ -39462,90 +39462,90 @@
    "publisher_url": "https://www.federalreserve.gov/releases/h10/",
    "source": "https://www.federalreserve.gov/releases/h10/",
    "code": "H10 MXN",
-   "latest_month": "2026-11",
-   "latest": 18.8983,
+   "latest_month": "2026-12",
+   "latest": 19.847,
    "change": {
-    "m1": 2.4498005030791914,
-    "m3": 10.769654590320554,
-    "m12": 2.600533136438399
+    "m1": 5.0200282565098675,
+    "m3": 14.92515706882076,
+    "m12": 9.829116585873354
    },
    "cost_change": {
-    "m1": -2.4498005030791914,
-    "m3": -10.769654590320554,
-    "m12": -2.600533136438399
+    "m1": -5.0200282565098675,
+    "m3": -14.92515706882076,
+    "m12": -9.829116585873354
    },
    "signal": "Opportunity",
    "low": 16.7693,
    "high": 24.1798,
-   "range_pct": 28.729505431482334,
+   "range_pct": 41.5316105525943,
    "forecast": [
     {
-     "month": "2026-12",
-     "mid": 18.898300000000003,
-     "lo": 18.452583404165836,
-     "hi": 19.36127064847341
-    },
-    {
      "month": "2027-01",
-     "mid": 18.898300000000003,
-     "lo": 18.1468555736455,
-     "hi": 19.695098253013185
+     "mid": 19.847,
+     "lo": 19.380828154544414,
+     "hi": 20.37435238181834
     },
     {
      "month": "2027-02",
-     "mid": 18.898300000000003,
-     "lo": 17.934226554887907,
-     "hi": 20.107014307564253
+     "mid": 19.847,
+     "lo": 19.062904113109216,
+     "hi": 20.87629601090433
     },
     {
      "month": "2027-03",
-     "mid": 18.898300000000003,
-     "lo": 17.662167572081014,
-     "hi": 20.075758271173346
+     "mid": 19.847,
+     "lo": 18.84064477928932,
+     "hi": 21.232757522423654
     },
     {
      "month": "2027-04",
-     "mid": 18.898300000000003,
-     "lo": 17.466981468155318,
-     "hi": 20.194834046913453
+     "mid": 19.847,
+     "lo": 18.5518821168601,
+     "hi": 21.184279864550856
     },
     {
      "month": "2027-05",
-     "mid": 18.898300000000003,
-     "lo": 17.267837873311294,
-     "hi": 20.42307550731522
+     "mid": 19.847,
+     "lo": 18.347382033798894,
+     "hi": 21.38225261846406
+    },
+    {
+     "month": "2027-06",
+     "mid": 19.847,
+     "lo": 18.134726399031802,
+     "hi": 21.840357937051564
     }
    ],
-   "forecast_6m_pct": 2.220446049250313e-14,
-   "forecast_6m_cost": -2.220446049250313e-14,
+   "forecast_6m_pct": 0.0,
+   "forecast_6m_cost": -0.0,
    "backtest": {
     "ets": {
-     "h1": 1.7324080802569937,
-     "h3": 3.7700897807662987,
-     "h6": 6.342115109327419,
-     "avg": 4.147056758058094
+     "h1": 1.7840532126743796,
+     "h3": 3.9336695316212382,
+     "h6": 6.458678268737033,
+     "avg": 4.263078013029657
     },
     "naive": {
-     "h1": 1.719786899953581,
-     "h3": 3.742446905593529,
-     "h6": 6.23216385771982,
-     "avg": 4.09427434090724
+     "h1": 1.771656062945914,
+     "h3": 3.9046294054584476,
+     "h6": 6.347014916388856,
+     "avg": 4.209348194670807
     },
-    "n_origins_h3": 56,
-    "n_origins_h6": 53,
+    "n_origins_h3": 57,
+    "n_origins_h6": 54,
     "coverage80": {
-     "h3": 60.46511627906976,
-     "n3": 43,
-     "h6": 64.86486486486487,
-     "n6": 37
+     "h3": 59.09090909090909,
+     "n3": 44,
+     "h6": 63.1578947368421,
+     "n6": 38
     },
     "chosen": "naive"
    },
    "context": {
     "window_start": "2004-01",
-    "p3": 4.779411764705882,
-    "p12": 41.44486692015209,
-    "level_pct": 27.27272727272727,
+    "p3": 2.93040293040293,
+    "p12": 24.62121212121212,
+    "level_pct": 16.666666666666664,
     "level_basis": "nominal",
     "outlook": null,
     "outlook_source": null,
@@ -39554,9 +39554,9 @@
     "stance": "fall_fx",
     "action": "A stronger dollar lowers the cost of buying in this currency. Consider locking in part of known foreign-currency spend with forwards.",
     "reasons": [
-     "3-month move -10.8% (cost terms) is at the 4th percentile of 3-month moves since 2004.",
-     "12-month move -2.6% is at the 41st percentile of 12-month moves.",
-     "Price level in cost terms is at the 27th percentile of monthly levels since 2004.",
+     "3-month move -14.9% (cost terms) is at the 2nd percentile of 3-month moves since 2004.",
+     "12-month move -9.8% is at the 24th percentile of 12-month moves.",
+     "Price level in cost terms is at the 16th percentile of monthly levels since 2004.",
      "No forecast beat \"no change\" in backtests, so no direction is assumed."
     ]
    },
@@ -39989,6 +39989,10 @@
     [
      "2026-11",
      18.8983
+    ],
+    [
+     "2026-12",
+     19.847
     ]
    ]
   },
@@ -40002,90 +40006,90 @@
    "publisher_url": "https://www.federalreserve.gov/releases/h10/",
    "source": "https://www.federalreserve.gov/releases/h10/",
    "code": "H10 JPY",
-   "latest_month": "2026-11",
-   "latest": 158.9532,
+   "latest_month": "2026-12",
+   "latest": 161.3328,
    "change": {
-    "m1": 0.6193392870255332,
-    "m3": 0.06647881365535735,
-    "m12": 2.4571825261004543
+    "m1": 1.4970444130725236,
+    "m3": 3.142687084724094,
+    "m12": 3.4748420613796016
    },
    "cost_change": {
-    "m1": -0.6193392870255332,
-    "m3": -0.06647881365535735,
-    "m12": -2.4571825261004543
+    "m1": -1.4970444130725236,
+    "m3": -3.142687084724094,
+    "m12": -3.4748420613796016
    },
    "signal": "Stable",
    "low": 103.7883,
    "high": 162.3295,
-   "range_pct": 94.23260882933731,
+   "range_pct": 98.29743838527395,
    "forecast": [
     {
-     "month": "2026-12",
-     "mid": 158.95319999999995,
-     "lo": 155.35593322489922,
-     "hi": 163.2890665073508
-    },
-    {
      "month": "2027-01",
-     "mid": 158.95319999999995,
-     "lo": 153.1464137833592,
-     "hi": 166.93307644226186
+     "mid": 161.33280000000005,
+     "lo": 157.70073000969109,
+     "hi": 165.7319290953551
     },
     {
      "month": "2027-02",
-     "mid": 158.95319999999995,
-     "lo": 151.7964271794112,
-     "hi": 168.97595052066018
+     "mid": 161.33280000000005,
+     "lo": 155.45670202199855,
+     "hi": 169.27402382937177
     },
     {
      "month": "2027-03",
-     "mid": 158.95319999999995,
-     "lo": 151.03213669980263,
-     "hi": 172.88911202537676
+     "mid": 161.33280000000005,
+     "lo": 154.13753662539466,
+     "hi": 171.37425636105243
     },
     {
      "month": "2027-04",
-     "mid": 158.95319999999995,
-     "lo": 151.59279217783745,
-     "hi": 176.1445401192377
+     "mid": 161.33280000000005,
+     "lo": 153.30812771327516,
+     "hi": 175.31755552835025
     },
     {
      "month": "2027-05",
-     "mid": 158.95319999999995,
-     "lo": 152.25657381233106,
-     "hi": 177.86192949099907
+     "mid": 161.33280000000005,
+     "lo": 154.1819161613447,
+     "hi": 178.76178762176718
+    },
+    {
+     "month": "2027-06",
+     "mid": 161.33280000000005,
+     "lo": 154.6546823360997,
+     "hi": 180.4664070371558
     }
    ],
-   "forecast_6m_pct": -3.3306690738754696e-14,
-   "forecast_6m_cost": 3.3306690738754696e-14,
+   "forecast_6m_pct": 4.440892098500626e-14,
+   "forecast_6m_cost": -4.440892098500626e-14,
    "backtest": {
     "ets": {
-     "h1": 1.8346097756327153,
-     "h3": 4.169506040008367,
-     "h6": 6.1782875338843795,
-     "avg": 4.341022891647269
+     "h1": 1.8245880767074107,
+     "h3": 4.138040795684725,
+     "h6": 6.085395983008152,
+     "avg": 4.289577055841606
     },
     "naive": {
-     "h1": 1.9723536599956046,
-     "h3": 4.375105532354344,
-     "h6": 5.378799908916887,
-     "avg": 4.185299542713957
+     "h1": 1.9639233192092143,
+     "h3": 4.351804234595572,
+     "h6": 5.285652579648247,
+     "avg": 4.137146614445288
     },
-    "n_origins_h3": 56,
-    "n_origins_h6": 53,
+    "n_origins_h3": 57,
+    "n_origins_h6": 54,
     "coverage80": {
-     "h3": 83.72093023255815,
-     "n3": 43,
-     "h6": 83.78378378378379,
-     "n6": 37
+     "h3": 84.0909090909091,
+     "n3": 44,
+     "h6": 84.21052631578947,
+     "n6": 38
     },
     "chosen": "naive"
    },
    "context": {
     "window_start": "2004-01",
-    "p3": 55.14705882352941,
-    "p12": 42.20532319391635,
-    "level_pct": 1.4545454545454546,
+    "p3": 24.90842490842491,
+    "p12": 38.63636363636363,
+    "level_pct": 0.7246376811594203,
     "level_basis": "nominal",
     "outlook": null,
     "outlook_source": null,
@@ -40094,9 +40098,9 @@
     "stance": "stable",
     "action": "No unusual move. Review at the normal contract cycle.",
     "reasons": [
-     "3-month move -0.1% (cost terms) is at the 55th percentile of 3-month moves since 2004.",
-     "12-month move -2.5% is at the 42nd percentile of 12-month moves.",
-     "Price level in cost terms is at the 1st percentile of monthly levels since 2004.",
+     "3-month move -3.1% (cost terms) is at the 24th percentile of 3-month moves since 2004.",
+     "12-month move -3.5% is at the 38th percentile of 12-month moves.",
+     "Price level in cost terms is at the 0th percentile of monthly levels since 2004.",
      "No forecast beat \"no change\" in backtests, so no direction is assumed."
     ]
    },
@@ -40529,6 +40533,10 @@
     [
      "2026-11",
      158.9532
+    ],
+    [
+     "2026-12",
+     161.3328
     ]
    ]
   },
@@ -40542,101 +40550,101 @@
    "publisher_url": "https://www.federalreserve.gov/releases/h10/",
    "source": "https://www.federalreserve.gov/releases/h10/",
    "code": "H10/H10/RXI$US_N.B.EU",
-   "latest_month": "2026-11",
-   "latest": 1.1055,
+   "latest_month": "2026-12",
+   "latest": 1.0774,
    "change": {
-    "m1": -1.2770137524557912,
-    "m3": -4.648956356736244,
-    "m12": -4.351964007613773
+    "m1": -2.541836273179554,
+    "m3": -6.353759235115186,
+    "m12": -7.993168232280112
    },
    "cost_change": {
-    "m1": -1.2770137524557912,
-    "m3": -4.648956356736244,
-    "m12": -4.351964007613773
+    "m1": -2.541836273179554,
+    "m3": -6.353759235115186,
+    "m12": -7.993168232280112
    },
-   "signal": "Stable",
+   "signal": "Opportunity",
    "low": 0.9853,
    "high": 1.234,
-   "range_pct": 48.33132287897063,
+   "range_pct": 37.032569360675495,
    "forecast": [
     {
-     "month": "2026-12",
-     "mid": 1.1055,
-     "lo": 1.081383684692942,
-     "hi": 1.128650230627306
-    },
-    {
      "month": "2027-01",
-     "mid": 1.1055,
-     "lo": 1.0658140620226395,
-     "hi": 1.1385485973989293
+     "mid": 1.0774,
+     "lo": 1.0538666856420256,
+     "hi": 1.099597206002081
     },
     {
      "month": "2027-02",
-     "mid": 1.1055,
-     "lo": 1.0553415377620656,
-     "hi": 1.1433989202488857
+     "mid": 1.0774,
+     "lo": 1.036718387432573,
+     "hi": 1.1092899080715224
     },
     {
      "month": "2027-03",
-     "mid": 1.1055,
-     "lo": 1.0463067636602006,
-     "hi": 1.1576818007302458
+     "mid": 1.0774,
+     "lo": 1.028350753170079,
+     "hi": 1.1136904847850548
     },
     {
      "month": "2027-04",
-     "mid": 1.1055,
-     "lo": 1.0380148852174136,
-     "hi": 1.1813257946838083
+     "mid": 1.0774,
+     "lo": 1.0100029694071255,
+     "hi": 1.1276839767646258
     },
     {
      "month": "2027-05",
-     "mid": 1.1055,
-     "lo": 1.0345495328549374,
-     "hi": 1.1760889884929935
+     "mid": 1.0774,
+     "lo": 1.0118431801326573,
+     "hi": 1.1500533946635791
+    },
+    {
+     "month": "2027-06",
+     "mid": 1.0774,
+     "lo": 1.0077576258611065,
+     "hi": 1.145683464505283
     }
    ],
    "forecast_6m_pct": 0.0,
    "forecast_6m_cost": 0.0,
    "backtest": {
     "ets": {
-     "h1": 1.407758072690567,
-     "h3": 2.821996365631158,
-     "h6": 4.481163744684302,
-     "avg": 3.089346947671835
+     "h1": 1.4176571950063812,
+     "h3": 2.887456632462879,
+     "h6": 4.505933163740163,
+     "avg": 3.123325143599432
     },
     "naive": {
-     "h1": 1.3933799408400704,
-     "h3": 2.768242943690752,
-     "h6": 3.8499679427160274,
-     "avg": 2.855071076557658
+     "h1": 1.4139689365034989,
+     "h3": 2.8387097766522937,
+     "h6": 3.90620835238742,
+     "avg": 2.90473254057947
     },
-    "n_origins_h3": 56,
-    "n_origins_h6": 53,
+    "n_origins_h3": 57,
+    "n_origins_h6": 54,
     "coverage80": {
-     "h3": 72.09302325581395,
-     "n3": 43,
-     "h6": 86.48648648648648,
-     "n6": 37
+     "h3": 70.45454545454545,
+     "n3": 44,
+     "h6": 86.8421052631579,
+     "n6": 38
     },
     "chosen": "naive"
    },
    "context": {
     "window_start": "2004-01",
-    "p3": 12.132352941176471,
-    "p12": 28.517110266159694,
-    "level_pct": 20.727272727272727,
+    "p3": 5.86080586080586,
+    "p12": 18.181818181818183,
+    "level_pct": 9.057971014492754,
     "level_basis": "nominal",
     "outlook": null,
     "outlook_source": null,
     "steo": null,
-    "signal": "Stable",
-    "stance": "stable",
-    "action": "No unusual move. Review at the normal contract cycle.",
+    "signal": "Opportunity",
+    "stance": "fall_fx",
+    "action": "A stronger dollar lowers the cost of buying in this currency. Consider locking in part of known foreign-currency spend with forwards.",
     "reasons": [
-     "3-month move -4.6% (cost terms) is at the 12th percentile of 3-month moves since 2004.",
-     "12-month move -4.4% is at the 28th percentile of 12-month moves.",
-     "Price level in cost terms is at the 20th percentile of monthly levels since 2004.",
+     "3-month move -6.4% (cost terms) is at the 5th percentile of 3-month moves since 2004.",
+     "12-month move -8.0% is at the 18th percentile of 12-month moves.",
+     "Price level in cost terms is at the 9th percentile of monthly levels since 2004.",
      "No forecast beat \"no change\" in backtests, so no direction is assumed."
     ]
    },
@@ -41069,6 +41077,10 @@
     [
      "2026-11",
      1.1055
+    ],
+    [
+     "2026-12",
+     1.0774
     ]
    ]
   },
@@ -41082,101 +41094,101 @@
    "publisher_url": "https://www.federalreserve.gov/releases/h10/",
    "source": "https://www.federalreserve.gov/releases/h10/",
    "code": "H10 TWD",
-   "latest_month": "2026-11",
-   "latest": 32.8942,
+   "latest_month": "2026-12",
+   "latest": 33.0439,
    "change": {
-    "m1": 1.9358837292179798,
-    "m3": 2.720865380711923,
-    "m12": 5.652268873015043
+    "m1": 0.4550954271573815,
+    "m3": 4.114297957344637,
+    "m12": 5.395457430555339
    },
    "cost_change": {
-    "m1": -1.9358837292179798,
-    "m3": -2.720865380711923,
-    "m12": -5.652268873015043
+    "m1": -0.4550954271573815,
+    "m3": -4.114297957344637,
+    "m12": -5.395457430555339
    },
-   "signal": "Stable",
+   "signal": "Opportunity",
    "low": 27.672,
-   "high": 32.979,
-   "range_pct": 98.4021104201997,
+   "high": 33.0439,
+   "range_pct": 100.0,
    "forecast": [
     {
-     "month": "2026-12",
-     "mid": 32.894200000000005,
-     "lo": 32.519457128995484,
-     "hi": 33.53099346565642
-    },
-    {
      "month": "2027-01",
-     "mid": 32.894200000000005,
-     "lo": 32.208437227580575,
-     "hi": 33.84861141777364
+     "mid": 33.043899999999994,
+     "lo": 32.671538315295955,
+     "hi": 33.68204274087336
     },
     {
      "month": "2027-02",
-     "mid": 32.894200000000005,
-     "lo": 32.20469980529303,
-     "hi": 34.19177646360469
+     "mid": 33.043899999999994,
+     "lo": 32.35596487717647,
+     "hi": 33.9921263162918
     },
     {
      "month": "2027-03",
-     "mid": 32.894200000000005,
-     "lo": 31.99300766023189,
-     "hi": 34.51137961893061
+     "mid": 33.043899999999994,
+     "lo": 32.36680650466415,
+     "hi": 34.40363969697926
     },
     {
      "month": "2027-04",
-     "mid": 32.894200000000005,
-     "lo": 31.904033360195474,
-     "hi": 34.85902536062779
+     "mid": 33.043899999999994,
+     "lo": 32.14391769420605,
+     "hi": 34.660902935270734
     },
     {
      "month": "2027-05",
-     "mid": 32.894200000000005,
-     "lo": 31.781368303681074,
-     "hi": 34.971926653065566
+     "mid": 33.043899999999994,
+     "lo": 32.06831188197715,
+     "hi": 35.00617023184544
+    },
+    {
+     "month": "2027-06",
+     "mid": 33.043899999999994,
+     "lo": 31.9922365129569,
+     "hi": 35.12301384513458
     }
    ],
-   "forecast_6m_pct": 2.220446049250313e-14,
-   "forecast_6m_cost": -2.220446049250313e-14,
+   "forecast_6m_pct": -2.220446049250313e-14,
+   "forecast_6m_cost": 2.220446049250313e-14,
    "backtest": {
     "ets": {
-     "h1": 1.2047395812176005,
-     "h3": 3.3224065999558134,
-     "h6": 5.012642490631873,
-     "avg": 3.4167668778178313
+     "h1": 1.1929461214403538,
+     "h3": 3.346814880896449,
+     "h6": 4.995538685284919,
+     "avg": 3.3971808946666697
     },
     "naive": {
-     "h1": 1.1908057549234385,
-     "h3": 2.6760617756801297,
-     "h6": 3.6553291732454545,
-     "avg": 2.7082949975099524
+     "h1": 1.1783011436797133,
+     "h3": 2.6984416168359395,
+     "h6": 3.6674643588017473,
+     "avg": 2.7095260832665917
     },
-    "n_origins_h3": 56,
-    "n_origins_h6": 53,
+    "n_origins_h3": 57,
+    "n_origins_h6": 54,
     "coverage80": {
-     "h3": 86.04651162790698,
-     "n3": 43,
-     "h6": 81.08108108108108,
-     "n6": 37
+     "h3": 84.0909090909091,
+     "n3": 44,
+     "h6": 81.57894736842105,
+     "n6": 38
     },
     "chosen": "naive"
    },
    "context": {
     "window_start": "2004-01",
-    "p3": 13.970588235294118,
-    "p12": 11.406844106463879,
-    "level_pct": 12.0,
+    "p3": 6.593406593406594,
+    "p12": 12.5,
+    "level_pct": 8.695652173913043,
     "level_basis": "nominal",
     "outlook": null,
     "outlook_source": null,
     "steo": null,
-    "signal": "Stable",
-    "stance": "stable",
-    "action": "No unusual move. Review at the normal contract cycle.",
+    "signal": "Opportunity",
+    "stance": "fall_fx",
+    "action": "A stronger dollar lowers the cost of buying in this currency. Consider locking in part of known foreign-currency spend with forwards.",
     "reasons": [
-     "3-month move -2.7% (cost terms) is at the 13th percentile of 3-month moves since 2004.",
-     "12-month move -5.7% is at the 11th percentile of 12-month moves.",
-     "Price level in cost terms is at the 12th percentile of monthly levels since 2004.",
+     "3-month move -4.1% (cost terms) is at the 6th percentile of 3-month moves since 2004.",
+     "12-month move -5.4% is at the 12th percentile of 12-month moves.",
+     "Price level in cost terms is at the 8th percentile of monthly levels since 2004.",
      "No forecast beat \"no change\" in backtests, so no direction is assumed."
     ]
    },
@@ -41609,6 +41621,10 @@
     [
      "2026-11",
      32.8942
+    ],
+    [
+     "2026-12",
+     33.0439
     ]
    ]
   },
@@ -41622,101 +41638,101 @@
    "publisher_url": "https://www.federalreserve.gov/releases/h10/",
    "source": "https://www.federalreserve.gov/releases/h10/",
    "code": "H10 KRW",
-   "latest_month": "2026-11",
-   "latest": 1340.8895,
+   "latest_month": "2026-12",
+   "latest": 1330.3694,
    "change": {
-    "m1": 0.2638779895174137,
-    "m3": -4.44186671983966,
-    "m12": -8.150634960201142
+    "m1": -0.7845612930819423,
+    "m3": -2.121792895720964,
+    "m12": -9.211801918306485
    },
    "cost_change": {
-    "m1": -0.2638779895174137,
-    "m3": 4.44186671983966,
-    "m12": 8.150634960201142
+    "m1": 0.7845612930819423,
+    "m3": 2.121792895720964,
+    "m12": 9.211801918306485
    },
-   "signal": "Watch",
+   "signal": "Alert",
    "low": 1065.641,
    "high": 1529.4619,
-   "range_pct": 59.343703571788154,
+   "range_pct": 57.075565158879215,
    "forecast": [
     {
-     "month": "2026-12",
-     "mid": 1340.8895,
-     "lo": 1302.7977334652144,
-     "hi": 1375.7851678844836
-    },
-    {
      "month": "2027-01",
-     "mid": 1340.8895,
-     "lo": 1289.895163225364,
-     "hi": 1395.2800384154903
+     "mid": 1330.3693999999998,
+     "lo": 1293.324388114153,
+     "hi": 1364.9693004248743
     },
     {
      "month": "2027-02",
-     "mid": 1340.8895,
-     "lo": 1277.8753227903603,
-     "hi": 1414.3825283651088
+     "mid": 1330.3693999999998,
+     "lo": 1280.9406487215747,
+     "hi": 1384.2711671387797
     },
     {
      "month": "2027-03",
-     "mid": 1340.8895,
-     "lo": 1268.1661531223504,
-     "hi": 1428.5246681262022
+     "mid": 1330.3693999999998,
+     "lo": 1269.5617299648852,
+     "hi": 1402.7372577858364
     },
     {
      "month": "2027-04",
-     "mid": 1340.8895,
-     "lo": 1262.9246116419263,
-     "hi": 1436.0401508048706
+     "mid": 1330.3693999999998,
+     "lo": 1258.2300753497157,
+     "hi": 1417.2849336661004
     },
     {
      "month": "2027-05",
-     "mid": 1340.8895,
-     "lo": 1273.9395429569172,
-     "hi": 1439.4828622672885
+     "mid": 1330.3693999999998,
+     "lo": 1251.7736056234382,
+     "hi": 1424.6029178201325
+    },
+    {
+     "month": "2027-06",
+     "mid": 1330.3693999999998,
+     "lo": 1262.4660906033844,
+     "hi": 1428.1239213118408
     }
    ],
-   "forecast_6m_pct": 0.0,
-   "forecast_6m_cost": -0.0,
+   "forecast_6m_pct": -2.220446049250313e-14,
+   "forecast_6m_cost": 2.220446049250313e-14,
    "backtest": {
     "ets": {
-     "h1": 1.8030778624778434,
-     "h3": 4.060931728716004,
-     "h6": 4.9744925547241605,
-     "avg": 3.9236320816036687
+     "h1": 1.7873177278843546,
+     "h3": 4.033086618871319,
+     "h6": 5.19287858741055,
+     "avg": 3.9747669240943178
     },
     "naive": {
-     "h1": 1.8203974248338854,
-     "h3": 3.911034102762593,
-     "h6": 4.510523845499176,
-     "avg": 3.7119590310791897
+     "h1": 1.802946033426435,
+     "h3": 3.8804508533510527,
+     "h6": 4.704129040973701,
+     "avg": 3.7537451016418637
     },
-    "n_origins_h3": 56,
-    "n_origins_h6": 53,
+    "n_origins_h3": 57,
+    "n_origins_h6": 54,
     "coverage80": {
-     "h3": 76.74418604651163,
-     "n3": 43,
-     "h6": 78.37837837837837,
-     "n6": 37
+     "h3": 77.27272727272727,
+     "n3": 44,
+     "h6": 76.31578947368422,
+     "n6": 38
     },
     "chosen": "naive"
    },
    "context": {
     "window_start": "2004-01",
-    "p3": 88.23529411764706,
-    "p12": 88.212927756654,
-    "level_pct": 14.181818181818182,
+    "p3": 73.26007326007326,
+    "p12": 91.28787878787878,
+    "level_pct": 16.666666666666664,
     "level_basis": "nominal",
     "outlook": null,
     "outlook_source": null,
     "steo": null,
-    "signal": "Watch",
+    "signal": "Alert",
     "stance": "rise_fx",
     "action": "A weaker dollar raises the cost of buying in this currency. Exchange rates can't be forecast reliably, so hedge committed foreign-currency spend with forwards, or agree USD pricing or currency-adjustment clauses, instead of waiting.",
     "reasons": [
-     "3-month move +4.4% (cost terms) is at the 88th percentile of 3-month moves since 2004.",
-     "12-month move +8.2% is at the 88th percentile of 12-month moves.",
-     "Price level in cost terms is at the 14th percentile of monthly levels since 2004.",
+     "3-month move +2.1% (cost terms) is at the 73rd percentile of 3-month moves since 2004.",
+     "12-month move +9.2% is at the 91st percentile of 12-month moves.",
+     "Price level in cost terms is at the 16th percentile of monthly levels since 2004.",
      "No forecast beat \"no change\" in backtests, so no direction is assumed."
     ]
    },
@@ -42149,6 +42165,10 @@
     [
      "2026-11",
      1340.8895
+    ],
+    [
+     "2026-12",
+     1330.3694
     ]
    ]
   },
@@ -42162,90 +42182,90 @@
    "publisher_url": "https://www.federalreserve.gov/releases/h10/",
    "source": "https://www.federalreserve.gov/releases/h10/",
    "code": "H10 CNY",
-   "latest_month": "2026-11",
-   "latest": 6.6669,
+   "latest_month": "2026-12",
+   "latest": 6.6854,
    "change": {
-    "m1": -0.2618036024175652,
-    "m3": -1.027300663588726,
-    "m12": -6.191166331311826
+    "m1": 0.277490287839921,
+    "m3": -0.3428537356150563,
+    "m12": -5.080077237619262
    },
    "cost_change": {
-    "m1": 0.2618036024175652,
-    "m3": 1.027300663588726,
-    "m12": 6.191166331311826
+    "m1": -0.277490287839921,
+    "m3": 0.3428537356150563,
+    "m12": 5.080077237619262
    },
    "signal": "Watch",
    "low": 6.2967,
    "high": 7.3071,
-   "range_pct": 36.63895486935864,
+   "range_pct": 38.469912905779815,
    "forecast": [
     {
-     "month": "2026-12",
-     "mid": 6.666900000000001,
-     "lo": 6.593623306106787,
-     "hi": 6.735731072811291
-    },
-    {
      "month": "2027-01",
-     "mid": 6.666900000000001,
-     "lo": 6.558312609967088,
-     "hi": 6.823230307797306
+     "mid": 6.6854,
+     "lo": 6.61224382768186,
+     "hi": 6.754021327507663
     },
     {
      "month": "2027-02",
-     "mid": 6.666900000000001,
-     "lo": 6.525331780778348,
-     "hi": 6.93408264721999
+     "mid": 6.6854,
+     "lo": 6.578661553009537,
+     "hi": 6.839403729610371
     },
     {
      "month": "2027-03",
-     "mid": 6.666900000000001,
-     "lo": 6.511054593220053,
-     "hi": 6.994990783331331
+     "mid": 6.6854,
+     "lo": 6.543621833972273,
+     "hi": 6.950578067079649
     },
     {
      "month": "2027-04",
-     "mid": 6.666900000000001,
-     "lo": 6.480233214700345,
-     "hi": 7.0263401375078285
+     "mid": 6.6854,
+     "lo": 6.530039178110183,
+     "hi": 7.011349253130027
     },
     {
      "month": "2027-05",
-     "mid": 6.666900000000001,
-     "lo": 6.479139228192265,
-     "hi": 7.062881037659493
+     "mid": 6.6854,
+     "lo": 6.498630294954969,
+     "hi": 7.045033590887539
+    },
+    {
+     "month": "2027-06",
+     "mid": 6.6854,
+     "lo": 6.497650423748287,
+     "hi": 7.082036315875971
     }
    ],
-   "forecast_6m_pct": 2.220446049250313e-14,
-   "forecast_6m_cost": -2.220446049250313e-14,
+   "forecast_6m_pct": 0.0,
+   "forecast_6m_cost": -0.0,
    "backtest": {
     "ets": {
-     "h1": 0.7760550286029501,
-     "h3": 2.2569847701204533,
-     "h6": 3.4512045172339487,
-     "avg": 2.310149688856026
+     "h1": 0.7711870176769567,
+     "h3": 2.224683337583448,
+     "h6": 3.3916441936261963,
+     "avg": 2.277568238611743
     },
     "naive": {
-     "h1": 0.7921453219007205,
-     "h3": 2.018270713786744,
-     "h6": 2.808274362888878,
-     "avg": 2.0413979397761506
+     "h1": 0.7834093403435525,
+     "h3": 1.9888981269926098,
+     "h6": 2.7813100287077677,
+     "avg": 2.0172232282149705
     },
-    "n_origins_h3": 56,
-    "n_origins_h6": 53,
+    "n_origins_h3": 57,
+    "n_origins_h6": 54,
     "coverage80": {
-     "h3": 83.72093023255815,
-     "n3": 43,
-     "h6": 67.56756756756756,
-     "n6": 37
+     "h3": 84.0909090909091,
+     "n3": 44,
+     "h6": 68.42105263157895,
+     "n6": 38
     },
     "chosen": "naive"
    },
    "context": {
     "window_start": "2004-01",
-    "p3": 67.64705882352942,
-    "p12": 89.73384030418251,
-    "level_pct": 64.72727272727272,
+    "p3": 46.88644688644688,
+    "p12": 83.33333333333334,
+    "level_pct": 62.68115942028986,
     "level_basis": "nominal",
     "outlook": null,
     "outlook_source": null,
@@ -42254,9 +42274,9 @@
     "stance": "rise_fx",
     "action": "A weaker dollar raises the cost of buying in this currency. Exchange rates can't be forecast reliably, so hedge committed foreign-currency spend with forwards, or agree USD pricing or currency-adjustment clauses, instead of waiting.",
     "reasons": [
-     "3-month move +1.0% (cost terms) is at the 67th percentile of 3-month moves since 2004.",
-     "12-month move +6.2% is at the 89th percentile of 12-month moves.",
-     "Price level in cost terms is at the 64th percentile of monthly levels since 2004.",
+     "3-month move +0.3% (cost terms) is at the 46th percentile of 3-month moves since 2004.",
+     "12-month move +5.1% is at the 83rd percentile of 12-month moves.",
+     "Price level in cost terms is at the 62nd percentile of monthly levels since 2004.",
      "No forecast beat \"no change\" in backtests, so no direction is assumed."
     ]
    },
@@ -42689,6 +42709,10 @@
     [
      "2026-11",
      6.6669
+    ],
+    [
+     "2026-12",
+     6.6854
     ]
    ]
   },
@@ -42702,90 +42726,90 @@
    "publisher_url": "https://www.federalreserve.gov/releases/h10/",
    "source": "https://www.federalreserve.gov/releases/h10/",
    "code": "H10 CAD",
-   "latest_month": "2026-11",
-   "latest": 1.4202,
+   "latest_month": "2026-12",
+   "latest": 1.4341,
    "change": {
-    "m1": 0.4740007074637287,
-    "m3": 2.1579628830384,
-    "m12": 1.038702333523056
+    "m1": 0.9787353893817796,
+    "m3": 2.640996278270813,
+    "m12": 3.9579557810800914
    },
    "cost_change": {
-    "m1": -0.4740007074637287,
-    "m3": -2.1579628830384,
-    "m12": -1.038702333523056
+    "m1": -0.9787353893817796,
+    "m3": -2.640996278270813,
+    "m12": -3.9579557810800914
    },
    "signal": "Stable",
    "low": 1.2125,
    "high": 1.4389,
-   "range_pct": 91.7402826855123,
+   "range_pct": 97.87985865724376,
    "forecast": [
     {
-     "month": "2026-12",
-     "mid": 1.4202,
-     "lo": 1.3995451874588904,
-     "hi": 1.4461792682926828
-    },
-    {
      "month": "2027-01",
-     "mid": 1.4202,
-     "lo": 1.3906511282682756,
-     "hi": 1.4620519340529872
+     "mid": 1.4341,
+     "lo": 1.4132647615848863,
+     "hi": 1.46015105626829
     },
     {
      "month": "2027-02",
-     "mid": 1.4202,
-     "lo": 1.3883617262834012,
-     "hi": 1.4729034476254759
+     "mid": 1.4341,
+     "lo": 1.40438639381338,
+     "hi": 1.4763133344056618
     },
     {
      "month": "2027-03",
-     "mid": 1.4202,
-     "lo": 1.38555817226363,
-     "hi": 1.474309931538775
+     "mid": 1.4341,
+     "lo": 1.4029118733198487,
+     "hi": 1.487173586952568
     },
     {
      "month": "2027-04",
-     "mid": 1.4202,
-     "lo": 1.391667578200633,
-     "hi": 1.4782460874637777
+     "mid": 1.4341,
+     "lo": 1.3991600720383848,
+     "hi": 1.4884738106923014
     },
     {
      "month": "2027-05",
-     "mid": 1.4202,
-     "lo": 1.3926869598203997,
-     "hi": 1.4867125831501597
+     "mid": 1.4341,
+     "lo": 1.4056220414338694,
+     "hi": 1.4920770552162768
+    },
+    {
+     "month": "2027-06",
+     "mid": 1.4341,
+     "lo": 1.4070752233044896,
+     "hi": 1.501169230649749
     }
    ],
    "forecast_6m_pct": 0.0,
    "forecast_6m_cost": -0.0,
    "backtest": {
     "ets": {
-     "h1": 0.947607924238615,
-     "h3": 1.7435850594375695,
-     "h6": 2.3222163180349327,
-     "avg": 1.7777102347078841
+     "h1": 0.9479747223574488,
+     "h3": 1.75813694143362,
+     "h6": 2.31885519110421,
+     "avg": 1.7810696267967459
     },
     "naive": {
-     "h1": 0.945482481820143,
-     "h3": 1.7239258993935875,
-     "h6": 2.2538513423354085,
-     "avg": 1.7436342240282316
+     "h1": 0.9458853042697245,
+     "h3": 1.7388226788112016,
+     "h6": 2.2517562328714367,
+     "avg": 1.7476100314997438
     },
-    "n_origins_h3": 56,
-    "n_origins_h6": 53,
+    "n_origins_h3": 57,
+    "n_origins_h6": 54,
     "coverage80": {
-     "h3": 76.74418604651163,
-     "n3": 43,
-     "h6": 78.37837837837837,
-     "n6": 37
+     "h3": 77.27272727272727,
+     "n3": 44,
+     "h6": 78.94736842105263,
+     "n6": 38
     },
     "chosen": "naive"
    },
    "context": {
     "window_start": "2004-01",
-    "p3": 24.264705882352942,
-    "p12": 48.669201520912544,
-    "level_pct": 2.181818181818182,
+    "p3": 19.78021978021978,
+    "p12": 27.65151515151515,
+    "level_pct": 1.0869565217391304,
     "level_basis": "nominal",
     "outlook": null,
     "outlook_source": null,
@@ -42794,9 +42818,9 @@
     "stance": "stable",
     "action": "No unusual move. Review at the normal contract cycle.",
     "reasons": [
-     "3-month move -2.2% (cost terms) is at the 24th percentile of 3-month moves since 2004.",
-     "12-month move -1.0% is at the 48th percentile of 12-month moves.",
-     "Price level in cost terms is at the 2nd percentile of monthly levels since 2004.",
+     "3-month move -2.6% (cost terms) is at the 19th percentile of 3-month moves since 2004.",
+     "12-month move -4.0% is at the 27th percentile of 12-month moves.",
+     "Price level in cost terms is at the 1st percentile of monthly levels since 2004.",
      "No forecast beat \"no change\" in backtests, so no direction is assumed."
     ]
    },
@@ -43229,6 +43253,10 @@
     [
      "2026-11",
      1.4202
+    ],
+    [
+     "2026-12",
+     1.4341
     ]
    ]
   }
@@ -43386,7 +43414,7 @@
    ],
    "pressure_3m": 0.8113620396763666,
    "pressure_12m": 4.382779837451533,
-   "pressure_f6": 2.7755575615628914e-14,
+   "pressure_f6": 1.1102230246251565e-14,
    "alerts": 3,
    "watches": 1,
    "opportunities": 1,
@@ -43436,9 +43464,9 @@
      "lead": "WPU071",
      "follow": "DEXJPUS",
      "lag": 2,
-     "r": 0.2788835247533065,
+     "r": 0.28068917190609644,
      "r0": 0.17699655056814312,
-     "n": 104
+     "n": 105
     }
    ],
    "corr": [
@@ -43536,12 +43564,12 @@
     "CES3000000008",
     "DEXUSEU"
    ],
-   "pressure_3m": -2.0292286309356475,
+   "pressure_3m": -2.8816300701251185,
    "pressure_12m": 3.937223986082361,
    "pressure_f6": 3.3306690738754696e-14,
    "alerts": 1,
    "watches": 1,
-   "opportunities": 1,
+   "opportunities": 2,
    "top_driver": "WPU1017",
    "leadlag": [
     {
@@ -43588,9 +43616,9 @@
      "lead": "WPU1017",
      "follow": "DEXUSEU",
      "lag": 3,
-     "r": -0.2136265465874686,
+     "r": -0.21577030914682663,
      "r0": -0.04035107200348793,
-     "n": 103
+     "n": 104
     }
    ],
    "corr": [
@@ -43657,12 +43685,12 @@
     "DEXKOUS",
     "DEXCHUS"
    ],
-   "pressure_3m": 1.027300663588726,
-   "pressure_12m": 8.150634960201142,
-   "pressure_f6": -2.220446049250313e-14,
-   "alerts": 1,
-   "watches": 4,
-   "opportunities": 0,
+   "pressure_3m": 0.7189243650191024,
+   "pressure_12m": 9.211801918306485,
+   "pressure_f6": 2.220446049250313e-14,
+   "alerts": 2,
+   "watches": 3,
+   "opportunities": 1,
    "top_driver": "WBCOPPER",
    "leadlag": [
     {
@@ -43757,15 +43785,15 @@
      -0.24,
      -0.35,
      1.0,
-     0.62,
-     0.63
+     0.59,
+     0.62
     ],
     [
      0.49,
      -0.6,
      -0.21,
      -0.29,
-     0.62,
+     0.59,
      1.0,
      0.63
     ],
@@ -43774,7 +43802,7 @@
      -0.87,
      -0.68,
      -0.66,
-     0.63,
+     0.62,
      0.63,
      1.0
     ]
@@ -43957,9 +43985,9 @@
      "lead": "CES2000000003",
      "follow": "DEXCAUS",
      "lag": 3,
-     "r": 0.30120538428144483,
+     "r": 0.28433756613097416,
      "r0": 0.03128169664773425,
-     "n": 103
+     "n": 104
     },
     {
      "lead": "DEXCAUS",
@@ -44698,8 +44726,8 @@
     "CES6500000003",
     "DEXCHUS"
    ],
-   "pressure_3m": 0.3104336261093521,
-   "pressure_12m": 4.272426353574543,
+   "pressure_3m": 0.29245808346585744,
+   "pressure_12m": 3.7168818067282614,
    "pressure_f6": 0.7003888317326123,
    "alerts": 2,
    "watches": 3,
@@ -44944,7 +44972,7 @@
    "pressure_f6": 0.0,
    "alerts": 4,
    "watches": 1,
-   "opportunities": 0,
+   "opportunities": 1,
    "top_driver": "DJFUELUSGULF",
    "leadlag": [
     {
@@ -44959,9 +44987,9 @@
      "lead": "PCU481111481111",
      "follow": "DEXUSEU",
      "lag": 4,
-     "r": -0.3277301727135589,
+     "r": -0.32145983002317136,
      "r0": -0.12546347593920415,
-     "n": 102
+     "n": 103
     },
     {
      "lead": "DEXUSEU",
@@ -45049,7 +45077,7 @@
      -0.61,
      -0.18,
      1.0,
-     -0.54
+     -0.52
     ],
     [
      -0.37,
@@ -45057,7 +45085,7 @@
      0.2,
      -0.05,
      0.17,
-     -0.54,
+     -0.52,
      1.0
     ]
    ]

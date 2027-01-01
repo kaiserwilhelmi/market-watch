@@ -22,7 +22,7 @@
    "ok": true
   },
   "spot": {
-   "checked": "2027-01-01T16:40:09Z",
+   "checked": "2027-01-01T22:29:10Z",
    "failed": [
     "BRENT",
     "DIESEL_R10",
@@ -36,6 +36,7 @@
     "HH",
     "JET",
     "NG_IND",
+    "STEO",
     "ULSD_GULF",
     "ULSD_NYH",
     "WTI"
@@ -43,7 +44,7 @@
    "ok": true
   },
   "steo": {
-   "checked": "2026-12-31T19:46:49Z",
+   "checked": "2027-01-01T22:29:10Z",
    "failed": [
     "BRENT",
     "DIESEL_R10",
@@ -86,7 +87,7 @@
    "ok": true
   }
  },
- "run": "2027-01-01T16:40:09Z",
+ "run": "2027-01-01T22:29:10Z",
  "schema": 1,
  "series": {
   "APU0000708111": {
@@ -260,94 +261,94 @@
   },
   "DEXCAUS": {
    "code": "H10 CAD",
-   "first_seen": "2026-12-04T23:30:42Z",
-   "next_by": "2027-01-14T04:59:00Z",
-   "next_from": "2027-01-01T21:30:00Z",
-   "next_period": "2026-12",
-   "period": "2026-11",
+   "first_seen": "2027-01-01T22:29:10Z",
+   "next_by": "2027-02-14T04:59:00Z",
+   "next_from": "2027-02-01T21:30:00Z",
+   "next_period": "2027-01",
+   "period": "2026-12",
    "preliminary": false,
    "src": "FRB",
    "state": "current",
    "tracked_since": null,
-   "value": "1.4202"
+   "value": "1.4341"
   },
   "DEXCHUS": {
    "code": "H10 CNY",
-   "first_seen": "2026-12-04T23:30:42Z",
-   "next_by": "2027-01-14T04:59:00Z",
-   "next_from": "2027-01-01T21:30:00Z",
-   "next_period": "2026-12",
-   "period": "2026-11",
+   "first_seen": "2027-01-01T22:29:10Z",
+   "next_by": "2027-02-14T04:59:00Z",
+   "next_from": "2027-02-01T21:30:00Z",
+   "next_period": "2027-01",
+   "period": "2026-12",
    "preliminary": false,
    "src": "FRB",
    "state": "current",
    "tracked_since": null,
-   "value": "6.6669"
+   "value": "6.6854"
   },
   "DEXJPUS": {
    "code": "H10 JPY",
-   "first_seen": "2026-12-04T23:30:42Z",
-   "next_by": "2027-01-14T04:59:00Z",
-   "next_from": "2027-01-01T21:30:00Z",
-   "next_period": "2026-12",
-   "period": "2026-11",
+   "first_seen": "2027-01-01T22:29:10Z",
+   "next_by": "2027-02-14T04:59:00Z",
+   "next_from": "2027-02-01T21:30:00Z",
+   "next_period": "2027-01",
+   "period": "2026-12",
    "preliminary": false,
    "src": "FRB",
    "state": "current",
    "tracked_since": null,
-   "value": "158.9532"
+   "value": "161.3328"
   },
   "DEXKOUS": {
    "code": "H10 KRW",
-   "first_seen": "2026-12-04T23:30:42Z",
-   "next_by": "2027-01-14T04:59:00Z",
-   "next_from": "2027-01-01T21:30:00Z",
-   "next_period": "2026-12",
-   "period": "2026-11",
+   "first_seen": "2027-01-01T22:29:10Z",
+   "next_by": "2027-02-14T04:59:00Z",
+   "next_from": "2027-02-01T21:30:00Z",
+   "next_period": "2027-01",
+   "period": "2026-12",
    "preliminary": false,
    "src": "FRB",
    "state": "current",
    "tracked_since": null,
-   "value": "1340.8895"
+   "value": "1330.3694"
   },
   "DEXMXUS": {
    "code": "H10 MXN",
-   "first_seen": "2026-12-04T23:30:42Z",
-   "next_by": "2027-01-14T04:59:00Z",
-   "next_from": "2027-01-01T21:30:00Z",
-   "next_period": "2026-12",
-   "period": "2026-11",
+   "first_seen": "2027-01-01T22:29:10Z",
+   "next_by": "2027-02-14T04:59:00Z",
+   "next_from": "2027-02-01T21:30:00Z",
+   "next_period": "2027-01",
+   "period": "2026-12",
    "preliminary": false,
    "src": "FRB",
    "state": "current",
    "tracked_since": null,
-   "value": "18.8983"
+   "value": "19.8470"
   },
   "DEXTAUS": {
    "code": "H10 TWD",
-   "first_seen": "2026-12-04T23:30:42Z",
-   "next_by": "2027-01-14T04:59:00Z",
-   "next_from": "2027-01-01T21:30:00Z",
-   "next_period": "2026-12",
-   "period": "2026-11",
+   "first_seen": "2027-01-01T22:29:10Z",
+   "next_by": "2027-02-14T04:59:00Z",
+   "next_from": "2027-02-01T21:30:00Z",
+   "next_period": "2027-01",
+   "period": "2026-12",
    "preliminary": false,
    "src": "FRB",
    "state": "current",
    "tracked_since": null,
-   "value": "32.8942"
+   "value": "33.0439"
   },
   "DEXUSEU": {
    "code": "H10/H10/RXI$US_N.B.EU",
-   "first_seen": "2026-12-04T23:30:42Z",
-   "next_by": "2027-01-14T04:59:00Z",
-   "next_from": "2027-01-01T21:30:00Z",
-   "next_period": "2026-12",
-   "period": "2026-11",
+   "first_seen": "2027-01-01T22:29:10Z",
+   "next_by": "2027-02-14T04:59:00Z",
+   "next_from": "2027-02-01T21:30:00Z",
+   "next_period": "2027-01",
+   "period": "2026-12",
    "preliminary": false,
    "src": "FRB",
    "state": "current",
    "tracked_since": null,
-   "value": "1.1055"
+   "value": "1.0774"
   },
   "DJFUELUSGULF": {
    "code": "EER_EPJK_PF4_RGC_DPG",
@@ -1483,9 +1484,9 @@
   },
   "EIA": {
    "api": "EIA Open Data API v2",
-   "checked": "2027-01-01T16:40:09Z",
+   "checked": "2027-01-01T22:29:10Z",
    "error": "HTTP 403: <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don't have permission to access \"http&#58;&#47;&#47;api&#45;a&#46;eia&#46;gov&#47;v2&#47;petroleum&#47;pri&",
-   "fails": 3,
+   "fails": 4,
    "keyed": true,
    "last_ok": "2026-12-13T16:38:43Z",
    "missing": [],
@@ -1498,14 +1499,14 @@
   },
   "FRB": {
    "api": "H.10 Data Download Program",
-   "checked": "2027-01-01T00:59:20Z",
+   "checked": "2027-01-01T22:29:10Z",
    "error": null,
    "fails": 0,
    "keyed": false,
-   "last_ok": "2027-01-01T00:59:20Z",
+   "last_ok": "2027-01-01T22:29:10Z",
    "missing": [],
    "name": "Board of Governors of the Federal Reserve System",
-   "next_check": "2027-01-01T21:30:00Z",
+   "next_check": "2027-02-01T21:30:00Z",
    "ok": true,
    "rights": "Public domain (U.S. government work)",
    "series": 7,
@@ -1527,5 +1528,5 @@
    "url": "https://www.worldbank.org/en/research/commodity-markets"
   }
  },
- "version": "625328139a72"
+ "version": "cb6e05f00887"
 }
