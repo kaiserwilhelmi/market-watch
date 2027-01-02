@@ -22,7 +22,7 @@
    "ok": true
   },
   "spot": {
-   "checked": "2027-01-01T22:29:10Z",
+   "checked": "2027-01-02T02:55:15Z",
    "failed": [
     "BRENT",
     "DIESEL_R10",
@@ -36,7 +36,6 @@
     "HH",
     "JET",
     "NG_IND",
-    "STEO",
     "ULSD_GULF",
     "ULSD_NYH",
     "WTI"
@@ -87,7 +86,7 @@
    "ok": true
   }
  },
- "run": "2027-01-01T22:29:10Z",
+ "run": "2027-01-02T02:55:15Z",
  "schema": 1,
  "series": {
   "APU0000708111": {
@@ -1484,9 +1483,9 @@
   },
   "EIA": {
    "api": "EIA Open Data API v2",
-   "checked": "2027-01-01T22:29:10Z",
+   "checked": "2027-01-02T02:55:15Z",
    "error": "HTTP 403: <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don't have permission to access \"http&#58;&#47;&#47;api&#45;a&#46;eia&#46;gov&#47;v2&#47;petroleum&#47;pri&",
-   "fails": 4,
+   "fails": 5,
    "keyed": true,
    "last_ok": "2026-12-13T16:38:43Z",
    "missing": [],
@@ -1514,14 +1513,14 @@
   },
   "WB": {
    "api": "Commodity Price Data (The Pink Sheet), monthly workbook",
-   "checked": "2027-01-01T16:40:09Z",
+   "checked": "2027-01-02T02:55:15Z",
    "error": null,
    "fails": 0,
    "keyed": false,
-   "last_ok": "2027-01-01T16:40:09Z",
+   "last_ok": "2027-01-02T02:55:15Z",
    "missing": [],
    "name": "World Bank",
-   "next_check": "2027-01-01T23:00:00Z",
+   "next_check": "2027-01-04T16:05:00Z",
    "ok": true,
    "rights": "Creative Commons Attribution 4.0 (CC BY 4.0)",
    "series": 10,
